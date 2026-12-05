@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, released 2026-12-03.
+**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-03.
 
 ## What is happening now
 
@@ -19,9 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0002](questions/Q-0002.md) Example: does the estimator reproduce its saved table from the seed?
   - Decision: C-0001 is recorded as `computed` and Q-0002 as `answered`.
   - Direction of its changes: neutral
+- Under way: [I-0002](iterations/I-0002.md) Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? · running · on the branch `version/0.2`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.2`
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 
@@ -43,7 +44,6 @@ No claim is derived yet.
 | --- | --- |
 | data (the project can do these unaided) | Q-0003 Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections?<br>Q-0004 Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?<br>T-0002 Complete literature screening and freeze the function comparison catalog before any fitting<br>T-0004 Run a preregistered M_d stability scan with larger samples and expanded projection controls |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>Q-0005 Is there a justified symmetry-unconstrained generator that can test construction versus emergence?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0005 Choose whether to define a symmetry-unconstrained generator for the abstract pilot |
-| person | T-0003 Restore valid Git metadata and open the required version/0.2 branch before formal iteration closure |
 
 ## Recent versions
 

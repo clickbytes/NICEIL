@@ -4,7 +4,7 @@
 
 AUTHOR NAME
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -38,5 +38,5 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0003](../questions/Q-0003.md) | Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections? | open | data | Close only after (1) the exact family, sampling, projections and metrics are frozen; (2) analytic control expectations and sampling uncertainty are reported; (3) the same distributions produce 2D and 3D views with retai… |
-| [Q-0004](../questions/Q-0004.md) | Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? | open | data | Before running, record a protocol fixing sample counts (including the current 5,000 baseline), replicate seeds, parameter changes, random-frame count, expanded d range, primary metrics and a stopping rule. Report all se… |
+| [Q-0004](../questions/Q-0004.md) | Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? | open | data | Complete E07 as preregistered in I-0002 and save all replicate/frame-level outputs, summaries, run manifest and hashes. Report signed differences, Monte Carlo uncertainty, frame spread, and analytic-control deviations f… |
 | [Q-0005](../questions/Q-0005.md) | Is there a justified symmetry-unconstrained generator that can test construction versus emergence? | open | author | A documented generator and its rationale must be agreed before sampling, with conserved/controlled quantities, parameter ranges, diagnostics, negative controls and a falsifier. Compare its outputs with the explicitly in… |

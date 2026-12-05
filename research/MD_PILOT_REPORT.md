@@ -14,7 +14,7 @@
 - Models, projections, units and analytic limits: `research/M_D_MODEL.md`. Units are dimensionless.
 - Literature seeds: S-0002 (projection evaluation review, extract read) and S-0003 (nuclear-shape review, extract read). This is not a systematic literature review.
 - Data files: no external datasets. SHA-256: script `9d6c9959464dc3ddb2b6958d3b87b0a0f1cddb1e76728faab8e88c84021770c7`; metrics `c7ce55a32a3d19139367f7e28ce239e401ec163d4e629f39cf158e9b7117afde`; summary `ac105a94fba8c12946abd0512520b986c4d87b168880da29169711a0a0d35936`; 2D SVG `95f0827d0805661336b7be4690d72499d59b42033594394b4688a4deb15ef8ee`; 3D SVG `9ceb0c9073c4ebe29ccfcf4d02bc0b98afeb0b5bb4c8aa09d160a5e737a3f9f2`.
-- Formal Git version/branch: unavailable. `.git` is empty/read-only, so the required version/0.2 branch and commit/artifact Git hash could not be established.
+- Initial pilot execution preceded Git recovery. On 2026-12-05 the missing metadata was recreated as a local Git repository with root commit `workspace-snapshot` (`Recover repository metadata from workspace snapshot`); no prior commits or tags were recoverable. The framework then opened branch `version/0.2`. This reconstructed base is not verified as the original 0.1.0 release.
 
 ## Actual actions and commands
 

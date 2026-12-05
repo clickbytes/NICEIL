@@ -35,3 +35,21 @@ experiments:
     result: "Computed; full-space controls separated in the tested sample. Exploratory, not independent validation."
     outputs: [research/outputs/md_geometry_pilot/metrics.csv, research/outputs/md_geometry_pilot/summary.csv, research/outputs/md_geometry_pilot/projections_2d.svg, research/outputs/md_geometry_pilot/projections_3d.svg]
     gate: "Repeat at increased draw counts, test projections over multiple orientations, verify analytic limits independently, and compare symmetry-imposed with a non-Gaussian/dynamical construction before any claim of stability or emergence"
+  - id: E07
+    title: "Preregistered M_d stability scan"
+    status: preregistered_not_run
+    iteration: I-0002
+    preregistered_at_utc: "2026-12-05"
+    protocol: "iterations/I-0002.md"
+    model: "research/M_D_MODEL.md, with translated means 0.5/0.75/1.0"
+    dimensions: "2..16"
+    sample_sizes: [5000, 10000]
+    replicates: 3
+    random_frames_per_projection_dimension: 4
+    metrics: [centroid_ratio, covariance_anisotropy]
+    controls: [isotropic, diagonal_anisotropic, translated_parameter_sweep]
+    comparisons: [nested_sample_size, coordinate_vs_random_frame, analytic_expectation]
+    stopping_rule: "20 minutes or 2 GB RAM; no post-result setting reduction"
+    command: "python3 scripts/md_geometry_stability.py --d-min 2 --d-max 16 --draws 10000 --prefix 5000 --replicates 3 --frames 4 --seed 20261206"
+    outcome_threshold: "No binary physics acceptance threshold; report signed differences, replicate uncertainty, frame spread and deviations from analytic expectations."
+    gate: "Run only after this preregistration is committed; preserve all outputs and report instability as such."

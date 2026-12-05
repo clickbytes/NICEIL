@@ -20,7 +20,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** open · **Needs:** data · [record](questions/Q-0004.md)
 
-**What would close it.** Before running, record a protocol fixing sample counts (including the current 5,000 baseline), replicate seeds, parameter changes, random-frame count, expanded d range, primary metrics and a stopping rule. Report all settings and uncertainty. Close with a direction for the model family only; do not infer a physical boundary from a finite dimension cutoff.
+**What would close it.** Complete E07 as preregistered in I-0002 and save all replicate/frame-level outputs, summaries, run manifest and hashes. Report signed differences, Monte Carlo uncertainty, frame spread, and analytic-control deviations for every declared setting. Any instability is a valid result. This synthetic study cannot establish a physical boundary or mechanism.
 
 ## Q-0005 · Is there a justified symmetry-unconstrained generator that can test construction versus emergence?
 

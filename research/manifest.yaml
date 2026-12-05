@@ -19,7 +19,9 @@ source_documents:
 repository:
   git_metadata_present: true
   git_commands_work: true
-  note: "Git metadata was recreated on 2026-12-05 from the current workspace snapshot because no previous .git directory or history was available; this reconstructed baseline is not verified as the original 0.1.0 release"
+  note: "Git metadata was recreated from the current workspace snapshot because no previous .git directory or history was available; reconstructed base commit workspace-snapshot is not verified as the original 0.1.0 release"
+  current_branch: "version/0.2"
+  recovered_base_commit: "not independently verifiable"
 pilot_study:
   name: "Abstract Gaussian M_d symmetry and projection pilot"
   model_specification: research/M_D_MODEL.md

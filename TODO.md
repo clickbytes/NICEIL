@@ -20,8 +20,8 @@ Nothing.
 
 ## Blocked
 
-- [T-0003](tasks/T-0003.md) · Restore valid Git metadata and open the required version/0.2 branch before formal iteration closure · needs person · raised in 0.1.0
+Nothing.
 
 ## Closed
 
-None.
+1 done.

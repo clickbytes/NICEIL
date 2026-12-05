@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,9 +11,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 3: 1 assumed, 2 computed |
 | Questions | 4 open or proposed, of 5 |
 | Decisions | 1 in force, 0 superseded |
-| Iterations | 1: 1 closed |
+| Iterations | 2: 1 running, 1 closed |
 | Sources | 3: 2 extract, 1 not read |
-| Open tasks | 5, of which 3 wait for a decision or for someone outside |
+| Open tasks | 4, of which 2 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 1 neutral |
 
 ## What has been overturned
@@ -32,17 +32,16 @@ Nothing yet.
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0003](../questions/Q-0003.md) | Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections? | open | data | Close only after (1) the exact family, sampling, projections and metrics are frozen; (2) analytic control expectations and sampling uncertainty are reported; (3) the same distributions produce 2D and 3D views with retai… |
-| [Q-0004](../questions/Q-0004.md) | Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? | open | data | Before running, record a protocol fixing sample counts (including the current 5,000 baseline), replicate seeds, parameter changes, random-frame count, expanded d range, primary metrics and a stopping rule. Report all se… |
+| [Q-0004](../questions/Q-0004.md) | Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? | open | data | Complete E07 as preregistered in I-0002 and save all replicate/frame-level outputs, summaries, run manifest and hashes. Report signed differences, Monte Carlo uncertainty, frame spread, and analytic-control deviations f… |
 | [Q-0005](../questions/Q-0005.md) | Is there a justified symmetry-unconstrained generator that can test construction versus emergence? | open | author | A documented generator and its rationale must be agreed before sampling, with conserved/controlled quantities, parameter ranges, diagnostics, negative controls and a falsifier. Compare its outputs with the explicitly in… |
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? · on Q-0004
 
 ## What waits for a decision or for someone outside
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
-- [T-0003](../tasks/T-0003.md) · blocked · needs person · Restore valid Git metadata and open the required version/0.2 branch before formal iteration closure
 - [T-0005](../tasks/T-0005.md) · decide · needs author · Choose whether to define a symmetry-unconstrained generator for the abstract pilot
 
 ## Latest released changes
