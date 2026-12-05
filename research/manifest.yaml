@@ -1,4 +1,6 @@
 project: NICEIL
+formal_name: "Nuclear Interactions, Configurations, Emergence & Invariance Landscape"
+polish_name: "Krajobraz jądrowych oddziaływań, konfiguracji, emergencji i niezmienniczości"
 manifest_version: 1
 created_utc: 2026-12-05
 root: .

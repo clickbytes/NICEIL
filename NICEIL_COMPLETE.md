@@ -11,7 +11,7 @@ Zestawienie aktualnych dokumentów projektu. Wersje rozdzielone są źródłami 
 
 # NICEIL — AGENTS.md
 
-> **Nuclear Interactions, Configurations, Emergence & Invariance Landscape**
+> **NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape**
 >
 > *The final frontier is matter itself.*
 
@@ -138,7 +138,7 @@ Wspólne pytanie: czy istnieje zwarty, fizycznie sensowny sposób opisu, z któr
 | 11 | Kilka liści / warstw | Przekroje przestrzeni faz, zależne od środowiska i skali | Architektura robocza |
 | 12 | Oddzielny agent łączący kropki | Wątki badawcze, graf dowodowy i niezależna falsyfikacja | Niniejsza specyfikacja |
 
-NICEIL jest nazwą programu badawczego. NCE-SIM pozostaje nazwą pliku/prototypu źródłowego; przyszła symulacja NICEIL-SIM wymaga osobnej decyzji.
+Decyzją D-0002 projekt nosi nazwę NICEIL. NCE-SIM pozostaje nazwą pliku/prototypu źródłowego; przyszła symulacja NICEIL-SIM wymaga osobnej decyzji. Nie zakłada się żadnej nadrzędnej zależności od projektu GENESIS.
 
 ## 3. Audyt wejściowego prototypu NCE-SIM
 

@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Rename the project to NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape (D-0002).
+
 ## 0.1.0 (2026-12-03)
 
 - [neutral] The project adopts permanent research records, a validator and generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.

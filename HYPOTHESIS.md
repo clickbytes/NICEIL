@@ -1,4 +1,4 @@
-# NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape: the hypothesis
+# NICEIL: the hypothesis
 
 **Version:** 0.2.0
 

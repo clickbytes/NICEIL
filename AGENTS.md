@@ -1,6 +1,6 @@
 # NICEIL — AGENTS.md
 
-> **Nuclear Interactions, Configurations, Emergence & Invariance Landscape**
+> **NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape**
 >
 > *The final frontier is matter itself.*
 
