@@ -1,0 +1,67 @@
+preregistration_version: 1
+created_utc: 2026-12-05
+status: frozen_before_data_import_and_scoring
+data_sources:
+  current:
+    AME: AME2026
+    NUBASE: NUBASE2026
+    publisher: Atomic Mass Data Center / Argonne resource index
+  historical:
+    AME: AME2020
+    NUBASE: NUBASE2020
+    purpose: temporal/source-version audit only; not an independent replicate of AME2026
+  acquisition:
+    terms: "Consult official landing page and paper citation before distribution; retain source files for research with provenance. Do not redistribute until terms are confirmed."
+    required_manifest_fields: [source_url, edition, retrieval_utc, raw_filename, sha256, byte_count, publication_citation, access_terms, parser_version]
+    required_raw_policy: immutable
+    runtime_status: blocked_dns
+    current_landing_page: https://www.anl.gov/phy/atomic-mass-data-resources
+    AME2020_table: https://amdc.impcas.ac.cn/masstables/Ame2020/mass_1.mas20
+    AME2026_table: https://www.anl.gov/sites/www/files/2026-11/mass.mas26.txt
+    NUBASE2026_table: https://www.anl.gov/sites/www/files/2026-11/nubase.mas26.txt
+    caution: "Direct data URLs are recorded from the official resource page; availability/path must be confirmed at retrieval."
+E01:
+  objective: "Import source tables without discarding provenance, uncertainty, estimate markers, or unavailable values."
+  parser_rules:
+    - "Preserve each raw line and source row identifier."
+    - "Preserve # estimated markers and * not-calculable markers as explicit status; never coerce to zero."
+    - "Keep evaluated/estimated source status distinct from direct experimental measurement."
+    - "Keep AME mass excess, atomic mass and uncertainty in native units; record conversions explicitly."
+    - "Keep NUBASE nuclide/isomer identity, half-life limits, spin/parity, decay modes and estimate flags as separate source fields."
+    - "Reject or quarantine malformed rows; do not silently repair."
+  acceptance:
+    - "Raw file hashes and exact citations recorded."
+    - "All parsed records map to unique source row IDs; duplicate keys are reported, not overwritten."
+    - "Known edge cases including neutron, hydrogen, estimated values, non-calculable fields, isomers and limits survive round trip."
+    - "Every rejected row is counted and reviewable."
+    - "Selected rows at low/high Z and estimates match official table text exactly before numeric normalization."
+E02:
+  question: "How well does a preregistered SEMF baseline predict AME2026 mass excess in a defined common ground-state domain?"
+  scope:
+    target: "AME2026 evaluated atomic mass / mass excess entries with finite numeric values"
+    excluded_from_primary_score: [isomers, neutron_only_Z0, extrapolated_entries, entries_outside_SEMF_domain, duplicate_or_conflicting_keys]
+    estimates: "Report separately; do not mix into primary measured/evaluated subset. Note that AME evaluation is a fitted evaluation and not an independent raw experiment."
+    unit: MeV mass excess residual; conversion from keV exact factor 1000
+  model:
+    id: SEMF_demo_coefficients_v1
+    coefficients_MeV: {volume: 15.75, surface: 17.8, coulomb: 0.711, asymmetry: 23.7, pairing: 12.0}
+    status: "Fixed coefficients from NICEIL_BASELINE.md; not refit on test data."
+    prediction_conversion: "Use documented neutral-atom convention and explicit hydrogen/neutron mass constants; calculate model binding then atomic mass excess consistently. If electron correction/constants cannot be supported, stop and resolve before scoring."
+  split:
+    strategy: "blocked-by-element, deterministic hash assignment"
+    key: "Z"
+    assignment: "SHA256('NICEIL-E02-v1|' + decimal(Z)) mod 10: 0-5 train, 6-7 validation, 8-9 test"
+    invariant: "All isotopes of an element remain in the same split."
+    fitting: "Primary frozen-coefficient result has no fit. Any optional coefficient fitting is a separately labeled secondary analysis fit on train only, selection on validation only, one final test evaluation."
+    limitation: "Evaluation editions can share underlying experiments and AME parameters; this is a blocked predictive benchmark, not independent validation. Audit data lineage where published."
+  primary_metrics: [MAE_MeV, RMSE_MeV, mean_signed_error_MeV, median_absolute_error_MeV, 90th_percentile_absolute_error_MeV]
+  stratified_reports: [Z_blocks, mass_number_A, even_even_vs_other, neutron_richness_delta, estimated_vs_nonestimated]
+  uncertainty:
+    - "Report AME uncertainty separately from model discrepancy."
+    - "Do not claim calibrated prediction intervals without a preregistered calibration procedure on validation."
+    - "AME covariance is needed for derived correlated quantities; do not assume independent mass errors."
+  controls:
+    negative: ["shuffle labels within train and confirm predictive score degrades", "simple constant training-mean mass-excess baseline", "report raw Z,N availability mask"]
+    leakage: ["group by Z", "exclude AME estimates from primary endpoint", "never use NUBASE lifetime/isomer data as mass target features", "keep all preprocessing and any fit within train/validation"]
+  stopping_rule: "No score until E01 integrity gate passes and mass-convention conversion is independently checked."
+  compute_budget: "Local CPU, deterministic table operations; no external solver."

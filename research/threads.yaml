@@ -1,0 +1,18 @@
+schema: "R01-R16 as defined in NICEIL_MASTER_RESEARCH.md"
+threads:
+  - {id: R01, priority: P0, status: active, next: "Finish literature screening, then design independent nuclear-landscape boundary tests; this iteration studies an abstract M_d family only"}
+  - {id: R02, priority: P0, status: active, next: "Keep nuclear isospin exchange symmetry distinct from O(d) symmetry in the abstract model; preregister mirror-pair analysis separately"}
+  - {id: R03, priority: P1, status: planned}
+  - {id: R04, priority: P1, status: planned}
+  - {id: R05, priority: P1, status: planned}
+  - {id: R06, priority: P1, status: planned}
+  - {id: R07, priority: P1, status: planned}
+  - {id: R08, priority: P1, status: planned}
+  - {id: R09, priority: P2, status: planned}
+  - {id: R10, priority: P2, status: planned}
+  - {id: R11, priority: P3, status: planned}
+  - {id: R12, priority: P3, status: planned}
+  - {id: R13, priority: P2/P3, status: planned}
+  - {id: R14, priority: P0, status: active}
+  - {id: R15, priority: P2, status: planned}
+  - {id: R16, priority: P0/continuous, status: literature_seeded}

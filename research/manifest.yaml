@@ -1,0 +1,64 @@
+project: NICEIL
+manifest_version: 1
+created_utc: 2026-12-05
+root: .
+source_documents:
+  - path: NICEIL_MASTER_RESEARCH.md
+    role: research_specification
+    version: "1.0 / 2026-12-05"
+  - path: NICEIL_DATA_CATALOG.md
+    role: source_catalog
+    version: "1.0 / 2026-12-05"
+  - path: NICEIL_BASELINE.md
+    role: E00_baseline_specification_and_recorded_output
+  - path: NICEIL_LEGACY_NUCLIDES.md
+    role: legacy_input_unknown_individual_provenance
+    sha256_source_html: 10453e26a6b59fbe52fe44536a3591a22bf62a903022d4108e22cad0b179d48a
+    records_reported: 3109
+    benchmark_eligible: false
+repository:
+  git_metadata_present: true
+  git_commands_work: true
+  note: "Git metadata was recreated on 2026-12-05 from the current workspace snapshot because no previous .git directory or history was available; this reconstructed baseline is not verified as the original 0.1.0 release"
+pilot_study:
+  name: "Abstract Gaussian M_d symmetry and projection pilot"
+  model_specification: research/M_D_MODEL.md
+  script: scripts/md_geometry_pilot.py
+  experiment_id: E06
+  framework_question_id: Q-0003
+  computed_claim_id: C-0003
+  status: "exploratory pilot complete; remaining stability and literature gates open"
+  outputs_directory: research/outputs/md_geometry_pilot
+  code_sha256: 9d6c9959464dc3ddb2b6958d3b87b0a0f1cddb1e76728faab8e88c84021770c7
+  outputs_sha256:
+    metrics.csv: c7ce55a32a3d19139367f7e28ce239e401ec163d4e629f39cf158e9b7117afde
+    summary.csv: ac105a94fba8c12946abd0512520b986c4d87b168880da29169711a0a0d35936
+    projections_2d.svg: 95f0827d0805661336b7be4690d72499d59b42033594394b4688a4deb15ef8ee
+    projections_3d.svg: 9ceb0c9073c4ebe29ccfcf4d02bc0b98afeb0b5bb4c8aa09d160a5e737a3f9f2
+data_imports:
+  AME:
+    status: not_imported
+    primary_current_edition: AME2026
+    historical_edition: AME2020
+    source_id: D01
+    official_landing_page: https://www.anl.gov/phy/atomic-mass-data-resources
+    current_table_url: https://www.anl.gov/sites/www/files/2026-11/mass.mas26.txt
+    historical_table_url: https://amdc.impcas.ac.cn/masstables/Ame2020/mass_1.mas20
+    publisher_page_accessed_utc: 2026-12-05
+    runtime_download: blocked_dns
+  NUBASE:
+    status: not_imported
+    primary_current_edition: NUBASE2026
+    historical_edition: NUBASE2020
+    source_id: D01
+    official_landing_page: https://www.anl.gov/phy/atomic-mass-data-resources
+    current_table_url: https://www.anl.gov/sites/www/files/2026-11/nubase.mas26.txt
+    runtime_download: blocked_dns
+environment_observed:
+  python: "3.13.5"
+  numpy: "2.2.4"
+  e00_execution: "2026-12-05; Python/NumPy; float arithmetic"
+limitations:
+  - "No raw source HTML or executable NCE-SIM code is present in the workspace inventory."
+  - "Literature links in the catalog are a seed list, not a systematic review."
+  - "2026 official editions are listed by Argonne, but raw files and checksums are not yet archived locally."

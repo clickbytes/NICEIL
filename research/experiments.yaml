@@ -1,0 +1,37 @@
+experiments:
+  - id: E00
+    status: reproduced_this_iteration
+    artifact: iterations/I001.md
+    primary_metric: "Exact agreement of integer counts and maxima with NICEIL_BASELINE.md"
+    result: pass
+    scope: "Demonstration SEMF, not validation of physical nuclear boundaries"
+  - id: E01
+    status: preregistered_waiting_for_raw_files
+    preregistration: preregistrations/E01_E02.yaml
+    gate: "Obtain versioned source files; record access terms, hashes, row/flag parsing and edge cases"
+  - id: E02
+    status: preregistered_waiting_for_E01
+    preregistration: preregistrations/E01_E02.yaml
+    gate: "Predefine blocked/temporal split, lineage controls, units and baseline before scoring"
+  - id: E03
+    status: not_run
+    gate: "At least two comparable mass models, explicit boundary masks, expanded grids and controls"
+  - id: E04
+    status: exploratory_only_in_E00
+    gate: "E00 lambda scan is algebraic demonstration; physical conclusions await realistic Hamiltonian/model and masks"
+  - id: E05
+    status: not_run
+    gate: "Freeze coordinates and metrics before any held-out geometry comparison"
+  - id: E06
+    title: "Abstract Gaussian M_d symmetry/projection pilot"
+    status: exploratory_pilot_run_no_formal_preregistration
+    model: "research/M_D_MODEL.md; scripts/md_geometry_pilot.py"
+    protocol_timing: "Family, sampling, projections and metrics were encoded before the first successful run. Analytic expectations were documented after initial output inspection; no numerical acceptance threshold was set prospectively. Treat as exploratory, not confirmatory."
+    dimensions: "2..12 pilot bounds only"
+    sampling: "5,000 iid Gaussian draws × 3 seeded replicates per dimension and variant"
+    variants: [isotropic, anisotropic, translated]
+    projections: [full, coordinate_2d, coordinate_3d, random_2d, random_3d]
+    primary_metrics: [centroid_ratio, covariance_anisotropy]
+    result: "Computed; full-space controls separated in the tested sample. Exploratory, not independent validation."
+    outputs: [research/outputs/md_geometry_pilot/metrics.csv, research/outputs/md_geometry_pilot/summary.csv, research/outputs/md_geometry_pilot/projections_2d.svg, research/outputs/md_geometry_pilot/projections_3d.svg]
+    gate: "Repeat at increased draw counts, test projections over multiple orientations, verify analytic limits independently, and compare symmetry-imposed with a non-Gaussian/dynamical construction before any claim of stability or emergence"

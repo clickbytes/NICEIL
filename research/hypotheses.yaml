@@ -1,0 +1,15 @@
+schema: NICEIL_RESEARCH_LOG_TEMPLATE.md#B
+hypotheses:
+  - {id: H00, statement: "Known physics and adequate approximations explain observed regularities in the declared domain.", null: "No reproducible residual beyond stated uncertainties requires a new mechanism.", alternative: "A replicated residual remains after data/model/systematic checks.", test: "Baseline and competing models against independent holdout; no test yet.", status: HYPOTHESIS}
+  - {id: H01, statement: "The bound-nucleus landscape has a regular natural boundary.", null: "Boundary appearance depends on criterion, model, or grid cutoff.", test: "Compare masks across models and expanding grids with truncation flags.", status: HYPOTHESIS}
+  - {id: H02, statement: "A physically justified coordinate representation reveals approximate exchange symmetry.", null: "Observed symmetry is imposed by model/coordinate choice or known corrections suffice.", test: "Mirror/isospin analysis with Coulomb, CSB/CIB and held-out pairs.", status: HYPOTHESIS}
+  - {id: H03, statement: "Additional state coordinates reveal predictive regularities beyond Z,N.", test: "Blocked holdout against count-only baseline; not preregistered.", status: HYPOTHESIS}
+  - {id: H04, statement: "Energy derivatives and response provide a consistent and useful representation.", test: "Thermodynamic/gauge consistency and holdout incremental value.", status: HYPOTHESIS}
+  - {id: H05, statement: "Stiffness plus barriers predict lifetime better than binding per nucleon alone.", test: "Censored lifetime benchmark against established baselines.", status: HYPOTHESIS}
+  - {id: H06, statement: "Self-consistent electronic/spin organization predicts material classes.", test: "Blind phase- and condition-specific materials benchmark.", status: HYPOTHESIS}
+  - {id: H07, statement: "A common response descriptor is useful across physical scales.", test: "Within-scale baselines before any transfer test.", status: HYPOTHESIS}
+  - {id: H08, statement: "Some replicated residuals share a missing model contribution.", test: "Replicate across independent data/model lineage; exclude known terms first.", status: HYPOTHESIS}
+  - {id: H09, statement: "Environment-dependent sections expose additional states or phases.", test: "Compare condition-specific phase/EOS models with validity domains.", status: HYPOTHESIS}
+  - {id: H10, statement: "Quantum information geometry adds predictive value over standard response observables.", test: "Exactly solvable models, then a defined fixed-Hilbert-space application.", status: HYPOTHESIS}
+  - {id: H11, statement: "An ensemble can identify physically plausible unobserved configurations with calibrated uncertainty.", test: "Independent model ensemble, decay channels, provenance and temporal holdout.", status: HYPOTHESIS}
+  - {id: H12, statement: "A new mechanism beyond established models is necessary in a specified domain.", test: "Only after H00 fails replicated independent tests and a distinguishing prediction succeeds.", status: HYPOTHESIS}
