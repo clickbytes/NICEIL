@@ -104,11 +104,11 @@ symmetry_preregistration:
   independent_test_A_blocks: 2
   analysis_gate: "No physical mirror score: model lineages are not yet imported and the key set is too sparse for a meaningful block-bootstrap claim."
 latest_iteration:
-  id: I060
-  report: research/iterations/I060.md
+  id: I061
+  report: research/iterations/I061.md
   date_utc: 2026-12-06
   formal_framework_iteration: iterations/I-0003.md
-  status: I060_R07_SOURCE_CANDIDATE_FOUND; INDEPENDENT_RADIUS_HOLDOUT_AND_DATA_TERMS_UNCONFIRMED
+  status: I061_R07_PB_NOT_QUALIFIED_AS_INDEPENDENT_HOLDOUT; DATA_TERMS_UNCONFIRMED
   implementation_progress_pct: 25
   independent_validation_progress_pct: 25
 environment_observed:
