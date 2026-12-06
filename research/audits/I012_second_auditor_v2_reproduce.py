@@ -28,6 +28,15 @@ def normalized_mass_status(row):
 def expected_normalized_status(raw_status):
     return {"numeric": "unmarked_evaluated", "estimated": "estimated_marker", "blank": "missing", "not_calculable": "not_calculable", "invalid": "invalid"}[raw_status]
 
+def nested_status_counts(rows):
+    counts = {}
+    for row in rows:
+        for field, value in row.items():
+            if isinstance(value, dict) and "status" in value:
+                key = f"{field}:{value['status']}"
+                counts[key] = counts.get(key, 0) + 1
+    return counts
+
 def ame_records(path):
     rows = []
     for line_no, line in enumerate(path.read_text().splitlines(), 1):
@@ -83,6 +92,10 @@ def main():
             assert normalized_status == expected_normalized_status(raw_status), (edition, x["source_line"], raw_status, normalized_status)
             status_pairs.append((raw_status, normalized_status))
         out["sources"][edition]["mass_status_pairs"] = {f"{a}->{b}": status_pairs.count((a, b)) for a, b in sorted(set(status_pairs))}
+        out["sources"][edition]["normalized_nested_status_counts"] = nested_status_counts(norm)
+        audit_path = ROOT / "research/audits/I009_full_import_2026-12-07.json"
+        audit = json.loads(audit_path.read_text())[edition]["status_counts"]
+        out["sources"][edition]["i009_status_counts_match"] = out["sources"][edition]["normalized_nested_status_counts"] == {k: v for k, v in audit.items() if k != "records" and not k.startswith("mass_source:")}
         out["sources"][edition]["normalized_sha256"] = sha256(normalized)
     for rel in ("splits/r01r02_v1/frozen_manifest.json", "splits/r01r02_v1/nuclide_assignments.jsonl", "splits/r01r02_v1/mirror_pair_candidates.jsonl"):
         out["frozen_hashes"][rel] = sha256(base / rel)
