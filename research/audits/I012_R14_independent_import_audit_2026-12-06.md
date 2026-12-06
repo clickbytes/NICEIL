@@ -42,7 +42,11 @@ W `scripts/parse_nubase.py`, funkcja `parse_line`, wyrażenie:
 r["estimated"] = any("#" in r[k] for k in (...))
 ```
 
-sprawdza `#` w słownikach (`numeric_token` zwraca dict), czyli w ich nazwach kluczy, a nie w surowych wartościach. W praktyce `estimated` pozostaje `False` także dla pól zawierających `#`. Nie zmieniałem kodu. Jest to **FAIL dla semantycznego mapowania pola `estimated`**, przy jednoczesnym zachowaniu samych surowych pól/statusów `numeric_token`.
+sprawdza `#` w słownikach (`numeric_token` zwraca dict), czyli w ich nazwach kluczy, a nie w surowych wartościach. Zatem znaczniki `#` w słownikowych polach liczbowych nie uruchamiają tego składnika flagi; tekstowe `half_life_raw` jest jednak sprawdzany prawidłowo i może ustawić `estimated`. Nie zmieniałem kodu. Jest to **FAIL dla semantycznego mapowania pola `estimated`**, przy jednoczesnym zachowaniu samych surowych pól/statusów `numeric_token`.
+
+### Późniejsza reprodukcja pełnego źródła
+
+Niezależna reprodukcja I023 na wszystkich 6151 surowych wierszach porównała starą i poprawioną funkcję: `estimated=True` występowało w starej wersji dla 551 wierszy, a w poprawionej dla 1498 wierszy; żadne inne pole nie uległo zmianie. Wynik ten doprecyzowuje zakres usterki, ale nie zmienia zakresu ani statusu niniejszego audytu.
 
 ## Negative findings / blockers
 
