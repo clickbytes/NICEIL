@@ -15,3 +15,4 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 ## 0.1.0 (2026-12-03)
 
 - [neutral] The project adopts permanent research records, a validator and generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] I011 fails the exact FRDM2012/HFB-24 training-lineage feasibility gate despite confirming the reported AME editions/counts; I012 leaves independent I009 review open; I013 identifies a CODATA/NIST electronic-binding method and established mirror-symmetry-breaking calculations but no comparable global M0/M1 score. No holdout was inspected; Q-0001 and progress 15%/10% remain unchanged.
