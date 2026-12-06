@@ -11,6 +11,8 @@ Stan i historia iteracji znajdują się w `research/`; specyfikację programu za
 
 Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia stały, demonstracyjny model na ewaluowanej tabeli AME2026; nie jest testem prospektywnym ani walidacją względem niezależnych surowych pomiarów. Każdy zakres i ograniczenie opisują raporty iteracji.
 
+**Wydanie kodu:** I070 potwierdza, że CI utworzyło zdalny tag `v0.3.0` na commicie `8fc2644`, a workflow oraz jego krok testowy zakończyły się powodzeniem. Endpoint GitHub Releases zwraca 404 dla tego tagu; istnieje tag Git, nie osobny obiekt wydania. Nie wpływa to na bramki naukowe ani procenty.
+
 ## Aktywne priorytety
 
 1. **R01:** I045 niezależnie odtworzyło hashe i liczebności regułowych list kandydatów FRDM2012/AME2003 i HFB-24/AME2012 (2 149 i 2 353), ale nie potwierdziło faktycznych wejść autorów. I051 znalazło tylko liczebności i ogólne reguły w ograniczonym przeglądzie stron pierwotnych/oficjalnych; odnotowano przekroczenie limitu prerejestracji o jedno zapytanie. I019 ma zero wspólnych pełnych stencili po embargu. Nadal potrzebne są autorytatywne listy członkostwa/wykluczeń oraz identity-only listy kohort DRHFB-64/GP-74. Test predykcyjny pozostaje zamknięty. I035 odnotowuje ekspozycję wyszukiwarki na agregaty.
@@ -28,7 +30,7 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 I052 zaktualizowało syntezę I016: I014/I015 pozostają warunkowo zamknięte, H00 pozostaje domyślne, a Q-0001 należy do autora. I053–I054 wykonały audyt częściowo; aktualne warunki użycia i dokładne pola schematu nadal pozostają otwarte.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I069.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I070.md` i odpowiadające im prerejestracje.
 
 ## Pilot geometrii abstrakcyjnej
 
