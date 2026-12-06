@@ -1,0 +1,226 @@
+{
+  "common_domain_n": 7816,
+  "input_hashes": {
+    "FRDM2012": "35e8582edb40e04af16e31c5f71bb7167b0f74ed45fb8d041ec0faf81d0fc8e9",
+    "HFB24": "23ced4dcf37a9ba7a06130dce16f9148a17e4591118857c6779e3ff06a76f63e",
+    "atlas": "1c04c5bf68faaa51d25a164a362e786cbcd931da35964f66d78cdb51847ec344"
+  },
+  "iteration": "I040",
+  "metrics": [
+    {
+      "all_support": {
+        "denominator": 548,
+        "eta": 0.40145985401459855,
+        "jaccard": 0.5985401459854015,
+        "numerator": 328,
+        "positive_n": 438
+      },
+      "both_keys_at_least_two_cells_from_model_table_edge": {
+        "denominator": 548,
+        "eta": 0.40145985401459855,
+        "jaccard": 0.5985401459854015,
+        "numerator": 328,
+        "positive_n": 438,
+        "support_n": 574
+      },
+      "common_domain_n": 7816,
+      "edge_distance_bins_on_support": {
+        "0": 0,
+        "1": 0,
+        "2_plus": 574
+      },
+      "mask": "M2",
+      "mirror_complete_support_n": 574,
+      "model": "FRDM2012",
+      "required_observables": [
+        "S2n",
+        "S2p"
+      ],
+      "support_exclusions": {
+        "mirror_key_absent": 7040,
+        "required_stencil_missing_at_key": 122,
+        "required_stencil_missing_at_mirror": 80
+      }
+    },
+    {
+      "all_support": {
+        "denominator": 647,
+        "eta": 0.5255023183925811,
+        "jaccard": 0.47449768160741884,
+        "numerator": 307,
+        "positive_n": 477
+      },
+      "both_keys_at_least_two_cells_from_model_table_edge": {
+        "denominator": 630,
+        "eta": 0.526984126984127,
+        "jaccard": 0.473015873015873,
+        "numerator": 298,
+        "positive_n": 464,
+        "support_n": 658
+      },
+      "common_domain_n": 7816,
+      "edge_distance_bins_on_support": {
+        "0": 0,
+        "1": 17,
+        "2_plus": 658
+      },
+      "mask": "M1",
+      "mirror_complete_support_n": 675,
+      "model": "FRDM2012",
+      "required_observables": [
+        "S1n",
+        "S1p"
+      ],
+      "support_exclusions": {
+        "mirror_key_absent": 7040,
+        "required_stencil_missing_at_key": 61,
+        "required_stencil_missing_at_mirror": 40
+      }
+    },
+    {
+      "all_support": {
+        "denominator": 537,
+        "eta": 0.5586592178770949,
+        "jaccard": 0.441340782122905,
+        "numerator": 237,
+        "positive_n": 387
+      },
+      "both_keys_at_least_two_cells_from_model_table_edge": {
+        "denominator": 537,
+        "eta": 0.5586592178770949,
+        "jaccard": 0.441340782122905,
+        "numerator": 237,
+        "positive_n": 387,
+        "support_n": 574
+      },
+      "common_domain_n": 7816,
+      "edge_distance_bins_on_support": {
+        "0": 0,
+        "1": 0,
+        "2_plus": 574
+      },
+      "mask": "M_all",
+      "mirror_complete_support_n": 574,
+      "model": "FRDM2012",
+      "required_observables": [
+        "S1n",
+        "S1p",
+        "S2n",
+        "S2p"
+      ],
+      "support_exclusions": {
+        "mirror_key_absent": 7040,
+        "required_stencil_missing_at_key": 122,
+        "required_stencil_missing_at_mirror": 80
+      }
+    },
+    {
+      "all_support": {
+        "denominator": 632,
+        "eta": 0.509493670886076,
+        "jaccard": 0.49050632911392406,
+        "numerator": 310,
+        "positive_n": 471
+      },
+      "both_keys_at_least_two_cells_from_model_table_edge": {
+        "denominator": 632,
+        "eta": 0.509493670886076,
+        "jaccard": 0.49050632911392406,
+        "numerator": 310,
+        "positive_n": 471,
+        "support_n": 646
+      },
+      "common_domain_n": 7816,
+      "edge_distance_bins_on_support": {
+        "0": 0,
+        "1": 0,
+        "2_plus": 646
+      },
+      "mask": "M2",
+      "mirror_complete_support_n": 646,
+      "model": "HFB24",
+      "required_observables": [
+        "S2n",
+        "S2p"
+      ],
+      "support_exclusions": {
+        "mirror_key_absent": 7040,
+        "required_stencil_missing_at_key": 84,
+        "required_stencil_missing_at_mirror": 46
+      }
+    },
+    {
+      "all_support": {
+        "denominator": 688,
+        "eta": 0.5436046511627907,
+        "jaccard": 0.4563953488372093,
+        "numerator": 314,
+        "positive_n": 501
+      },
+      "both_keys_at_least_two_cells_from_model_table_edge": {
+        "denominator": 673,
+        "eta": 0.5468053491827637,
+        "jaccard": 0.45319465081723626,
+        "numerator": 305,
+        "positive_n": 489,
+        "support_n": 702
+      },
+      "common_domain_n": 7816,
+      "edge_distance_bins_on_support": {
+        "0": 0,
+        "1": 17,
+        "2_plus": 702
+      },
+      "mask": "M1",
+      "mirror_complete_support_n": 719,
+      "model": "HFB24",
+      "required_observables": [
+        "S1n",
+        "S1p"
+      ],
+      "support_exclusions": {
+        "mirror_key_absent": 7040,
+        "required_stencil_missing_at_key": 38,
+        "required_stencil_missing_at_mirror": 19
+      }
+    },
+    {
+      "all_support": {
+        "denominator": 621,
+        "eta": 0.6570048309178744,
+        "jaccard": 0.34299516908212563,
+        "numerator": 213,
+        "positive_n": 417
+      },
+      "both_keys_at_least_two_cells_from_model_table_edge": {
+        "denominator": 621,
+        "eta": 0.6570048309178744,
+        "jaccard": 0.34299516908212563,
+        "numerator": 213,
+        "positive_n": 417,
+        "support_n": 646
+      },
+      "common_domain_n": 7816,
+      "edge_distance_bins_on_support": {
+        "0": 0,
+        "1": 0,
+        "2_plus": 646
+      },
+      "mask": "M_all",
+      "mirror_complete_support_n": 646,
+      "model": "HFB24",
+      "required_observables": [
+        "S1n",
+        "S1p",
+        "S2n",
+        "S2p"
+      ],
+      "support_exclusions": {
+        "mirror_key_absent": 7040,
+        "required_stencil_missing_at_key": 84,
+        "required_stencil_missing_at_mirror": 46
+      }
+    }
+  ],
+  "scope": "descriptive published-model mask overlap; no truth or uncertainty inference"
+}
