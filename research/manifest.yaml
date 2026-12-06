@@ -85,7 +85,7 @@ data_imports:
     normalized_sha256: 77fda8ba8c247a0736f0a21a4e441b890d2bab34f14b3267cb2aebad64ab1cc6
     parser: AME-covariance-sparse-sqlite-v1
     covariance_unit: (10^-9 u)^2
-    independent_validation: partial_full_raw_to_sqlite_digest_match; production_parser_layout_consulted; unit_header_and_scientific_validation_open
+    independent_validation: full_raw_to_sqlite_canonical_digest_match_by_committed_header_derived_auditor; scientific_covariance_validity_and_uncertainty_propagation_open
 literature_screen:
   status: targeted_screen_complete_not_systematic
   report: research/literature/R16_R01_R02_2026-12-05.md
@@ -104,11 +104,11 @@ symmetry_preregistration:
   independent_test_A_blocks: 2
   analysis_gate: "No physical mirror score: model lineages are not yet imported and the key set is too sparse for a meaningful block-bootstrap claim."
 latest_iteration:
-  id: I083
-  report: research/iterations/I083.md
+  id: I084
+  report: research/iterations/I084.md
   date_utc: 2026-12-06
   formal_framework_iteration: iterations/I-0003.md
-  status: I083_FULL_RAW_TO_SQLITE_CANONICAL_DIGEST_MATCH; PARSER_LAYOUT_SPEC_NOT_BLIND; UNIT_HEADER_NOT_INDEPENDENTLY_CHECKED; SCIENTIFIC_COVARIANCE_VALIDITY_OPEN
+  status: I084_REPRODUCIBLE_RAW_TO_SQLITE_IMPORT_MATCH; SCIENTIFIC_COVARIANCE_VALIDITY_AND_PHYSICAL_VALIDATION_OPEN
   implementation_progress_pct: 25
   independent_validation_progress_pct: 25
 environment_observed:
