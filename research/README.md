@@ -24,7 +24,9 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 **Następny krok:** dla R02 znaleźć opublikowane obliczenia sparowane z udokumentowanym pochodzeniem, ablacją Coulomba/CSB i porównywalnymi niepewnościami; dla R01 pozyskać publiczne listy samych identyfikatorów oraz reguły selekcji. Zachować status niezweryfikowany, dopóki nie będzie sprawdzalnej proweniencji. Kontakt z autorami wymaga odrębnej autoryzacji użytkownika.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I051.md` i odpowiadające im prerejestracje.
+I052 zaktualizowało syntezę I016: I014/I015 pozostają warunkowo zamknięte, H00 pozostaje domyślne, a Q-0001 należy do autora. Następny wykonalny krok: prerejestrowany, metadanych-only audyt schematu i warunków użycia danych R04.
+
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I052.md` i odpowiadające im prerejestracje.
 
 ## Pilot geometrii abstrakcyjnej
 
