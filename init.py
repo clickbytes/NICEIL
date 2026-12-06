@@ -101,6 +101,30 @@ def self_test():
         for label, extra in (("with the example removed", []), ("with the example kept", ["--keep-examples"])):
             copy = os.path.join(tmp, "copy" + str(len(extra)))
             shutil.copytree(ROOT, copy, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache"))
+            # Test the initializer against its worked-example fixture. Later project
+            # records belong to this repository, not to a newly named project.
+            ledger_lines = R.read_text(os.path.join(copy, R.LEDGER)).splitlines()
+            fixture_ids = set()
+            for entry in ledger_lines:
+                if entry == "I-0001":
+                    fixture_ids.add(entry)
+                    break
+                if not entry.startswith("#") and entry:
+                    fixture_ids.add(entry)
+            for kind in R.KINDS.values():
+                folder = os.path.join(copy, kind["folder"])
+                for name in os.listdir(folder):
+                    path = os.path.join(folder, name)
+                    if not name.endswith(".md"):
+                        continue
+                    if name[:-3] not in fixture_ids:
+                        os.remove(path)
+            ledger = os.path.join(copy, R.LEDGER)
+            R.write_text(ledger, "\n".join(line for line in ledger_lines if line.startswith("#") or line in fixture_ids) + "\n")
+            changelog = os.path.join(copy, "CHANGELOG.md")
+            log = R.read_text(changelog)
+            log = re.sub(r"^## 0\.3\.0 .*?(?=^## 0\.1\.0 )", "", log, flags=re.M | re.S)
+            R.write_text(changelog, log)
             run = lambda *a: subprocess.run([sys.executable] + list(a), cwd=copy, capture_output=True, text=True)
             r = run("init.py", "--name", "A Test Project", "--slug", "a-test-project",
                     "--author", "A. Tester", "--repo", "tester/a-test-project", *extra)
