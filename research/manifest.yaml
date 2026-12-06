@@ -104,11 +104,11 @@ symmetry_preregistration:
   independent_test_A_blocks: 2
   analysis_gate: "No physical mirror score: model lineages are not yet imported and the key set is too sparse for a meaningful block-bootstrap claim."
 latest_iteration:
-  id: I042
-  report: research/iterations/I042.md
+  id: I043
+  report: research/iterations/I043.md
   date_utc: 2026-12-06
   formal_framework_iteration: iterations/I-0003.md
-  status: KNOWN_FORMALISM_SCREENED; MPF_INCREMENTAL_VALUE_UNTESTED
+  status: R04_DATA_FEASIBILITY_PARTIAL; R03_INCREMENTAL_VALUE_UNTESTED
   implementation_progress_pct: 25
   independent_validation_progress_pct: 25
 environment_observed:
@@ -126,3 +126,4 @@ limitations:
   - "I040 mirror-mask metrics use only 574-719 mirror-complete keys from a 7,816-key common model domain; no comparable pointwise model uncertainty is available."
   - "I041's source renderer exposed numerical tables while screening two R02 candidates; those sources were excluded from that iteration's eligibility assessment."
   - "No comparable FRDM/HFB uncertainty distributions were available; I006 reports model disagreement without calibrated significance."
+  - "I043 source rendering returned a prohibited correlation table from one alpha-lifetime ML paper; that paper was excluded from substantive assessment and no numerical outcome was used."
