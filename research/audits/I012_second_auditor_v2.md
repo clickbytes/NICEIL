@@ -27,7 +27,7 @@ NUBASE header declares these fields and units: A; Z plus state code; A-element/s
 
 ## Independent procedure and actual commands
 
-A reproducible Python 3.13 standard-library script is committed alongside this report as `research/audits/I012_second_auditor_v2_reproduce.py`, SHA-256 `ecbadf6722df6d453b34ae7c4b03b01f5f5ce65d53ed3f6d79a39751517602ca`. It imports no NICEIL modules. It identifies AME records from the declared integer identity fields, slices the NUBASE fixed-column identity, separately classifies raw mass tokens, checks duplicates and source lines, asserts complete normalized source-line coverage, and compares normalized identities, raw lines, and mass-status mappings. The exact command is:
+A reproducible Python 3.13 standard-library script is committed alongside this report as `research/audits/I012_second_auditor_v2_reproduce.py`, SHA-256 `f85a2a6ec3ae3c1d255b35ad5a6fbb710da6c6b829ed6f1de88000e6c52f081a`. It imports no NICEIL modules. It identifies AME records from the declared integer identity fields, slices the NUBASE fixed-column identity, separately classifies raw mass tokens, checks duplicates and source lines, asserts complete normalized source-line coverage, and compares normalized identities, raw lines, and mass-status mappings. The exact command is:
 
 Commands executed:
 

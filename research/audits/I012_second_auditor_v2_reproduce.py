@@ -74,7 +74,7 @@ def main():
         if edition == "AME2026":
             out["sources"][edition]["identity_matches"] = sum((by_line[x["source_line"]][2][0], by_line[x["source_line"]][2][1], by_line[x["source_line"]][3]) == (x["Z"], x["N"], x["A"]) for x in norm)
         else:
-            out["sources"][edition]["identity_matches"] = sum(by_line[x["source_line"]][2] == (x["A"], x["Z"], x["state_code"], x["state_symbol"]) for x in norm)
+            out["sources"][edition]["identity_matches"] = sum(by_line[x["source_line"]][2] == (x["A"], x["Z"], int(x["state_code"]), x["state_symbol"]) for x in norm)
         out["sources"][edition]["raw_line_matches"] = sum(by_line[x["source_line"]][1] == x["raw_line"] for x in norm)
         status_pairs = []
         for x in norm:
