@@ -1,0 +1,240 @@
+{
+  "constant_baseline": {
+    "test": {
+      "MAE_MeV": 27.790652227718002,
+      "RMSE_MeV": 33.74603817345151,
+      "mean_signed_error_MeV": 15.814805393105779,
+      "median_absolute_error_MeV": 26.9988815,
+      "n": 384,
+      "p90_absolute_error_MeV": 52.05660060987662
+    },
+    "train": {
+      "MAE_MeV": 38.351954353835325,
+      "RMSE_MeV": 45.86869718421843,
+      "mean_signed_error_MeV": 2.8970626565325975e-15,
+      "median_absolute_error_MeV": 36.161449000000005,
+      "n": 1864,
+      "p90_absolute_error_MeV": 67.2662483901234
+    },
+    "validation": {
+      "MAE_MeV": 32.98295538435747,
+      "RMSE_MeV": 43.31923953997868,
+      "mean_signed_error_MeV": 1.8364534871556821,
+      "median_absolute_error_MeV": 27.464496499999996,
+      "n": 430,
+      "p90_absolute_error_MeV": 63.09940439012339
+    }
+  },
+  "inputs": {
+    "bytes": 4053357,
+    "sha256": "1071b7a4eebf07f82e5f260fbd1e4f7bce7df4756c27770d70af184d16ac6acf"
+  },
+  "n_total": 2678,
+  "negative_control_note": "The preregistered shuffled-label check is not identifiable for the fixed, non-fitted primary predictor; a permutation leaves a target-independent predictor unchanged. Constant train-mean baseline is reported instead. No shuffle result is claimed.",
+  "notes": [
+    "AME evaluated table diagnostic; not independent raw-experiment validation.",
+    "No fitting, tuning, estimates, or NUBASE features.",
+    "Electron binding-energy difference is omitted under frozen atomic-mass convention."
+  ],
+  "primary": {
+    "test": {
+      "MAE_MeV": 5.7538594106803,
+      "RMSE_MeV": 6.44246077255141,
+      "mean_signed_error_MeV": -4.642071381939691,
+      "median_absolute_error_MeV": 6.071235246661349,
+      "n": 384,
+      "p90_absolute_error_MeV": 9.797413461565938
+    },
+    "train": {
+      "MAE_MeV": 6.850399358675334,
+      "RMSE_MeV": 7.984270955215082,
+      "mean_signed_error_MeV": -5.438842069103757,
+      "median_absolute_error_MeV": 6.773152221136652,
+      "n": 1864,
+      "p90_absolute_error_MeV": 12.192759835153538
+    },
+    "validation": {
+      "MAE_MeV": 6.267760525600452,
+      "RMSE_MeV": 7.268374043355622,
+      "mean_signed_error_MeV": -5.082966453632852,
+      "median_absolute_error_MeV": 6.128336167414542,
+      "n": 430,
+      "p90_absolute_error_MeV": 11.808499476271479
+    }
+  },
+  "protocol": "E02/E02_atomic_mass_conversion_v1.3",
+  "source": "external/reference_data/normalized/ame2026.jsonl",
+  "split_counts": {
+    "test": 384,
+    "train": 1864,
+    "validation": 430
+  },
+  "strata": {
+    "A": {
+      "100": {
+        "MAE_MeV": 4.678647248130515,
+        "RMSE_MeV": 5.174558933705669,
+        "mean_signed_error_MeV": -3.711691265754172,
+        "median_absolute_error_MeV": 5.3258163851566,
+        "n": 53,
+        "p90_absolute_error_MeV": 7.236952533700602
+      },
+      "120": {
+        "MAE_MeV": 5.135671788505679,
+        "RMSE_MeV": 5.8729247732474885,
+        "mean_signed_error_MeV": 2.8928055052341892,
+        "median_absolute_error_MeV": 5.156751697876537,
+        "n": 34,
+        "p90_absolute_error_MeV": 8.974549129000962
+      },
+      "140": {
+        "MAE_MeV": 8.267012882809512,
+        "RMSE_MeV": 8.417061020145207,
+        "mean_signed_error_MeV": -8.267012882809512,
+        "median_absolute_error_MeV": 8.159093021710973,
+        "n": 33,
+        "p90_absolute_error_MeV": 10.310446793901548
+      },
+      "160": {
+        "MAE_MeV": 7.911639275887743,
+        "RMSE_MeV": 8.069442475448541,
+        "mean_signed_error_MeV": -7.911639275887743,
+        "median_absolute_error_MeV": 7.760208917603478,
+        "n": 49,
+        "p90_absolute_error_MeV": 10.04011284143128
+      },
+      "180": {
+        "MAE_MeV": 8.444625680422986,
+        "RMSE_MeV": 8.613491177951275,
+        "mean_signed_error_MeV": -8.444625680422986,
+        "median_absolute_error_MeV": 8.764493869266147,
+        "n": 49,
+        "p90_absolute_error_MeV": 10.361361484888835
+      },
+      "20": {
+        "MAE_MeV": 2.527527130801086,
+        "RMSE_MeV": 3.0357868365551344,
+        "mean_signed_error_MeV": -2.0987187611262743,
+        "median_absolute_error_MeV": 2.27895150120397,
+        "n": 23,
+        "p90_absolute_error_MeV": 4.863868410786356
+      },
+      "200": {
+        "MAE_MeV": 3.045334001423884,
+        "RMSE_MeV": 3.9307688022648732,
+        "mean_signed_error_MeV": -2.8938407592734845,
+        "median_absolute_error_MeV": 2.431761493328006,
+        "n": 28,
+        "p90_absolute_error_MeV": 6.971031913516357
+      },
+      "240": {
+        "MAE_MeV": 11.708804806147551,
+        "RMSE_MeV": 11.709157412581405,
+        "mean_signed_error_MeV": -11.708804806147551,
+        "median_absolute_error_MeV": 11.734075339447998,
+        "n": 4,
+        "p90_absolute_error_MeV": 11.800737881251692
+      },
+      "40": {
+        "MAE_MeV": 3.9657077931701616,
+        "RMSE_MeV": 4.260262685342159,
+        "mean_signed_error_MeV": -2.0483556008587516,
+        "median_absolute_error_MeV": 3.9959898398125198,
+        "n": 33,
+        "p90_absolute_error_MeV": 6.184402125835646
+      },
+      "60": {
+        "MAE_MeV": 5.476834063778282,
+        "RMSE_MeV": 6.030260553330323,
+        "mean_signed_error_MeV": -5.387546850538225,
+        "median_absolute_error_MeV": 5.7286862222133905,
+        "n": 27,
+        "p90_absolute_error_MeV": 8.634165619976613
+      },
+      "80": {
+        "MAE_MeV": 4.777488011366124,
+        "RMSE_MeV": 5.255006095874777,
+        "mean_signed_error_MeV": -4.328038450644516,
+        "median_absolute_error_MeV": 4.923318020775767,
+        "n": 51,
+        "p90_absolute_error_MeV": 7.46085423868854
+      }
+    },
+    "neutron_richness": {
+      "-10": {
+        "MAE_MeV": 2.466672088766369,
+        "RMSE_MeV": 3.027712191541619,
+        "mean_signed_error_MeV": -1.9475882728442282,
+        "median_absolute_error_MeV": 2.1416559160952993,
+        "n": 19,
+        "p90_absolute_error_MeV": 5.2422927085440705
+      },
+      "0": {
+        "MAE_MeV": 4.895599594734545,
+        "RMSE_MeV": 5.390280630287428,
+        "mean_signed_error_MeV": -4.106278246341553,
+        "median_absolute_error_MeV": 4.863868410786356,
+        "n": 79,
+        "p90_absolute_error_MeV": 8.221523704689588
+      },
+      "10": {
+        "MAE_MeV": 5.60223293149671,
+        "RMSE_MeV": 6.020909019484747,
+        "mean_signed_error_MeV": -4.935714342678772,
+        "median_absolute_error_MeV": 6.153409087874557,
+        "n": 101,
+        "p90_absolute_error_MeV": 7.834859854937358
+      },
+      "20": {
+        "MAE_MeV": 6.888056731631466,
+        "RMSE_MeV": 7.735691042573203,
+        "mean_signed_error_MeV": -6.474038257839753,
+        "median_absolute_error_MeV": 8.970719742027015,
+        "n": 91,
+        "p90_absolute_error_MeV": 10.279568860672786
+      },
+      "30": {
+        "MAE_MeV": 7.059160437789708,
+        "RMSE_MeV": 7.222810153571011,
+        "mean_signed_error_MeV": -3.2236642714622423,
+        "median_absolute_error_MeV": 7.283087379097431,
+        "n": 64,
+        "p90_absolute_error_MeV": 8.8536040499724
+      },
+      "40": {
+        "MAE_MeV": 3.7041900494191133,
+        "RMSE_MeV": 5.192055049780071,
+        "mean_signed_error_MeV": -3.541043480949453,
+        "median_absolute_error_MeV": 2.1862053646045316,
+        "n": 26,
+        "p90_absolute_error_MeV": 11.566330664442518
+      },
+      "50": {
+        "MAE_MeV": 8.78224451689391,
+        "RMSE_MeV": 8.970634497394176,
+        "mean_signed_error_MeV": -8.78224451689391,
+        "median_absolute_error_MeV": 8.178604136403795,
+        "n": 4,
+        "p90_absolute_error_MeV": 11.800737881251692
+      }
+    },
+    "parity": {
+      "even-even": {
+        "MAE_MeV": 5.329506511413853,
+        "RMSE_MeV": 5.942192820796071,
+        "mean_signed_error_MeV": -3.8668020025259335,
+        "median_absolute_error_MeV": 5.604525149316686,
+        "n": 103,
+        "p90_absolute_error_MeV": 8.8536040499724
+      },
+      "other": {
+        "MAE_MeV": 5.90940513532245,
+        "RMSE_MeV": 6.616366257914159,
+        "mean_signed_error_MeV": -4.926244855532635,
+        "median_absolute_error_MeV": 6.192368029956938,
+        "n": 281,
+        "p90_absolute_error_MeV": 9.9667178837921
+      }
+    }
+  }
+}
