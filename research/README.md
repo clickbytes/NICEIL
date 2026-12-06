@@ -18,12 +18,13 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 3. **R03:** I042 wykazało w ograniczonym przeglądzie, że łańcuch energia–pochodne–odpowiedź jest standardem EDF/TDDFT; nie określono odrębnej operacji MPF ani wyniku predykcyjnego. H04 pozostaje niepotwierdzona. Następny krok to wskazanie niezależnego obserwabla odpowiedzi, źródła danych, licencji i pochodzenia modeli, a potem prerejestracja porównania z EDF/QRPA/FAM. Bez solvera i punktacji do czasu zamknięcia tych bramek.
 4. **R04:** I043–I044 wskazują wersjonowaną ścieżkę metadanych NUBASE/ENSDF, ale nie rozstrzygają licencji elektronicznych danych, pól czasu alfa częściowego względem całkowitego, pochodzenia Q ani statusu pomiaru w rekordzie. Następny krok: przypiąć wersję schematu/API i ustalić warunki użycia przed ekstrakcją. H05 nieprzetestowana; nie punktowano. I044 odnotowuje wykluczoną ekspozycję tabeli przez renderer wyszukiwarki.
 5. **R05:** I046 oddziela moment jądrowy jako obserwablę stanu od odpowiedzi Zeemana, efektów silnego pola i magnetyzacji materii. Zmiany struktury jądrowej opisane w przeglądanych obliczeniach dotyczą skrajnego reżimu astrofizycznego; nie wykazano wpływu typowych pól na globalny obrys jąder. Następny krok wymaga jednego obserwabla i środowiska, niezależnych danych/niepewności oraz prerejestracji kontroli B=0/finite-B.
-6. **R06–R13 i R15:** zaplanowane wątki wymagają osobnych pytań, przeglądu źródeł i prerejestracji przed obliczeniami. Nie uruchamiać kosztownych solverów przed kryteriami i danymi.
-7. **R16:** dotychczasowe wyszukiwanie literatury jest ukierunkowane, nie systematyczne; nie zgłaszać nowości.
+6. **R06:** I047 potwierdza, że rola 3N w anomalii granicy tlenu to znana literatura; blisko progu ważne jest też kontinuum. Nie znaleziono w tym przeglądzie w pełni audytowalnego, sparowanego porównania NN/NN+3N dla łańcucha Ca z kompletną niepewnością. Następny krok to metadane wersjonowanego pakietu danych i interakcji, bez pobierania wyników ani solvera.
+7. **R07–R13 i R15:** zaplanowane wątki wymagają osobnych pytań, przeglądu źródeł i prerejestracji przed obliczeniami. Nie uruchamiać kosztownych solverów przed kryteriami i danymi.
+8. **R16:** dotychczasowe wyszukiwanie literatury jest ukierunkowane, nie systematyczne; nie zgłaszać nowości.
 
 **Następny krok:** dla R02 znaleźć opublikowane obliczenia sparowane z udokumentowanym pochodzeniem, ablacją Coulomba/CSB i porównywalnymi niepewnościami; dla R01 pozyskać publiczne listy samych identyfikatorów oraz reguły selekcji. Zachować status niezweryfikowany, dopóki nie będzie sprawdzalnej proweniencji. Kontakt z autorami wymaga odrębnej autoryzacji użytkownika.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I046.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I047.md` i odpowiadające im prerejestracje.
 
 ## Pilot geometrii abstrakcyjnej
 
