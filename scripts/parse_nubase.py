@@ -26,7 +26,14 @@ def parse_line(line, line_number):
        "half_life_unit":raw[78:80].strip(),"half_life_unc_raw":raw[81:88].strip(),
        "spin_parity_isospin":raw[88:102].strip(),"ensdf_year":raw[102:104].strip(),
        "branching_raw":raw[119:209].strip()}
-    r["mass_excess_source_status"]=("estimated_marker" if r["mass_excess_keV"]["status"]=="estimated" else "unmarked_evaluated")
+    mass_status = r["mass_excess_keV"]["status"]
+    r["mass_excess_source_status"] = {
+        "estimated": "estimated_marker",
+        "numeric": "unmarked_evaluated",
+        "blank": "missing",
+        "not_calculable": "not_calculable",
+        "invalid": "invalid",
+    }[mass_status]
     # Keep half-life as source text: stbl, inequalities, and unit-dependent values
     # are not safely reducible to a single float without a unit/limit schema.
     r["estimated"] = any("#" in r[k] for k in ("mass_excess_keV","mass_excess_unc_keV","excitation_keV","excitation_unc_keV","half_life_raw"))

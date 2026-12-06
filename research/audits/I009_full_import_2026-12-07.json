@@ -1,0 +1,76 @@
+{
+  "AME2026": {
+    "A_min_max": [
+      1,
+      295
+    ],
+    "Z_min_max": [
+      0,
+      118
+    ],
+    "normalized_sha256": "1071b7a4eebf07f82e5f260fbd1e4f7bce7df4756c27770d70af184d16ac6acf",
+    "raw_lines": 3759,
+    "raw_sha256": "31b5d160f0680dc1df4eafa36f01bfcb7777d5144a7e37321244b42c330b2f39",
+    "records": 3723,
+    "status_counts": {
+      "atomic_mass_fraction_micro_u:estimated": 1036,
+      "atomic_mass_fraction_micro_u:numeric": 2687,
+      "atomic_mass_micro_u:estimated": 1036,
+      "atomic_mass_micro_u:numeric": 2687,
+      "atomic_mass_unc_micro_u:estimated": 1036,
+      "atomic_mass_unc_micro_u:numeric": 2687,
+      "beta_keV:estimated": 1052,
+      "beta_keV:not_calculable": 295,
+      "beta_keV:numeric": 2376,
+      "beta_unc_keV:blank": 295,
+      "beta_unc_keV:estimated": 1052,
+      "beta_unc_keV:numeric": 2376,
+      "binding_per_A_keV:estimated": 1036,
+      "binding_per_A_keV:numeric": 2687,
+      "binding_per_A_unc_keV:estimated": 1036,
+      "binding_per_A_unc_keV:numeric": 2687,
+      "mass_excess_keV:estimated": 1036,
+      "mass_excess_keV:numeric": 2687,
+      "mass_excess_unc_keV:estimated": 1036,
+      "mass_excess_unc_keV:numeric": 2687,
+      "mass_source:estimated_marker": 1036,
+      "mass_source:unmarked_evaluated": 2687,
+      "records": 3723
+    },
+    "unique_keys": 3723
+  },
+  "NUBASE2026": {
+    "A_min_max": [
+      1,
+      295
+    ],
+    "Z_min_max": [
+      0,
+      118
+    ],
+    "normalized_sha256": "4250be6419b99798ba0efe79ee2850d9f303af68c11b17ed850d039c55d2adc5",
+    "raw_lines": 6197,
+    "raw_sha256": "799a9f44904ddb83ef0e44e4313d1058f514195707aca616ed7e6789f683bd9f",
+    "records": 6151,
+    "status_counts": {
+      "excitation_keV:blank": 3723,
+      "excitation_keV:estimated": 318,
+      "excitation_keV:invalid": 19,
+      "excitation_keV:numeric": 2091,
+      "excitation_unc_keV:blank": 3742,
+      "excitation_unc_keV:estimated": 318,
+      "excitation_unc_keV:numeric": 2091,
+      "mass_excess_keV:blank": 19,
+      "mass_excess_keV:estimated": 1424,
+      "mass_excess_keV:numeric": 4708,
+      "mass_excess_unc_keV:blank": 19,
+      "mass_excess_unc_keV:estimated": 1424,
+      "mass_excess_unc_keV:numeric": 4708,
+      "mass_source:estimated_marker": 1424,
+      "mass_source:missing": 19,
+      "mass_source:unmarked_evaluated": 4708,
+      "records": 6151
+    },
+    "unique_keys": 6151
+  }
+}

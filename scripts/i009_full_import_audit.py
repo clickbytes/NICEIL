@@ -35,6 +35,12 @@ def audit(name, raw_rel, norm_rel):
             assert row["A"] == row["Z"] + row["N"] and row["nz"] == row["N"] - row["Z"], key
         else:
             assert row["A"] >= row["Z"], key
+        source_status = row["mass_excess_keV"]["status"]
+        expected_status = {
+            "estimated": "estimated_marker", "numeric": "unmarked_evaluated",
+            "blank": "missing", "not_calculable": "not_calculable", "invalid": "invalid",
+        }[source_status]
+        assert row["mass_excess_source_status"] == expected_status, (name, key, source_status)
         z_values.append(row["Z"])
         a_values.append(row["A"])
         counts["mass_source:" + row["mass_excess_source_status"]] += 1
