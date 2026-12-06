@@ -8,17 +8,22 @@ experiments:
     result: pass
     scope: "Demonstration SEMF, not validation of physical nuclear boundaries"
   - id: E01
-    status: selected_publisher_source_validation_pass_full_file_review_open
+    status: completed_versioned_source_import_and_scoped_independent_review
     preregistration: preregistrations/E01_E02.yaml
     publisher_sample_audit: research/audits/AME_NUBASE_publisher_sample_check_2026-12-05.md
-    gate: "AME2026/NUBASE2026 and covariance snapshots have manifests, checksums and parser reports; 10 seeded random and four boundary AME/NUBASE records match direct Argonne files. Full-file review remains open."
+    independent_review: research/iterations/I012.md
+    parser_correction: research/iterations/I023.md
+    gate: "AME2026/NUBASE2026 and covariance imports have versioned manifests and integrity audits. I012 independently reviewed raw source identities/statuses and direct-source agreement; I023 corrected NUBASE estimated flags. Every numeric conversion and scientific evaluation value was not independently audited."
   - id: E02
-    status: frozen_keys_only_no_physical_scoring
-    preregistration: preregistrations/E01_E02.yaml
-    symmetry_preregistration: research/preregistrations/R01_R02_symmetry_v1.0.1.md
-    base_frozen_preregistration: research/preregistrations/R01_R02_symmetry_v1.md
-    frozen_manifest: external/reference_data/splits/r01r02_v1/frozen_manifest.json
-    gate: "Keys are frozen. Model lineage and test-set adequacy gate any physical score."
+    title: "Fixed-coefficient SEMF mass benchmark"
+    status: completed_with_independent_computational_reproduction
+    preregistrations: [research/preregistrations/E02_atomic_mass_conversion_v1.3.md, research/preregistrations/I026_E02_independent_replication.md, research/preregistrations/I026b_E02_Go_cross_environment.md]
+    implementation: scripts/e02_semf_benchmark.py
+    independent_replication: scripts/i026_replicate_e02.go
+    report: research/iterations/I025.md
+    replication_report: research/iterations/I026.md
+    output: research/outputs/e02_semf_benchmark_v1.3_2026-12-06.json
+    gate: "Fixed SEMF equation, units and selection masks are implemented; Go 1.24.4 independently reproduces Python 3.13.5 aggregates; held-out AME2026 errors are reported. This validates the specified baseline implementation and reproducibility only, not prospective physical prediction or independent raw measurements."
   - id: E03
     status: not_run
     gate: "At least two comparable mass models, explicit boundary masks, expanded grids and controls"
@@ -65,6 +70,7 @@ experiments:
     invalid_initial_run: research/outputs/md_geometry_stability_invalid_run_001/run_manifest.json
     physical_inference: none
   - id: E08
+    namespace_note: "Iteration-local legacy ID for I006; distinct from master-brief E08 (asymmetry and CSB). Historical report IDs are retained."
     title: "I006 FRDM2012/HFB-24 common-domain disagreement atlas and R01 v2 lineage coverage audit"
     status: completed_descriptive_scope_only
     iteration: I006

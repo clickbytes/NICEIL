@@ -22,7 +22,9 @@ repository:
   git_metadata_present: true
   git_commands_work: true
   note: "Git metadata was recreated from the current workspace snapshot because no previous .git directory or history was available; reconstructed base commit workspace-snapshot is not verified as the original 0.1.0 release"
-  current_branch: "version/0.3"
+  current_branch: "main"
+  last_state_reconciliation_preregistration: research/preregistrations/I036_roadmap_state_reconciliation.md
+  state_reconciliation_preregistration_commit: fec99f7
   recovered_base_commit: "not independently verifiable"
 pilot_study:
   name: "Abstract Gaussian M_d symmetry and projection pilot"
@@ -55,7 +57,7 @@ data_imports:
     normalized_sha256: 1071b7a4eebf07f82e5f260fbd1e4f7bce7df4756c27770d70af184d16ac6acf
     parser: AME-whitespace-tail-v2
     runtime_download: complete_from_official_AMDC_mirror
-    independent_validation: selected_publisher_samples_pass_full_file_review_open
+    independent_validation: source_identity_status_and_publisher_review_pass_numeric_conversion_scope_limited
     publisher_sample_audit: research/audits/AME_NUBASE_publisher_sample_check_2026-12-05.md
     historical_AME2020: fetched_raw_not_parsed_or_scored
     historical_NUBASE2020: not_fetched
@@ -69,10 +71,10 @@ data_imports:
     raw_bytes: 802683
     raw_sha256: 799a9f44904ddb83ef0e44e4313d1058f514195707aca616ed7e6789f683bd9f
     normalized_records: 6151
-    normalized_sha256: 5ed6d91b6078dd3178e70bb24c06da5e11d8876641433e8374c7f7829eef4b1c
-    parser: NUBASE-fixed-columns-v2
+    normalized_sha256: 591b57996febe409d90ab2394f1eb9844d448da983d6e4f22c5d8b8128043fa0
+    parser: NUBASE-fixed-columns-v3
     runtime_download: complete_from_official_AMDC_mirror
-    independent_validation: selected_publisher_samples_pass_full_file_review_open
+    independent_validation: source_identity_status_and_publisher_review_pass_numeric_conversion_scope_limited
     publisher_sample_audit: research/audits/AME_NUBASE_publisher_sample_check_2026-12-05.md
   AME_covariance:
     status: imported_parsed_internal_and_selected_paper_excerpt_checked
@@ -102,13 +104,13 @@ symmetry_preregistration:
   independent_test_A_blocks: 2
   analysis_gate: "No physical mirror score: model lineages are not yet imported and the key set is too sparse for a meaningful block-bootstrap claim."
 latest_iteration:
-  id: I006
-  report: research/iterations/I006.md
+  id: I036
+  report: research/iterations/I036.md
   date_utc: 2026-12-06
   formal_framework_iteration: iterations/I-0003.md
-  status: TESTED_descriptive_only
-  implementation_progress_pct: 15
-  independent_validation_progress_pct: 10
+  status: TESTED_roadmap_state_reconciliation; R01_R02_scientific_gates_unscored
+  implementation_progress_pct: 25
+  independent_validation_progress_pct: 25
 environment_observed:
   python: "3.13.5"
   numpy: "2.2.4"
@@ -117,7 +119,8 @@ limitations:
   - "No raw source HTML or executable NCE-SIM code is present in the workspace inventory."
   - "R16 is a targeted R01/R02 screen, not a systematic or exhaustive review."
   - "The source pages did not identify an explicit license for the electronic AME/NUBASE files; local snapshots are not redistributed."
-  - "Five seeded random and two boundary rows per AME/NUBASE table were checked against direct Argonne files; no independent full-file auditor has reviewed every row or parser rule."
+  - "I012 independently reviewed complete raw-to-source identity/status mappings and direct publisher files; every numeric conversion and scientific value was not independently audited."
   - "Only 6 strict mirror pairs remain in the final test split, across 2 A-blocks; no physical mirror score is computed."
   - "FRDM2012 and HFB-24 exact complete fit-membership lists were not recovered; I006 R01 v2 coverage counts are descriptive feasibility counts, not independent prediction eligibility."
+  - "The 64-member DRHFB and 74-member GP evaluation key lists remain unverified; I035 search snippets exposed aggregate claims and its results do not qualify either cohort."
   - "No comparable FRDM/HFB uncertainty distributions were available; I006 reports model disagreement without calibrated significance."

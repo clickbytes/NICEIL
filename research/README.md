@@ -1,23 +1,30 @@
 # NICEIL research state
 
-Stan prac w `research/` jest audytowalnym rejestrem wykonanych iteracji. Dokumenty źródłowe w katalogu głównym pozostają specyfikacją. Statusy postępu liczą wyłącznie zamknięte bramki roadmapy.
+Stan i historia iteracji znajdują się w `research/`; specyfikację programu zawiera `NICEIL_MASTER_RESEARCH.md`. Statusy i procenty pochodzą wyłącznie z zamkniętych bramek roadmapy, nie z czasu pracy ani liczby raportów.
+
+## Bramy i postęp
+
+- **P0 — specyfikacja i audyt: zaliczony** w zakresie niezależnego audytu źródeł/protokołu opisanego w I012 i I024.
+- **P1 — dane referencyjne: zaliczony** w zakresie wersjonowanego importu, integralności, statusów i sprawdzeń źródłowych opisanych w I002, I012 i I023.
+- **P2 — model zerowy: zaliczony** dla stałego SEMF z jednostkami i maskami; niezależna implementacja Go odtworzyła benchmark holdout zgodnie z I025/I026.
+- **Postęp ważony:** 25% implementacji, 25% niezależnej reprodukcji/walidacji bramek roadmapy.
+
+Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia stały, demonstracyjny model na ewaluowanej tabeli AME2026; nie jest testem prospektywnym ani walidacją względem niezależnych surowych pomiarów. Każdy zakres i ograniczenie opisują raporty iteracji.
 
 ## Aktywne priorytety
 
-1. P0: pochodzenie i integralność wejść (R14), niezależny pełny przegląd AME/NUBASE i dalszy przegląd literatury (R16).
-2. P1: oficjalne, wersjonowane dane AME/NUBASE, a następnie benchmark modelu zerowego.
-3. R01: po I006 znaleźć model z audytowalną listą treningową i późniejszymi predykcjami; nie punktować v1 ani obecnych tabel na holdoucie.
-4. R02: przygotować jawny amendment ze znakiem i poprawką mas atomowych/electron binding przed jakimkolwiek scoringiem; v1 pozostaje zamrożony.
+1. **R01:** zdobyć autorytatywne listy dokładnych członków dopasowania i wykluczeń porównywalnych modeli oraz identity-only listy kohort DRHFB-64/GP-74. Dopiero po audycie członkostwa można ponownie rozważyć prerejestrację testu. I011–I035 nie otworzyły testu; I035 odnotowuje odchylenie po ekspozycji wyszukiwarki na zagregowane fragmenty abstraktów.
+2. **R02:** znaleźć porównywalną, opublikowaną parę M0/M1 z jawnym pochodzeniem i konwencją; I033 nie znalazł pary spełniającej zamrożone kryteria. Nie punktować.
+3. **R03–R13 i R15:** zaplanowane wątki wymagają osobnych pytań, przeglądu źródeł i prerejestracji przed obliczeniami. Nie uruchamiać kosztownych solverów przed kryteriami i danymi.
+4. **R16:** dotychczasowe wyszukiwanie literatury jest ukierunkowane, nie systematyczne; nie zgłaszać nowości.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`.
-# Current abstract-geometry pilot
+**Następny krok:** pozyskać w publicznym, identity-only źródle albo od autorów wymagane listy i reguły selekcji; zachować status niezweryfikowany, dopóki nie będzie sprawdzalnej proweniencji. Kontakt z autorami wymaga odrębnej autoryzacji użytkownika.
 
-- Definition and preregistered metrics: [`M_D_MODEL.md`](M_D_MODEL.md)
-- Execution report and limits: [`MD_PILOT_REPORT.md`](MD_PILOT_REPORT.md)
-- Experiment registry: [`experiments.yaml`](experiments.yaml) (E06)
-- Reproduction command: `python3 scripts/md_geometry_pilot.py --draws 5000 --replicates 3 --seed 20261205`
-- Outputs: `outputs/md_geometry_pilot/` (CSV metrics/summary and 2D/3D SVG projection sheets)
-- Framework links: Q-0003, C-0003, T-0002 (literature review), T-0003 (Git metadata blocker)
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I036.md` i odpowiadające im prerejestracje.
 
-This M_d pilot is a mathematical visualization control. It does not assign physical meaning to coordinates and does not provide evidence about nuclear shapes.
+## Pilot geometrii abstrakcyjnej
 
+- Definicja i metryki: [`M_D_MODEL.md`](M_D_MODEL.md)
+- Raport i ograniczenia: [`MD_PILOT_REPORT.md`](MD_PILOT_REPORT.md)
+- Rejestr eksperymentów: [`experiments.yaml`](experiments.yaml) (E06/E07)
+- Pilot jest matematycznym testem projekcji; nie przypisuje współrzędnym znaczenia fizycznego i nie stanowi dowodu o kształcie jąder.
