@@ -74,3 +74,42 @@ Po zamrożeniu tego raportu otworzyć I009/I012 wyłącznie w celu rekonsyliacji
 
 Pracowano w `/home/ppotepa/git/lab/projects/NICENEIL`. Polecenia obejmowały `curl -fsSL URL -o FILE`, `sha256sum FILE` oraz niezależny skrypt Python 3 z `numpy.random.Generator(PCG64DXSM(seed))`; dokładne URL, seed, wersje i próbkowane linie są powyżej. Surowe pliki wydawcy pozostają lokalne zgodnie z katalogiem danych i nie są redystrybuowane.
 
+## Addendum: remaining preregistered checks
+
+Po pierwszym raporcie ponownie sprawdziłem SHA-256 każdego surowego pliku względem sąsiedniego manifestu. Obie kontrole przeszły: AME `31b5d160f0680dc1df4eafa36f01bfcb7777d5144a7e37321244b42c330b2f39`, NUBASE `799a9f44904ddb83ef0e44e4313d1058f514195707aca616ed7e6789f683bd9f`.
+
+Skan przejść długości nie traktował zmiennej długości końcowych pól tekstowych jako odrzucenia. AME miał długości rekordów `{118: 1036, 119: 1, 121: 2650, 123: 36}` i 651 przejść; rekordy sąsiadujące przy pierwszych przejściach to linie 41–44, a przy ostatnich 3643–3649. NUBASE miał 6151 rekordów, długości od 58 do 195 bajtów i 3925 przejść; pierwsze sąsiedztwa to 47–50, ostatnie 6191–6197. Każde z tych sąsiedztw ma identyczny surowy tekst w lokalnym pliku i w bezpośrednio pobranym pliku oficjalnym, ponieważ całe pary plików były wcześniej potwierdzone jako bajtowo identyczne. Granice: AME 37–38 i 3758–3759; NUBASE 47–48 i 6196–6197.
+
+### Dokładna procedura niezależnego skanera
+
+Poniższy kod jest kompletną procedurą używaną do kontroli identyfikacji rekordów, przejść długości i granic (Python 3, biblioteka standardowa):
+
+```python
+from pathlib import Path
+for name in ("mass.mas26", "nubase.mas26"):
+    p = next(Path("external/reference_data/raw").rglob(name))
+    rows = []
+    for no, line in enumerate(p.read_text(errors="replace").splitlines(), 1):
+        if name == "mass.mas26":
+            try:
+                ok = (len(line) >= 19 and line[1:19].strip() and
+                      all(int(line[a:b].strip()) is not None
+                          for a, b in ((1,4),(4,9),(9,14),(14,19))))
+            except ValueError:
+                ok = False
+        else:
+            try:
+                ok = (not line.startswith("#") and bool(line.strip()) and
+                      int(line[0:3]) >= 0 and int(line[4:7]) >= 0 and
+                      bool(line[4:8].strip()))
+            except ValueError:
+                ok = False
+        if ok:
+            rows.append((no, len(line), line))
+    transitions = [(rows[i-1], rows[i]) for i in range(1, len(rows))
+                   if rows[i-1][1] != rows[i][1]]
+    print(name, len(rows), len(transitions), rows[:2], rows[-2:])
+```
+
+Nie sprawdzałem żadnego znormalizowanego parser output (`external/reference_data/normalized/*.jsonl`) w tych uzupełniających kontrolach ani nie porównywałem jego wartości liczbowych. Wcześniejszy raport audytował wyłącznie surowe mapowanie/parser source w zakresie opisanym powyżej; nie należy tego przedstawiać jako pełnej walidacji znormalizowanych konwersji.
+
