@@ -1,7 +1,7 @@
 schema: "R01-R16 as defined in NICEIL_MASTER_RESEARCH.md"
 threads:
   - {id: R01, priority: P0, status: active, next: "I018-I022 did not establish exact author-confirmed training membership or a common independent stencil; I028-I035 did not verify identity-only keys for the DRHFB-64 or GP-74 cohorts (I035 has a documented search-snippet protocol deviation). Next admissible source is a separately published identity-only list or author-provided exact cohort and fit-member manifests. Keep frozen v1 untouched; no prediction scoring."}
-  - {id: R02, priority: P0, status: active, next: "I037 derives the exact exchange-breaking Coulomb term in didactic SEMF; this is algebraic, not physical evidence. I038 stopped before value access; I039 corrected the I006 hash typo without altering the failed iteration. Next preregister fresh descriptive raw-coordinate mirror masks; keep frozen test unscored and H02 unresolved."}
+  - {id: R02, priority: P0, status: active, next: "I037 derives the exact exchange-breaking Coulomb term in didactic SEMF; I040's model-mask Jaccard uses only 574-719 mirror-complete keys and cannot isolate a cause. I033 found no matched M0/M1 pair. Next identify published paired calculations with documented provenance, a Coulomb/CSB ablation and comparable uncertainties; keep frozen test unscored and H02 unresolved."}
   - {id: R03, priority: P1, status: planned}
   - {id: R04, priority: P1, status: planned}
   - {id: R05, priority: P1, status: planned}

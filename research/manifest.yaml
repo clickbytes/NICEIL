@@ -104,11 +104,11 @@ symmetry_preregistration:
   independent_test_A_blocks: 2
   analysis_gate: "No physical mirror score: model lineages are not yet imported and the key set is too sparse for a meaningful block-bootstrap claim."
 latest_iteration:
-  id: I039
-  report: research/iterations/I039.md
+  id: I040
+  report: research/iterations/I040.md
   date_utc: 2026-12-06
   formal_framework_iteration: iterations/I-0003.md
-  status: SOURCE_HASH_DOCUMENTATION_ERRATUM_RECORDED; R01_R02_scientific_gates_unscored
+  status: DESCRIPTIVE_MODEL_MASK_OVERLAP_LOW_MIRROR_COVERAGE; R01_R02_HOLDOUTS_CLOSED
   implementation_progress_pct: 25
   independent_validation_progress_pct: 25
 environment_observed:
@@ -123,4 +123,5 @@ limitations:
   - "Only 6 strict mirror pairs remain in the final test split, across 2 A-blocks; no physical mirror score is computed."
   - "FRDM2012 and HFB-24 exact complete fit-membership lists were not recovered; I006 R01 v2 coverage counts are descriptive feasibility counts, not independent prediction eligibility."
   - "The 64-member DRHFB and 74-member GP evaluation key lists remain unverified; I035 search snippets exposed aggregate claims and its results do not qualify either cohort."
+  - "I040 mirror-mask metrics use only 574-719 mirror-complete keys from a 7,816-key common model domain; no comparable pointwise model uncertainty is available."
   - "No comparable FRDM/HFB uncertainty distributions were available; I006 reports model disagreement without calibrated significance."

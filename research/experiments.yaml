@@ -30,7 +30,10 @@ experiments:
   - id: E04
     status: algebraic_identity_documented_physical_test_not_run
     analytic_derivation: research/iterations/I037.md
-    latest_attempt: research/iterations/I039.md
+    descriptive_model_mask_analysis: research/iterations/I040.md
+    analysis_script: scripts/i040_mirror_mask_geometry.py
+    aggregate_output_sha256: 9afab643396fb5252b2cef8dcf1f2d0fcdd4d4a56cbfa811a1cb9e5f3dba895f
+    latest_attempt: research/iterations/I040.md
     gate: "E00 lambda scan is algebraic demonstration; physical conclusions await realistic Hamiltonian/model and masks"
   - id: E05
     status: not_run
