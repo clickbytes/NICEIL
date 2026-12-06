@@ -4,11 +4,11 @@ This is a research compendium. What the project knows is held in records, one fi
 
 ## Multidimensional landscape
 
-[![Three-dimensional projections of the NICEIL Gaussian landscape pilot across the sampled dimensions](research/outputs/md_geometry_pilot/projections_3d.svg)](research/outputs/md_geometry_pilot/projections_3d.svg)
+[![NICEIL separation landscape with the margin and a comparison of both mass models](research/outputs/i005/separation-landscape.png)](research/outputs/i005/separation-landscape.png)
 
-Each row projects samples from the same ambient dimension into a common view. The three columns compare isotropic, anisotropic and translated Gaussian controls. The axes are dimensionless and the plotted samples are synthetic.
+The left panel shows the two-particle separation margin of the finite-range droplet model in MeV. The dashed outline marks zero height. The right panel shows where the two mass models disagree on whether both separation energies are positive. Both panels use the shared domain with complete mass entries.
 
-[Two-dimensional projections](research/outputs/md_geometry_pilot/projections_2d.svg) · [Model and projection definitions](research/M_D_MODEL.md) · [Pilot results](research/MD_PILOT_REPORT.md)
+[Comparison and limitations](research/iterations/I005.md) · [Gaussian pilot projections](research/MD_PILOT_REPORT.md)
 
 ## What the project proposes
 

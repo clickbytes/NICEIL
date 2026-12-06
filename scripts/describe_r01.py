@@ -2,7 +2,6 @@
 """Compare model masks on shared, explicitly bounded domains."""
 import json
 from decimal import Decimal
-from pathlib import Path
 
 from audit_i004 import DATA, digest, stencil
 
@@ -10,7 +9,7 @@ ME_N = Decimal("8071.31807")
 ME_H = Decimal("7288.97108")
 
 
-def main():
+def load_models():
     directory = DATA / "model_audits/i003"
     frdm = directory / "frdm2012.json"
     hfb = directory / "hfb24-dat"
@@ -24,6 +23,11 @@ def main():
             if fields[9] != "999.99":
                 masses_h[z, a-z] = Decimal(fields[9]) * 1000
 
+    return frdm, hfb, masses_f, masses_h
+
+
+def main():
+    frdm, hfb, masses_f, masses_h = load_models()
     common = masses_f.keys() & masses_h.keys()
     summary = []
     for bounds in [None, (110, 110), (100, 110), (110, 100)]:
