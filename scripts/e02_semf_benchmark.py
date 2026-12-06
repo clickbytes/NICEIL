@@ -7,7 +7,7 @@ import statistics
 from pathlib import Path
 
 DATA = Path("external/reference_data/normalized/ame2026.jsonl")
-ME_H, ME_N, U = 7.28897108, 8.07131807, 931.49410372
+ME_H, ME_N = 7.28897108, 8.07131807
 COEFF = (15.75, 17.8, 0.711, 23.7, 12.0)
 
 
@@ -43,7 +43,7 @@ def main():
             continue
         b = binding(z, n)
         target = me["value"] / 1000.0
-        pred = z*ME_H + n*ME_N - b - (z+n)*U
+        pred = z*ME_H + n*ME_N - b
         rows.append({"Z": z, "N": n, "A": z+n, "split": split(z), "target": target,
                      "pred": pred, "unc_MeV": r["mass_excess_unc_keV"]["value"]/1000.0,
                      "parity": "even-even" if z%2==0 and n%2==0 else "other",
@@ -52,7 +52,7 @@ def main():
     mean = statistics.fmean(r["target"] for r in train)
     for r in rows:
         r["constant"] = mean
-    out = {"protocol": "E02/E02_atomic_mass_conversion_v1.1", "source": str(DATA),
+    out = {"protocol": "E02/E02_atomic_mass_conversion_v1.3", "source": str(DATA),
            "n_total": len(rows), "split_counts": {s: sum(r["split"] == s for r in rows) for s in ("train", "validation", "test")},
            "primary": {}, "constant_baseline": {}, "strata": {},
            "notes": ["AME evaluated table diagnostic; not independent raw-experiment validation.",

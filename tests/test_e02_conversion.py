@@ -2,7 +2,7 @@ import hashlib
 import unittest
 from decimal import Decimal, getcontext
 
-from scripts.e02_semf_benchmark import ME_H, ME_N, U, split
+from scripts.e02_semf_benchmark import ME_H, ME_N, split
 
 
 class E02ConversionTest(unittest.TestCase):
@@ -10,12 +10,12 @@ class E02ConversionTest(unittest.TestCase):
         getcontext().prec = 40
         cases = [(2, 2, 20.0), (6, 8, 60.125), (8, 20, 100.75)]
         for z, n, binding in cases:
-            pred = z * ME_H + n * ME_N - binding - (z+n) * U
-            recovered = z * ME_H + n * ME_N - (z+n) * U - pred
+            pred = z * ME_H + n * ME_N - binding
+            recovered = z * ME_H + n * ME_N - pred
             self.assertLess(abs(recovered-binding), 1e-10)
             dz, dn, db = Decimal(z), Decimal(n), Decimal(str(binding))
-            dm = dz*Decimal("7.28897108") + dn*Decimal("8.07131807") - db - (dz+dn)*Decimal("931.49410372")
-            dback = dz*Decimal("7.28897108") + dn*Decimal("8.07131807") - (dz+dn)*Decimal("931.49410372") - dm
+            dm = dz*Decimal("7.28897108") + dn*Decimal("8.07131807") - db
+            dback = dz*Decimal("7.28897108") + dn*Decimal("8.07131807") - dm
             self.assertEqual(dback, db)
             self.assertLess(abs(Decimal(str(pred))-dm), Decimal("1e-9"))
 
