@@ -1,4 +1,4 @@
-# I017 preregistration — 2026-12-07 UTC
+# I017 preregistration — 2026-12-06 UTC
 
 ## Scope
 

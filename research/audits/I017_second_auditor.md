@@ -1,4 +1,4 @@
-# NICEIL / I017 independent follow-up audit / 2026-12-07 UTC
+# NICEIL / I017 independent follow-up audit / 2026-12-06 UTC
 
 ## Scope
 

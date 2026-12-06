@@ -1,4 +1,4 @@
-# I019 preregistration — 2026-12-07 UTC
+# I019 preregistration — 2026-12-06 UTC
 
 ## Purpose and limitation
 

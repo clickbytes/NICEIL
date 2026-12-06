@@ -1,4 +1,4 @@
-# I020 preregistration — 2026-12-07 UTC
+# I020 preregistration — 2026-12-06 UTC
 
 ## Candidate and rationale
 
