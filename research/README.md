@@ -30,13 +30,15 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 I052 zaktualizowało syntezę I016: I014/I015 pozostają warunkowo zamknięte, H00 pozostaje domyślne, a Q-0001 należy do autora. I053–I054 wykonały audyt częściowo; aktualne warunki użycia i dokładne pola schematu nadal pozostają otwarte.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I086.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I087.md` i odpowiadające im prerejestracje.
 
 I084 trwale odtworzyło surowy import AME kowariancji do SQLite: 1,112,286 wierszy i canonical digest są zgodne przy przypiętych hashach. To potwierdza integralność importu; poprawność naukowa i propagacja niepewności pozostają otwarte. Szczegóły: `iterations/I084.md`.
 
 I085 zatrzymało próbę odczytu źródła arXiv, gdy odpowiedź e-print nie otworzyła się jako żaden obsługiwany format archiwum. Bez czytania plików źródłowych wynik wzoru i dokładności pozostaje nierozstrzygnięty. Szczegóły: `iterations/I085.md`.
 
 I086 ustaliło, że odpowiedź e-print ma nagłówek gzip, ale nie jest rozpoznawana jako ZIP ani tar. Payloadu nie dekompresowano; metoda i dokładność pozostają nierozstrzygnięte. Szczegóły: `iterations/I086.md`.
+
+I087 wykryło w źródle arXiv dwuskładnikowy fit potęgowy całkowitego wiązania elektronowego względem Z. Konwencja neutralny atom–jądro i ilościowa niepewność dopasowania pozostają nieustalone; R02 nadal nie jest punktowane. Szczegóły: `iterations/I087.md`.
 
 ## Pilot geometrii abstrakcyjnej
 
