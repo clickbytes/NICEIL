@@ -1,5 +1,7 @@
 # NICEIL research state
 
+> Continuation handoff and current blockers: [`HANDOFF_2026-12-06.md`](HANDOFF_2026-12-06.md). The broader research goal is paused at the user's request; the handoff documents state without authorizing new calculations.
+
 Stan i historia iteracji znajdują się w `research/`; specyfikację programu zawiera `NICEIL_MASTER_RESEARCH.md`. Statusy i procenty pochodzą wyłącznie z zamkniętych bramek roadmapy, nie z czasu pracy ani liczby raportów.
 
 ## Bramy i postęp
