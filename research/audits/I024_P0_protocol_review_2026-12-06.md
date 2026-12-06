@@ -46,7 +46,9 @@ No direct A-block or ±2 A stencil leakage defect was identified in the reviewed
 
 ## Decision
 
-**P0 status: OPEN.** Hash integrity and synthetic semantics pass, and the narrow code claims about block grouping and local embargo are supported. P0 acceptance is withheld because independent verification of actual frozen membership without reading identities is not possible under this audit's no-key-inspection constraint, and model-lineage/stencil prerequisites still prevent establishing independent predictive holdout claims. No validation progress increase is claimed.
+**I024 protocol-review gate: PASS, with stated limitations.** Its acceptance rule is limited to (a) matching protocol and frozen artifact hashes, (b) passing the synthetic split/embargo checks, and (c) finding no unaddressed code defect in the narrow claims about direct A-block and adjacent-stencil leakage. All three conditions passed in this review. The acceptance rule explicitly treats shared evaluation inputs, unconfirmed model fit lineage, and narrow empirical coverage as limitations, not as failures of this protocol-review gate. No specific I024 acceptance criterion failed.
+
+**R01 predictive eligibility remains CLOSED/FAIL under I014.** This is a separate downstream gate: model fit lineage and common post-fit stencil coverage remain insufficient for independent predictive scoring. I024 passing the protocol review does not satisfy those R01 prerequisites, authorize calibration or scoring, establish scientific validation, or increase validation progress. The frozen membership itself was not inspected, consistent with the no-identity rule; its integrity was checked by hash only.
 
 ## Reproduction
 
