@@ -9,7 +9,7 @@ This is a research compendium. What the project knows is held in records, one fi
 
 Each row projects samples from the same ambient dimension into a common view. The three columns compare isotropic, anisotropic and translated Gaussian controls. The axes are dimensionless and the plotted samples are synthetic.
 
-[2D projections](research/outputs/md_geometry_pilot/projections_2d.svg) · [Model and projection definitions](research/M_D_MODEL.md) · [Pilot results](research/MD_PILOT_REPORT.md)
+[Two-dimensional projections](research/outputs/md_geometry_pilot/projections_2d.svg) · [Model and projection definitions](research/M_D_MODEL.md) · [Pilot results](research/MD_PILOT_REPORT.md)
 
 ## What the project proposes
 
