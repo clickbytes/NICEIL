@@ -30,9 +30,11 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 I052 zaktualizowało syntezę I016: I014/I015 pozostają warunkowo zamknięte, H00 pozostaje domyślne, a Q-0001 należy do autora. I053–I054 wykonały audyt częściowo; aktualne warunki użycia i dokładne pola schematu nadal pozostają otwarte.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I084.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I085.md` i odpowiadające im prerejestracje.
 
 I084 trwale odtworzyło surowy import AME kowariancji do SQLite: 1,112,286 wierszy i canonical digest są zgodne przy przypiętych hashach. To potwierdza integralność importu; poprawność naukowa i propagacja niepewności pozostają otwarte. Szczegóły: `iterations/I084.md`.
+
+I085 zatrzymało próbę odczytu źródła arXiv, gdy odpowiedź e-print nie otworzyła się jako żaden obsługiwany format archiwum. Bez czytania plików źródłowych wynik wzoru i dokładności pozostaje nierozstrzygnięty. Szczegóły: `iterations/I085.md`.
 
 ## Pilot geometrii abstrakcyjnej
 
