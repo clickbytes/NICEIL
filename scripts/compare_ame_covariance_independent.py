@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only streaming comparator for the preregistered AME covariance DB.
 
-Usage: compare_ame_covariance_independent.py DB TABLE SOURCE_LINE RAW_LINE NUCLIDE1 NUCLIDE2 COVARIANCE
+Usage: go run audit_ame_covariance_independent.go ARCHIVE.zip | compare_ame_covariance_independent.py DB TABLE SOURCE_LINE RAW_LINE NUCLIDE1 NUCLIDE2 COVARIANCE
 The pinned database SHA-256 is checked before SQLite is opened. Canonical rows
 are ordered by source line and encode line, pair codes, exact float64 bits, and
 length-prefixed raw line bytes. Output contains aggregates and hashes only.
@@ -31,9 +31,36 @@ def hash_file(path):
     return digest.hexdigest()
 
 
+def read_raw_summary(stream):
+    summary = {}
+    for line in stream:
+        line = line.rstrip("\n")
+        if not line:
+            continue
+        key, sep, value = line.partition("=")
+        if not sep or key in summary:
+            raise ValueError("invalid or duplicate raw-audit aggregate")
+        summary[key] = value
+    required = {
+        "archive_sha256", "expected_member", "unit", "member_crc32", "header_physical_lines",
+        "parsed_rows", "unique_pairs", "duplicate_pair_rows", "diagonal_rows",
+        "lower_triangle_rows", "upper_triangle_rows", "canonical_sha256",
+    }
+    if summary.keys() != required:
+        raise ValueError("raw-audit aggregate fields are missing or unexpected")
+    if summary["archive_sha256"] != "be0368c4bcd813916e2c1bb586feb9e285507dabe169a55203d252ea2f723f04":
+        raise ValueError("raw archive SHA-256 does not match preregistered pin")
+    if summary["expected_member"] != "covariance.mas26" or summary["unit"] != EXPECTED_UNIT:
+        raise ValueError("raw member or unit does not match preregistered specification")
+    if summary["header_physical_lines"] != "5":
+        raise ValueError("raw header length does not match preregistered inspection")
+    return summary
+
+
 def main(argv):
     if len(argv) != 8:
         raise SystemExit(__doc__)
+    raw_summary = read_raw_summary(sys.stdin)
     db_path, table, line_col, raw_col, a_col, b_col, value_col = argv[1:]
     db_sha256 = hash_file(db_path)
     if db_sha256 != PINNED_DB_SHA256:
@@ -96,16 +123,37 @@ def main(argv):
                 digest.update(raw)
                 rows += 1
 
+        raw_digest = digest.hexdigest()
+        sqlite_summary = {
+            "parsed_rows": str(rows),
+            "unique_pairs": str(unique),
+            "duplicate_pair_rows": str(duplicate_pair_rows),
+            "diagonal_rows": str(diagonal),
+            "lower_triangle_rows": str(lower),
+            "upper_triangle_rows": str(upper),
+            "canonical_sha256": raw_digest,
+        }
+        mismatches = [
+            key for key, value in sqlite_summary.items()
+            if raw_summary[key] != value
+        ]
+        print(f"archive_sha256={raw_summary['archive_sha256']}")
         print(f"sqlite_sha256={db_sha256}")
+        print(f"expected_member={raw_summary['expected_member']}")
         print(f"unit={EXPECTED_UNIT}")
-        print(f"sqlite_rows={rows}")
+        print(f"member_crc32={raw_summary['member_crc32']}")
+        print(f"rows={rows}")
         print(f"unique_pairs={unique}")
         print(f"duplicate_pair_rows={duplicate_pair_rows}")
         print(f"duplicate_source_line_rows={duplicate_lines}")
         print(f"diagonal_rows={diagonal}")
         print(f"lower_triangle_rows={lower}")
         print(f"upper_triangle_rows={upper}")
-        print(f"canonical_sha256={digest.hexdigest()}")
+        print(f"raw_canonical_sha256={raw_summary['canonical_sha256']}")
+        print(f"sqlite_canonical_sha256={raw_digest}")
+        print(f"comparison={'mismatch' if mismatches else 'match'}")
+        if mismatches:
+            raise SystemExit("raw and SQLite aggregate mismatch: " + ", ".join(mismatches))
         if duplicate_pair_rows or duplicate_lines:
             raise SystemExit("duplicate pair/source-line rows found; audit fails")
     finally:
