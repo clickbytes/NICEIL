@@ -30,7 +30,7 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 I052 zaktualizowało syntezę I016: I014/I015 pozostają warunkowo zamknięte, H00 pozostaje domyślne, a Q-0001 należy do autora. I053–I054 wykonały audyt częściowo; aktualne warunki użycia i dokładne pola schematu nadal pozostają otwarte.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I089.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I090.md` i odpowiadające im prerejestracje.
 
 I084 trwale odtworzyło surowy import AME kowariancji do SQLite: 1,112,286 wierszy i canonical digest są zgodne przy przypiętych hashach. To potwierdza integralność importu; poprawność naukowa i propagacja niepewności pozostają otwarte. Szczegóły: `iterations/I084.md`.
 
@@ -43,6 +43,8 @@ I087 wykryło w źródle arXiv dwuskładnikowy fit potęgowy całkowitego wiąza
 I088 nie znalazło alternatywnego źródła spełniającego kryteria wzoru i ilościowego błędu dopasowania. Zarejestrowano jedynie tropy metadata NIST ASD Help i pracy o konwencji masy; ich zakres wymaga osobnej prerejestracji. Szczegóły: `iterations/I088.md`.
 
 I089 potwierdziło, że NIST ASD Help opisuje heurystykę niepewności pola Total Binding Energy opartego na sumie energii jonizacji; nie jest to błąd dopasowania arXiv ani gwarantowany limit dla każdego rekordu. Dane ASD i warunki ich użycia pozostają poza zakresem. Szczegóły: `iterations/I089.md`.
+
+I090 zatrzymało próbę aktualizacji syntezy I016, ponieważ prerejestrowany rejestr wejściowy `research/questions.yaml` nie istnieje. Dostępne hashe wejść, w tym hash frozen manifestu I004, są zapisane w raporcie. I016, bramy i postęp pozostają bez zmian; I090 nie wyciąga wniosków naukowych. Szczegóły: `iterations/I090.md`.
 
 ## Pilot geometrii abstrakcyjnej
 
