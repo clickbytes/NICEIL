@@ -2,6 +2,14 @@
 
 This is a research compendium. What the project knows is held in records, one file each: claims with their evidence and status, open questions with what would close them, decisions, sources with how far each was read, and outstanding work. Evidence is append-only; a claim changes status and is never reworded to earn one; a wrong claim stays, marked as refuted. Every statement below the title is either a fixed description of this form or computed from those records.
 
+## Multidimensional landscape
+
+[![Three-dimensional projections of the NICEIL Gaussian landscape pilot across the sampled dimensions](research/outputs/md_geometry_pilot/projections_3d.svg)](research/outputs/md_geometry_pilot/projections_3d.svg)
+
+Each row projects samples from the same ambient dimension into a common view. The three columns compare isotropic, anisotropic and translated Gaussian controls. The axes are dimensionless and the plotted samples are synthetic.
+
+[2D projections](research/outputs/md_geometry_pilot/projections_2d.svg) · [Model and projection definitions](research/M_D_MODEL.md) · [Pilot results](research/MD_PILOT_REPORT.md)
+
 ## What the project proposes
 
 <!-- statement -->

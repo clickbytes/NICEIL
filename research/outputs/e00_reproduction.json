@@ -1,0 +1,232 @@
+{
+  "all_recorded_comparisons_match": true,
+  "baseline_result_match": {
+    "Z2-120_N2-400": true,
+    "Z2-200_N2-400": true,
+    "Z2-250_N2-1000": true,
+    "Z2-350_N2-1500": true,
+    "lambda0_mirror_symmetry_exact": true,
+    "lambda=0.0": true,
+    "lambda=0.25": true,
+    "lambda=0.5": true,
+    "lambda=0.75": true,
+    "lambda=1.0": true
+  },
+  "command": "python3 scripts/e00_reproduce.py",
+  "float_dtype": "float64",
+  "numpy": "2.2.4",
+  "python": "3.13.5",
+  "results": {
+    "Z2-120_N2-400": {
+      "combinations": 47481,
+      "fissility_screen": {
+        "count": 7040,
+        "count_Z2_120": 7040,
+        "max_n": 282,
+        "max_z": 120,
+        "touch_n_max": false,
+        "touch_z_max": true
+      },
+      "separation": {
+        "count": 7040,
+        "count_Z2_120": 7040,
+        "max_n": 282,
+        "max_z": 120,
+        "touch_n_max": false,
+        "touch_z_max": true
+      },
+      "shape": [
+        119,
+        399
+      ]
+    },
+    "Z2-200_N2-400": {
+      "combinations": 79401,
+      "fissility_screen": {
+        "count": 10226,
+        "count_Z2_120": 7040,
+        "max_n": 400,
+        "max_z": 169,
+        "touch_n_max": true,
+        "touch_z_max": false
+      },
+      "separation": {
+        "count": 13992,
+        "count_Z2_120": 7040,
+        "max_n": 400,
+        "max_z": 200,
+        "touch_n_max": true,
+        "touch_z_max": true
+      },
+      "shape": [
+        199,
+        399
+      ]
+    },
+    "Z2-250_N2-1000": {
+      "combinations": 248751,
+      "fissility_screen": {
+        "count": 10264,
+        "count_Z2_120": 7040,
+        "max_n": 424,
+        "max_z": 173,
+        "touch_n_max": false,
+        "touch_z_max": false
+      },
+      "separation": {
+        "count": 19922,
+        "count_Z2_120": 7040,
+        "max_n": 642,
+        "max_z": 250,
+        "touch_n_max": false,
+        "touch_z_max": true
+      },
+      "shape": [
+        249,
+        999
+      ]
+    },
+    "Z2-350_N2-1500": {
+      "combinations": 523151,
+      "fissility_screen": {
+        "count": 10264,
+        "count_Z2_120": 7040,
+        "max_n": 424,
+        "max_z": 173,
+        "touch_n_max": false,
+        "touch_z_max": false
+      },
+      "separation": {
+        "count": 22198,
+        "count_Z2_120": 7040,
+        "max_n": 842,
+        "max_z": 318,
+        "touch_n_max": false,
+        "touch_z_max": false
+      },
+      "shape": [
+        349,
+        1499
+      ]
+    },
+    "lambda0_mirror_max_abs_MeV": 0.0,
+    "lambda=0.0": {
+      "combinations": 62001,
+      "fissility_screen": {
+        "count": 31995,
+        "count_Z2_120": 11090,
+        "max_n": 250,
+        "max_z": 250,
+        "touch_n_max": true,
+        "touch_z_max": true
+      },
+      "separation": {
+        "count": 31995,
+        "count_Z2_120": 11090,
+        "max_n": 250,
+        "max_z": 250,
+        "touch_n_max": true,
+        "touch_z_max": true
+      },
+      "shape": [
+        249,
+        249
+      ]
+    },
+    "lambda=0.25": {
+      "combinations": 62001,
+      "fissility_screen": {
+        "count": 23440,
+        "count_Z2_120": 10115,
+        "max_n": 250,
+        "max_z": 250,
+        "touch_n_max": true,
+        "touch_z_max": true
+      },
+      "separation": {
+        "count": 23440,
+        "count_Z2_120": 10115,
+        "max_n": 250,
+        "max_z": 250,
+        "touch_n_max": true,
+        "touch_z_max": true
+      },
+      "shape": [
+        249,
+        249
+      ]
+    },
+    "lambda=0.5": {
+      "combinations": 62001,
+      "fissility_screen": {
+        "count": 15655,
+        "count_Z2_120": 9111,
+        "max_n": 250,
+        "max_z": 214,
+        "touch_n_max": true,
+        "touch_z_max": false
+      },
+      "separation": {
+        "count": 15655,
+        "count_Z2_120": 9111,
+        "max_n": 250,
+        "max_z": 214,
+        "touch_n_max": true,
+        "touch_z_max": false
+      },
+      "shape": [
+        249,
+        249
+      ]
+    },
+    "lambda=0.75": {
+      "combinations": 62001,
+      "fissility_screen": {
+        "count": 10901,
+        "count_Z2_120": 8039,
+        "max_n": 250,
+        "max_z": 167,
+        "touch_n_max": true,
+        "touch_z_max": false
+      },
+      "separation": {
+        "count": 11051,
+        "count_Z2_120": 8039,
+        "max_n": 250,
+        "max_z": 176,
+        "touch_n_max": true,
+        "touch_z_max": false
+      },
+      "shape": [
+        249,
+        249
+      ]
+    },
+    "lambda=1.0": {
+      "combinations": 62001,
+      "fissility_screen": {
+        "count": 7705,
+        "count_Z2_120": 6884,
+        "max_n": 250,
+        "max_z": 140,
+        "touch_n_max": true,
+        "touch_z_max": false
+      },
+      "separation": {
+        "count": 8037,
+        "count_Z2_120": 6884,
+        "max_n": 250,
+        "max_z": 152,
+        "touch_n_max": true,
+        "touch_z_max": false
+      },
+      "shape": [
+        249,
+        249
+      ]
+    }
+  },
+  "run_status": "completed",
+  "scope": "E00 didactic SEMF demonstration; not a physical-boundary validation",
+  "script_sha256": "f4d8d7d178a32a5a7158b13abba31a9a1e6a774a8dbf58feee0fe5f09f9bdf79"
+}

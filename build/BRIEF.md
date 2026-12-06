@@ -11,9 +11,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 3: 1 assumed, 2 computed |
 | Questions | 4 open or proposed, of 5 |
 | Decisions | 2 in force, 0 superseded |
-| Iterations | 2: 1 running, 1 closed |
+| Iterations | 2: 2 closed |
 | Sources | 3: 2 extract, 1 not read |
-| Open tasks | 4, of which 2 wait for a decision or for someone outside |
+| Open tasks | 3, of which 2 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -37,7 +37,7 @@ Nothing yet.
 
 ## Iterations under way
 
-- [I-0002](../iterations/I-0002.md) · running · Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? · on Q-0004
+None.
 
 ## What waits for a decision or for someone outside
 

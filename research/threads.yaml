@@ -1,7 +1,7 @@
 schema: "R01-R16 as defined in NICEIL_MASTER_RESEARCH.md"
 threads:
-  - {id: R01, priority: P0, status: active, next: "Finish literature screening, then design independent nuclear-landscape boundary tests; this iteration studies an abstract M_d family only"}
-  - {id: R02, priority: P0, status: active, next: "Keep nuclear isospin exchange symmetry distinct from O(d) symmetry in the abstract model; preregister mirror-pair analysis separately"}
+  - {id: R01, priority: P0, status: active, next: "Prior art confirms drip-line boundaries and quantified model uncertainty. R01 protocol and A-block keys are frozen; obtain two comparable global mass-model tables with checked lineage, then decide whether the available common domain supports scoring"}
+  - {id: R02, priority: P0, status: active, next: "Coulomb and CSB/CIB mirror effects are established. Frozen keys contain only 6 eligible test pairs across 2 A-blocks after strict state matching and embargo; do not score this snapshot. Review model tables and seek a predeclared, scientifically justified wider state-coverage protocol before any amended test"}
   - {id: R03, priority: P1, status: planned}
   - {id: R04, priority: P1, status: planned}
   - {id: R05, priority: P1, status: planned}
@@ -15,4 +15,4 @@ threads:
   - {id: R13, priority: P2/P3, status: planned}
   - {id: R14, priority: P0, status: active}
   - {id: R15, priority: P2, status: planned}
-  - {id: R16, priority: P0/continuous, status: literature_seeded}
+  - {id: R16, priority: P0/continuous, status: targeted_screen_complete, next: "Targeted R01/R02 screen documented; not systematic. Extend source and citation coverage before any novelty statement."}

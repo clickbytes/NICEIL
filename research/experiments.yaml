@@ -1,18 +1,24 @@
 experiments:
   - id: E00
     status: reproduced_this_iteration
-    artifact: iterations/I001.md
+    artifact: research/outputs/e00_reproduction.json
+    code: scripts/e00_reproduce.py
+    output_sha256: 3efdf49ed4fce0d709597030bb9a027db7f62ec10b80a0baf34b6001fe1d7226
     primary_metric: "Exact agreement of integer counts and maxima with NICEIL_BASELINE.md"
     result: pass
     scope: "Demonstration SEMF, not validation of physical nuclear boundaries"
   - id: E01
-    status: preregistered_waiting_for_raw_files
+    status: selected_publisher_source_validation_pass_full_file_review_open
     preregistration: preregistrations/E01_E02.yaml
-    gate: "Obtain versioned source files; record access terms, hashes, row/flag parsing and edge cases"
+    publisher_sample_audit: research/audits/AME_NUBASE_publisher_sample_check_2026-12-05.md
+    gate: "AME2026/NUBASE2026 and covariance snapshots have manifests, checksums and parser reports; 10 seeded random and four boundary AME/NUBASE records match direct Argonne files. Full-file review remains open."
   - id: E02
-    status: preregistered_waiting_for_E01
+    status: frozen_keys_only_no_physical_scoring
     preregistration: preregistrations/E01_E02.yaml
-    gate: "Predefine blocked/temporal split, lineage controls, units and baseline before scoring"
+    symmetry_preregistration: research/preregistrations/R01_R02_symmetry_v1.0.1.md
+    base_frozen_preregistration: research/preregistrations/R01_R02_symmetry_v1.md
+    frozen_manifest: external/reference_data/splits/r01r02_v1/frozen_manifest.json
+    gate: "Keys are frozen. Model lineage and test-set adequacy gate any physical score."
   - id: E03
     status: not_run
     gate: "At least two comparable mass models, explicit boundary masks, expanded grids and controls"
@@ -37,7 +43,7 @@ experiments:
     gate: "Repeat at increased draw counts, test projections over multiple orientations, verify analytic limits independently, and compare symmetry-imposed with a non-Gaussian/dynamical construction before any claim of stability or emergence"
   - id: E07
     title: "Preregistered M_d stability scan"
-    status: preregistered_not_run
+    status: completed_synthetic_scope_only
     iteration: I-0002
     preregistered_at_utc: "2026-12-05"
     protocol: "iterations/I-0002.md"
@@ -53,3 +59,8 @@ experiments:
     command: "python3 scripts/md_geometry_stability.py --d-min 2 --d-max 16 --draws 10000 --prefix 5000 --replicates 3 --frames 4 --seed 20261206"
     outcome_threshold: "No binary physics acceptance threshold; report signed differences, replicate uncertainty, frame spread and deviations from analytic expectations."
     gate: "Run only after this preregistration is committed; preserve all outputs and report instability as such."
+    run_id: E07-20261205-002
+    run_manifest: research/outputs/md_geometry_stability/run_manifest.json
+    corrected_run_status: complete
+    invalid_initial_run: research/outputs/md_geometry_stability_invalid_run_001/run_manifest.json
+    physical_inference: none

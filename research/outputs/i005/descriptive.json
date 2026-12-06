@@ -1,0 +1,212 @@
+{
+  "input_sha256": {
+    "frdm2012.json": "35e8582edb40e04af16e31c5f71bb7167b0f74ed45fb8d041ec0faf81d0fc8e9",
+    "hfb24-dat": "23ced4dcf37a9ba7a06130dce16f9148a17e4591118857c6779e3ff06a76f63e"
+  },
+  "mass_excess_unit": "keV",
+  "source_constants": "AME2026 neutron and H-1",
+  "comparison": [
+    {
+      "max_z_n": null,
+      "step": 1,
+      "common_mass_keys": 7816,
+      "complete": 7485,
+      "reflection_denominator": 663,
+      "FRDM2012": {
+        "neutron_positive": 7038,
+        "proton_positive": 7014,
+        "both_positive": 6569,
+        "bound_on_domain_edge": 203,
+        "reflection_disagreement": 334
+      },
+      "HFB24": {
+        "neutron_positive": 7144,
+        "proton_positive": 7012,
+        "both_positive": 6671,
+        "bound_on_domain_edge": 245,
+        "reflection_disagreement": 322
+      },
+      "model_disagreement": 342,
+      "model_disagreement_at_domain_edge": 84
+    },
+    {
+      "max_z_n": null,
+      "step": 2,
+      "common_mass_keys": 7816,
+      "complete": 7156,
+      "reflection_denominator": 556,
+      "FRDM2012": {
+        "neutron_positive": 6998,
+        "proton_positive": 6859,
+        "both_positive": 6701,
+        "bound_on_domain_edge": 255,
+        "reflection_disagreement": 212
+      },
+      "HFB24": {
+        "neutron_positive": 7071,
+        "proton_positive": 6861,
+        "both_positive": 6776,
+        "bound_on_domain_edge": 276,
+        "reflection_disagreement": 236
+      },
+      "model_disagreement": 149,
+      "model_disagreement_at_domain_edge": 39
+    },
+    {
+      "max_z_n": [
+        110,
+        110
+      ],
+      "step": 1,
+      "common_mass_keys": 3635,
+      "complete": 3449,
+      "reflection_denominator": 663,
+      "FRDM2012": {
+        "neutron_positive": 3234,
+        "proton_positive": 3120,
+        "both_positive": 2905,
+        "bound_on_domain_edge": 96,
+        "reflection_disagreement": 334
+      },
+      "HFB24": {
+        "neutron_positive": 3255,
+        "proton_positive": 3117,
+        "both_positive": 2923,
+        "bound_on_domain_edge": 110,
+        "reflection_disagreement": 322
+      },
+      "model_disagreement": 162,
+      "model_disagreement_at_domain_edge": 34
+    },
+    {
+      "max_z_n": [
+        110,
+        110
+      ],
+      "step": 2,
+      "common_mass_keys": 3635,
+      "complete": 3265,
+      "reflection_denominator": 556,
+      "FRDM2012": {
+        "neutron_positive": 3173,
+        "proton_positive": 3061,
+        "both_positive": 2969,
+        "bound_on_domain_edge": 110,
+        "reflection_disagreement": 212
+      },
+      "HFB24": {
+        "neutron_positive": 3221,
+        "proton_positive": 3061,
+        "both_positive": 3017,
+        "bound_on_domain_edge": 121,
+        "reflection_disagreement": 236
+      },
+      "model_disagreement": 106,
+      "model_disagreement_at_domain_edge": 27
+    },
+    {
+      "max_z_n": [
+        100,
+        110
+      ],
+      "step": 1,
+      "common_mass_keys": 3635,
+      "complete": 3449,
+      "reflection_denominator": 663,
+      "FRDM2012": {
+        "neutron_positive": 3234,
+        "proton_positive": 3120,
+        "both_positive": 2905,
+        "bound_on_domain_edge": 96,
+        "reflection_disagreement": 334
+      },
+      "HFB24": {
+        "neutron_positive": 3255,
+        "proton_positive": 3117,
+        "both_positive": 2923,
+        "bound_on_domain_edge": 110,
+        "reflection_disagreement": 322
+      },
+      "model_disagreement": 162,
+      "model_disagreement_at_domain_edge": 34
+    },
+    {
+      "max_z_n": [
+        100,
+        110
+      ],
+      "step": 2,
+      "common_mass_keys": 3635,
+      "complete": 3265,
+      "reflection_denominator": 556,
+      "FRDM2012": {
+        "neutron_positive": 3173,
+        "proton_positive": 3061,
+        "both_positive": 2969,
+        "bound_on_domain_edge": 110,
+        "reflection_disagreement": 212
+      },
+      "HFB24": {
+        "neutron_positive": 3221,
+        "proton_positive": 3061,
+        "both_positive": 3017,
+        "bound_on_domain_edge": 121,
+        "reflection_disagreement": 236
+      },
+      "model_disagreement": 106,
+      "model_disagreement_at_domain_edge": 27
+    },
+    {
+      "max_z_n": [
+        110,
+        100
+      ],
+      "step": 1,
+      "common_mass_keys": 3183,
+      "complete": 3012,
+      "reflection_denominator": 663,
+      "FRDM2012": {
+        "neutron_positive": 2818,
+        "proton_positive": 2715,
+        "both_positive": 2521,
+        "bound_on_domain_edge": 89,
+        "reflection_disagreement": 334
+      },
+      "HFB24": {
+        "neutron_positive": 2833,
+        "proton_positive": 2713,
+        "both_positive": 2534,
+        "bound_on_domain_edge": 105,
+        "reflection_disagreement": 322
+      },
+      "model_disagreement": 141,
+      "model_disagreement_at_domain_edge": 32
+    },
+    {
+      "max_z_n": [
+        110,
+        100
+      ],
+      "step": 2,
+      "common_mass_keys": 3183,
+      "complete": 2844,
+      "reflection_denominator": 556,
+      "FRDM2012": {
+        "neutron_positive": 2756,
+        "proton_positive": 2665,
+        "both_positive": 2577,
+        "bound_on_domain_edge": 105,
+        "reflection_disagreement": 212
+      },
+      "HFB24": {
+        "neutron_positive": 2803,
+        "proton_positive": 2661,
+        "both_positive": 2620,
+        "bound_on_domain_edge": 113,
+        "reflection_disagreement": 236
+      },
+      "model_disagreement": 95,
+      "model_disagreement_at_domain_edge": 24
+    }
+  ]
+}

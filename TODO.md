@@ -12,7 +12,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work the project can do unaided
 
 - [T-0002](tasks/T-0002.md) · Complete literature screening and freeze the function comparison catalog before any fitting · needs data · raised in 0.1.0
-- [T-0004](tasks/T-0004.md) · Run a preregistered M_d stability scan with larger samples and expanded projection controls · needs data · raised in 0.1.0
 
 ## Work that needs someone or something outside
 
@@ -24,4 +23,4 @@ Nothing.
 
 ## Closed
 
-1 done.
+2 done.

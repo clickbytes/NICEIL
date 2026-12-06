@@ -1,0 +1,301 @@
+{
+  "r01_by_split_and_block": {
+    "calibration/1": {
+      "common_parents": 10,
+      "complete_after_historical_screen": 0,
+      "evaluated": 49,
+      "historically_screened_parents": 0,
+      "missing_two_particle_stencil": 10,
+      "outside_common_tables": 39
+    },
+    "calibration/11": {
+      "common_parents": 85,
+      "complete": 49,
+      "complete_after_historical_screen": 0,
+      "evaluated": 85,
+      "historically_screened_parents": 2,
+      "missing_reflected_stencil": 49,
+      "missing_two_particle_stencil": 36
+    },
+    "calibration/12": {
+      "common_parents": 114,
+      "complete": 93,
+      "complete_after_historical_screen": 0,
+      "evaluated": 114,
+      "historically_screened_parents": 4,
+      "missing_reflected_stencil": 93,
+      "missing_two_particle_stencil": 21
+    },
+    "calibration/13": {
+      "common_parents": 131,
+      "complete": 109,
+      "complete_after_historical_screen": 0,
+      "evaluated": 131,
+      "historically_screened_parents": 9,
+      "missing_reflected_stencil": 109,
+      "missing_two_particle_stencil": 22
+    },
+    "calibration/14": {
+      "common_parents": 140,
+      "complete": 114,
+      "complete_after_historical_screen": 0,
+      "evaluated": 140,
+      "historically_screened_parents": 4,
+      "missing_reflected_stencil": 114,
+      "missing_two_particle_stencil": 26
+    },
+    "calibration/15": {
+      "common_parents": 120,
+      "complete": 105,
+      "complete_after_historical_screen": 3,
+      "evaluated": 120,
+      "historically_screened_parents": 21,
+      "missing_reflected_stencil": 105,
+      "missing_two_particle_stencil": 15
+    },
+    "calibration/17": {
+      "common_parents": 83,
+      "complete": 47,
+      "complete_after_historical_screen": 0,
+      "evaluated": 83,
+      "historically_screened_parents": 2,
+      "missing_reflected_stencil": 47,
+      "missing_two_particle_stencil": 36
+    },
+    "calibration/18": {
+      "common_parents": 121,
+      "complete": 102,
+      "complete_after_historical_screen": 0,
+      "evaluated": 121,
+      "historically_screened_parents": 6,
+      "missing_reflected_stencil": 102,
+      "missing_two_particle_stencil": 19
+    },
+    "calibration/19": {
+      "common_parents": 91,
+      "complete": 75,
+      "complete_after_historical_screen": 0,
+      "evaluated": 91,
+      "historically_screened_parents": 2,
+      "missing_reflected_stencil": 75,
+      "missing_two_particle_stencil": 16
+    },
+    "calibration/2": {
+      "both_stencils_pass_historical_screen": 0,
+      "common_parents": 56,
+      "complete": 30,
+      "complete_after_historical_screen": 0,
+      "evaluated": 64,
+      "historically_screened_parents": 7,
+      "joint_covariance_and_historical_screen": 0,
+      "missing_full_joint_covariance": 22,
+      "missing_reflected_stencil": 6,
+      "missing_two_particle_stencil": 26,
+      "outside_common_tables": 8,
+      "reflected_complete": 24
+    },
+    "calibration/21": {
+      "common_parents": 52,
+      "complete": 26,
+      "complete_after_historical_screen": 0,
+      "evaluated": 52,
+      "historically_screened_parents": 4,
+      "missing_reflected_stencil": 26,
+      "missing_two_particle_stencil": 26
+    },
+    "calibration/23": {
+      "common_parents": 51,
+      "complete": 28,
+      "complete_after_historical_screen": 0,
+      "evaluated": 51,
+      "historically_screened_parents": 3,
+      "missing_reflected_stencil": 28,
+      "missing_two_particle_stencil": 23
+    },
+    "calibration/24": {
+      "common_parents": 46,
+      "complete": 30,
+      "complete_after_historical_screen": 0,
+      "evaluated": 46,
+      "historically_screened_parents": 8,
+      "missing_reflected_stencil": 30,
+      "missing_two_particle_stencil": 16
+    },
+    "calibration/4": {
+      "both_stencils_pass_historical_screen": 0,
+      "common_parents": 42,
+      "complete": 19,
+      "complete_after_historical_screen": 0,
+      "evaluated": 42,
+      "historically_screened_parents": 2,
+      "joint_covariance_and_historical_screen": 0,
+      "missing_full_joint_covariance": 7,
+      "missing_reflected_stencil": 12,
+      "missing_two_particle_stencil": 23,
+      "reflected_complete": 7
+    },
+    "calibration/6": {
+      "both_stencils_pass_historical_screen": 0,
+      "common_parents": 70,
+      "complete": 40,
+      "complete_after_historical_screen": 0,
+      "evaluated": 70,
+      "historically_screened_parents": 8,
+      "joint_covariance_and_historical_screen": 0,
+      "missing_full_joint_covariance": 2,
+      "missing_reflected_stencil": 38,
+      "missing_two_particle_stencil": 30,
+      "reflected_complete": 2
+    },
+    "calibration/7": {
+      "both_stencils_pass_historical_screen": 0,
+      "common_parents": 82,
+      "complete": 65,
+      "complete_after_historical_screen": 0,
+      "evaluated": 82,
+      "historically_screened_parents": 8,
+      "joint_covariance_and_historical_screen": 0,
+      "missing_full_joint_covariance": 2,
+      "missing_reflected_stencil": 63,
+      "missing_two_particle_stencil": 17,
+      "reflected_complete": 2
+    },
+    "calibration/9": {
+      "common_parents": 61,
+      "complete": 29,
+      "complete_after_historical_screen": 0,
+      "evaluated": 61,
+      "historically_screened_parents": 4,
+      "missing_reflected_stencil": 29,
+      "missing_two_particle_stencil": 32
+    },
+    "test/0": {
+      "evaluated": 19,
+      "outside_common_tables": 19
+    },
+    "test/25": {
+      "common_parents": 26,
+      "complete": 7,
+      "complete_after_historical_screen": 0,
+      "evaluated": 26,
+      "historically_screened_parents": 4,
+      "missing_reflected_stencil": 7,
+      "missing_two_particle_stencil": 19
+    },
+    "test/3": {
+      "both_stencils_pass_historical_screen": 0,
+      "common_parents": 45,
+      "complete": 20,
+      "complete_after_historical_screen": 0,
+      "evaluated": 45,
+      "historically_screened_parents": 5,
+      "joint_covariance_and_historical_screen": 0,
+      "missing_full_joint_covariance": 8,
+      "missing_reflected_stencil": 11,
+      "missing_two_particle_stencil": 25,
+      "reflected_complete": 9
+    },
+    "test/8": {
+      "common_parents": 59,
+      "complete": 30,
+      "complete_after_historical_screen": 0,
+      "evaluated": 59,
+      "historically_screened_parents": 7,
+      "missing_reflected_stencil": 30,
+      "missing_two_particle_stencil": 29
+    },
+    "validation/10": {
+      "common_parents": 68,
+      "complete": 35,
+      "complete_after_historical_screen": 0,
+      "evaluated": 68,
+      "historically_screened_parents": 7,
+      "missing_reflected_stencil": 35,
+      "missing_two_particle_stencil": 33
+    },
+    "validation/16": {
+      "common_parents": 71,
+      "complete": 37,
+      "complete_after_historical_screen": 2,
+      "evaluated": 71,
+      "historically_screened_parents": 13,
+      "missing_reflected_stencil": 37,
+      "missing_two_particle_stencil": 34
+    },
+    "validation/20": {
+      "common_parents": 57,
+      "complete": 29,
+      "complete_after_historical_screen": 0,
+      "evaluated": 57,
+      "historically_screened_parents": 9,
+      "missing_reflected_stencil": 29,
+      "missing_two_particle_stencil": 28
+    },
+    "validation/22": {
+      "common_parents": 44,
+      "complete": 20,
+      "complete_after_historical_screen": 0,
+      "evaluated": 44,
+      "historically_screened_parents": 5,
+      "missing_reflected_stencil": 20,
+      "missing_two_particle_stencil": 24
+    },
+    "validation/26": {
+      "common_parents": 7,
+      "complete": 1,
+      "complete_after_historical_screen": 0,
+      "evaluated": 7,
+      "historically_screened_parents": 4,
+      "missing_reflected_stencil": 1,
+      "missing_two_particle_stencil": 6
+    },
+    "validation/5": {
+      "both_stencils_pass_historical_screen": 0,
+      "common_parents": 50,
+      "complete": 24,
+      "complete_after_historical_screen": 0,
+      "evaluated": 50,
+      "historically_screened_parents": 10,
+      "joint_covariance_and_historical_screen": 0,
+      "missing_full_joint_covariance": 5,
+      "missing_reflected_stencil": 19,
+      "missing_two_particle_stencil": 26,
+      "reflected_complete": 5
+    }
+  },
+  "r01_test": {
+    "common_parents": 130,
+    "complete": 57,
+    "complete_after_historical_screen": 0,
+    "evaluated": 149,
+    "historically_screened_parents": 16,
+    "joint_covariance_and_historical_screen": 0,
+    "missing_full_joint_covariance": 8,
+    "missing_reflected_stencil": 48,
+    "missing_two_particle_stencil": 73,
+    "outside_common_tables": 19,
+    "reflected_complete": 9
+  },
+  "r02_splits": {
+    "calibration": 10,
+    "test": 6,
+    "validation": 1
+  },
+  "r02_test": [
+    "A1:Z0:N1|Z1:N0",
+    "A3:Z1:N2|Z2:N1",
+    "A7:Z3:N4|Z4:N3",
+    "A33:Z16:N17|Z17:N16",
+    "A34:Z16:N18|Z18:N16",
+    "A36:Z17:N19|Z19:N17"
+  ],
+  "sha256": {
+    "external/reference_data/model_audits/i003/frdm2012.json": "35e8582edb40e04af16e31c5f71bb7167b0f74ed45fb8d041ec0faf81d0fc8e9",
+    "external/reference_data/model_audits/i003/hfb24-dat": "23ced4dcf37a9ba7a06130dce16f9148a17e4591118857c6779e3ff06a76f63e",
+    "external/reference_data/model_audits/i003/isb_interaction.zip": "b631f8592f4c8bd8969cb0da1d354143678ab3162ac25eb8b387c20f3842ae3c",
+    "external/reference_data/model_audits/i003/ptag191_arxiv.pdf": "dc691a87decc3f830fe834b3ac3bef5e16d4be3500ddfeb4b051f6c821c0c663",
+    "external/reference_data/raw/ame2003/mass.mas03": "33405560376f2adfb190beec44213523ec79149804df94e436d608019a4c70d1",
+    "external/reference_data/raw/ame2012/mass.mas12": "81e887c71c2c54c76caea36fd861b195a7f3eeb77d04b520e05fa97e0eedd7f3",
+    "frozen_manifest": "b1e2c82b45aaf3b0271dd0682e274176709d621d6537dc069ecd59abcd1a837e"
+  }
+}

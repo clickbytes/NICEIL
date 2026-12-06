@@ -3,6 +3,14 @@
 
 This is a research compendium. What the project knows is held in records, one file each: claims with their evidence and status, open questions with what would close them, decisions, sources with how far each was read, and outstanding work. Evidence is append-only; a claim changes status and is never reworded to earn one; a wrong claim stays, marked as refuted. Every statement below the title is either a fixed description of this form or computed from those records.
 
+## Multidimensional landscape
+
+[![Three-dimensional projections of the NICEIL Gaussian landscape pilot across the sampled dimensions](research/outputs/md_geometry_pilot/projections_3d.svg)](research/outputs/md_geometry_pilot/projections_3d.svg)
+
+Each row projects samples from the same ambient dimension into a common view. The three columns compare isotropic, anisotropic and translated Gaussian controls. The axes are dimensionless and the plotted samples are synthetic.
+
+[2D projections](research/outputs/md_geometry_pilot/projections_2d.svg) · [Model and projection definitions](research/M_D_MODEL.md) · [Pilot results](research/MD_PILOT_REPORT.md)
+
 ## What the project proposes
 
 The statement of the hypothesis is not written yet.
@@ -15,11 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0001](iterations/I-0001.md) Example: one question taken from its prediction to a decision
-  - Question: [Q-0002](questions/Q-0002.md) Example: does the estimator reproduce its saved table from the seed?
-  - Decision: C-0001 is recorded as `computed` and Q-0002 as `answered`.
+- Last closed iteration: [I-0002](iterations/I-0002.md) Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?
+  - Question: [Q-0004](questions/Q-0004.md) Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?
+  - Decision: Close E07 as completed within its preregistered synthetic scope.
   - Direction of its changes: neutral
-- Under way: [I-0002](iterations/I-0002.md) Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range? · running · on the branch `version/0.2`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
   - To be worked on the branch `version/0.3`
@@ -42,7 +49,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0003 Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections?<br>Q-0004 Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?<br>T-0002 Complete literature screening and freeze the function comparison catalog before any fitting<br>T-0004 Run a preregistered M_d stability scan with larger samples and expanded projection controls |
+| data (the project can do these unaided) | Q-0003 Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections?<br>Q-0004 Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?<br>T-0002 Complete literature screening and freeze the function comparison catalog before any fitting |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>Q-0005 Is there a justified symmetry-unconstrained generator that can test construction versus emergence?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0005 Choose whether to define a symmetry-unconstrained generator for the abstract pilot |
 
 ## Recent versions

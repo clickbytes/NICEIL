@@ -1,0 +1,66 @@
+{
+  "analytic_reference": "Population centroid ratio and covariance anisotropy derived from the exact projected Gaussian mean/covariance. Empirical metrics are finite-sample nonlinear statistics; differences include sampling fluctuation and are not compared to a finite-N expectation.",
+  "code_sha256": "e695663b9012fdc0a00f118dfa138f1f3be695abba0501ccaaaa3446589b45d2",
+  "command": "python3 scripts/md_geometry_stability.py --d-min 2 --d-max 16 --draws 10000 --prefix 5000 --replicates 3 --frames 4 --seed 20261206",
+  "completed_sample_sets": 225,
+  "elapsed_seconds": 60.20742235495709,
+  "execution_commit": "6f70e8487bbba25818feefd67724c8736b542b3d",
+  "experiment_id": "E07",
+  "invalid_reason": "The first implementation reset anisotropic covariance references while processing the preceding isotropic model; empirical samples were generated, but all anisotropic analytic references and dependent summaries were invalid. Preserved unchanged under md_geometry_stability_invalid_run_001.",
+  "limits": {
+    "peak_rss_bytes": 2147483648,
+    "wall_seconds": 1200
+  },
+  "metric_rows": 4800,
+  "outputs": {
+    "metrics.csv": {
+      "bytes": 714878,
+      "complete": true,
+      "sha256": "8666c14bc6b8c1737f4e6cba2aa9c386e5e9026b10cb39b14b396a6e792d5ae6"
+    },
+    "paired_sample_differences.csv": {
+      "bytes": 374824,
+      "complete": true,
+      "sha256": "d4999e01f2a637b769c2a229440d2d2db35dac5592aa4d5b483a0377ad27ee43"
+    },
+    "summary.csv": {
+      "bytes": 162474,
+      "complete": true,
+      "sha256": "f4f79c8e0cf1f143e25db88133ced23fc50a9c08ab441e3f9aa65292a39946d2"
+    }
+  },
+  "paired_difference_rows": 2400,
+  "parameters": {
+    "dimensions": [
+      2,
+      16
+    ],
+    "frames_per_projection_dimension": 4,
+    "replicates": 3,
+    "sample_sizes": [
+      5000,
+      10000
+    ],
+    "translated_means": [
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "peak_rss_bytes": 360275968,
+  "platform": "Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41",
+  "preregistration_commit": "36efbe2",
+  "preregistration_path": "iterations/I-0002.md",
+  "preregistration_sha256_at_commit": "29d1529d18d46cf1c0f661176cce8491f5758193f7046b4b4a62db83d14cf165",
+  "run_id": "E07-20261205-001",
+  "run_utc": "2026-12-05T21:34:57.237633+00:00",
+  "seed": 20261206,
+  "software_versions": {
+    "implementation": "CPython",
+    "python": "3.13.5"
+  },
+  "status": "invalid_implementation_run",
+  "summary_rows": 730,
+  "units": "dimensionless",
+  "working_directory": "/home/ppotepa/git/lab/projects/NICENEIL"
+}

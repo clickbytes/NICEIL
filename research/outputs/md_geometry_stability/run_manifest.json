@@ -1,0 +1,65 @@
+{
+  "analytic_reference": "Population centroid ratio and covariance anisotropy derived from the exact projected Gaussian mean/covariance. Empirical metrics are finite-sample nonlinear statistics; differences include sampling fluctuation and are not compared to a finite-N expectation.",
+  "code_sha256": "4d5b4ffaedd56f7b7f52f05ecc7b8a9c497e6272ba489cb9782d7dca5197c7b9",
+  "command": "python3 scripts/md_geometry_stability.py --d-min 2 --d-max 16 --draws 10000 --prefix 5000 --replicates 3 --frames 4 --seed 20261206",
+  "completed_sample_sets": 225,
+  "elapsed_seconds": 59.88429618196096,
+  "execution_commit": "6f70e8487bbba25818feefd67724c8736b542b3d",
+  "experiment_id": "E07",
+  "limits": {
+    "peak_rss_bytes": 2147483648,
+    "wall_seconds": 1200
+  },
+  "metric_rows": 4800,
+  "outputs": {
+    "metrics.csv": {
+      "bytes": 718601,
+      "complete": true,
+      "sha256": "b7bf3aede8db87eef5fd53d27748ec6a5fb51042139cab46731e3519aa1d262a"
+    },
+    "paired_sample_differences.csv": {
+      "bytes": 374824,
+      "complete": true,
+      "sha256": "d4999e01f2a637b769c2a229440d2d2db35dac5592aa4d5b483a0377ad27ee43"
+    },
+    "summary.csv": {
+      "bytes": 163787,
+      "complete": true,
+      "sha256": "b4982c893aae2814c5cd619ef106e480137e4d07efb36b45cdbdfa3c64ecaaa7"
+    }
+  },
+  "paired_difference_rows": 2400,
+  "parameters": {
+    "dimensions": [
+      2,
+      16
+    ],
+    "frames_per_projection_dimension": 4,
+    "replicates": 3,
+    "sample_sizes": [
+      5000,
+      10000
+    ],
+    "translated_means": [
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "peak_rss_bytes": 360275968,
+  "platform": "Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41",
+  "preregistration_commit": "36efbe2",
+  "preregistration_path": "iterations/I-0002.md",
+  "preregistration_sha256_at_commit": "29d1529d18d46cf1c0f661176cce8491f5758193f7046b4b4a62db83d14cf165",
+  "run_id": "E07-20261205-002",
+  "run_utc": "2026-12-05T21:39:18.077063+00:00",
+  "seed": 20261206,
+  "software_versions": {
+    "implementation": "CPython",
+    "python": "3.13.5"
+  },
+  "status": "complete",
+  "summary_rows": 730,
+  "units": "dimensionless",
+  "working_directory": "/home/ppotepa/git/lab/projects/NICENEIL"
+}

@@ -1,6 +1,6 @@
 # NICEIL — Data Catalog & Literature Seed
 
-**Version 1.0 / 2026-12-05** · starter katalog; nie wyczerpujący systematyczny przegląd literatury. Odnośniki oznaczone V zostały sprawdzone w wynikach publicznego wyszukiwania podczas przygotowania pakietu; L oznacza link startowy / znany zasób wymagający sprawdzenia przez agenta. Weryfikacja adresu i opisu nie oznacza pobrania kompletnej bazy ani potwierdzenia wszystkich twierdzeń naukowych. Nie przypisujemy etykiety najnowszej edycji AME żadnemu numerowi bez weryfikacji u wydawcy. Nie przechowujemy tutaj kluczy API ani chronionych danych.
+**Version 1.1 / 2026-12-05** · katalog rozszerzony o odtworzony import AME2026/NUBASE2026 i ukierunkowany przegląd R16; nadal nie jest to systematyczny przegląd literatury. Odnośniki oznaczone V zostały sprawdzone; L oznacza link startowy wymagający dalszej kontroli. Weryfikacja opisu nie zastępuje walidacji danych ani publikacji. Nie przechowujemy tutaj kluczy API ani chronionych danych.
 
 ## 1. Źródłowe dane projektu
 
@@ -10,7 +10,7 @@
 
 | ID | Źródło i link | Zakres | Status i uwagi |
 |---|---|---|---|
-| D01 | [Atomic Mass Data Resources, Argonne](https://www.anl.gov/phy/atomic-mass-data-resources) | AME / NUBASE, wersjonowane tabele | V; ustalić wersję, pobrać pliki i opisy formatów |
+| D01 | [Atomic Mass Data Resources, Argonne](https://www.anl.gov/phy/atomic-mass-data-resources) | AME / NUBASE, wersjonowane tabele | AME2026/NUBASE2026 pobrane 2026-12-05 z oficjalnego AMDC mirror; lokalne migawki, parsery i manifesty w `external/reference_data/` (ignorowane przez Git), sumy w `data/inputs.tsv`; dostępni wydawcy proszą o cytowanie artykułów. Brak jawnej licencji plików na stronie; bez redystrybucji. Dziesięć seeded losowych rekordów i cztery rekordy graniczne porównano z bezpośrednimi tabelami Argonne; pełny audyt wszystkich wierszy pozostaje otwarty. |
 | D02 | [IAEA Atomic Mass Data Center](https://nds.iaea.org/amdc/) / [AMDC mirror](https://nds3.westeurope.cloudapp.azure.com/amdc/) | masy, excess, energie separacji, NUBASE | V dla mirror; rozdzielić ocenę, pomiar i ekstrapolację |
 | D03 | [IAEA LiveChart](https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html) | dane nuklidów, poziomy, rozpady | L; sprawdzić metadane aktualności i źródło danego pola |
 | D04 | [NNDC NuDat](https://www.nndc.bnl.gov/nudat3/) | ENSDF, poziomy, Jπ, rozpady | L; przechowywać źródło oceny |
@@ -29,7 +29,22 @@
 | D17 | [Quantum ESPRESSO documentation](https://www.quantum-espresso.org/documentation/) | narzędzie DFT, nie baza obserwacji | V; zarejestrować wersję, pseudopotencjały, XC, parametry zbieżności |
 | D18 | [RDKit](https://www.rdkit.org/) | pomocnicze dane chemiczne | L; nie jest zamiennikiem AME/NUBASE dla granic związania |
 
-**Do pozyskania przez agenta:** oficjalne pliki mas i właściwości, niepewności i flagi ekstrapolacji; stara edycja do testu temporalnego; ≥2 porównywalne tabele teoretyczne; dane o promieniach ładunkowych, momentach i izotopowych przesunięciach; źródłowe struktury i pomiary materiałów. Nie zostały one w całości pobrane w niniejszym pakiecie. Nie skopiowano też zawartości publikacji; katalog jest mapą dostępu i instrukcją pozyskania.
+**Pozyskane:** AME2026 `mass.mas26`, NUBASE2026 `nubase.mas26` i archiwum kowariancji AME2026; historyczna AME2020 migawka została pobrana, ale nie została sparsowana ani użyta. Nie pobrano NUBASE2020 ani porównywalnych tabel teorii mas. Nie skopiowano treści publikacji.
+
+## 2.1 Zapis migawki i importu (2026-12-05)
+
+Argonne publikuje listę plików i prosi o cytowanie oryginalnych artykułów zamiast plików elektronicznych. Ponieważ strona nie podaje jawnej licencji plików, surowe kopie pozostają lokalne w ignorowanym przez Git `external/reference_data/`; nie są redystrybuowane. Pełne adresy, czas pobrania, rozmiary i SHA-256 znajdują się w manifestach obok plików oraz w `data/inputs.tsv`.
+
+| Zbiór | Wydanie / artefakt | Rekordy | Parser / wynik | Integralność i ograniczenie |
+|---|---|---:|---|---|
+| AME | AME2026 `mass.mas26` | 3,723 | `AME-whitespace-tail-v2`, `normalized/ame2026.jsonl` | 0 odrzuconych linii danych; zachowuje surową linię, wiersz źródła, `#` jako estimated i `*` jako not calculable; wybrane losowe i graniczne rekordy zgodne z bezpośrednią tabelą wydawcy. Nie każda wartość bez `#` jest bezpośrednim pomiarem. |
+| NUBASE | NUBASE2026 `nubase.mas26` | 6,151 | `NUBASE-fixed-columns-v2`, `normalized/nubase2026.jsonl` | 0 odrzuconych i zduplikowanych wierszy; zachowuje stany izomerów/IAS oraz statusy `#`; wybrane losowe i graniczne rekordy zgodne z bezpośrednią tabelą wydawcy. Plik łączy właściwości doświadczalne i ekstrapolowane. |
+| AME kowariancje | AME2026 `covariance.zip` / `covariance.mas26` | 1,112,286 | `AME-covariance-sparse-sqlite-v1`, `normalized/ame2026_covariance.sqlite3` | CRC archiwum poprawne; brak odrzuconych wierszy i naruszeń trójkąta; jednostka natywna ((10^{-9}u)^2), nie współczynnik korelacji. |
+| R02 klucze | `R01-R02-frozen-keys-v1` | 3,723 przydziały A; 250 par z oboma wierszami AME | `scripts/freeze_symmetry_dataset.py` | Zapisuje tylko tożsamości, statusy, split i wykluczenia; zero wyników fizycznych. Po filtrach wstępnych i embargo 17 par pozostaje (10 kalibracyjnych, 1 walidacyjna, 6 testowych), w zaledwie 2 blokach A dla testu. To za mało, by traktować bootstrap blokowy jako mocny test; analiza fizyczna pozostaje zamknięta. |
+
+`scripts/audit_reference_import.py` sprawdza sumy surowych plików, dokładne mapowanie wierszy znormalizowanych do źródeł, unikatowe klucze i arytmetykę A=Z+N. Kowariancje przeszły także kontrolę CRC, pięć wybranych linii round-trip, zgodność przekątnej dla neutronu i H-1 z zaokrągleniem tabeli AME oraz zgodność trzech kowariancji A=3 z tabelą AME2026 Part II. Osobny ręczny audyt [AME_NUBASE_publisher_sample_check_2026-12-05.md](research/audits/AME_NUBASE_publisher_sample_check_2026-12-05.md) porównał 10 deterministycznie losowych i cztery graniczne wiersze z bezpośrednimi plikami Argonne; przechodzi on bramkę P1 dla wybranych rekordów. Pełny audyt całych plików i niezależny audyt protokołu P0 pozostają otwarte; nie deklarujemy walidacji naukowej.
+
+Raport prior art i prerejestracja R01/R02: `research/literature/R16_R01_R02_2026-12-05.md`, bazowy zamrożony protokół `research/preregistrations/R01_R02_symmetry_v1.md` oraz przedwynikowe sprostowanie konwencji niepewności `research/preregistrations/R01_R02_symmetry_v1.0.1.md`. Sprostowanie nie zmieniło kwalifikacji par, splitu ani metryk; hash bazowego protokołu nadal zgadza się z manifestem zamrożenia. Przegląd jest celowany, nie systematyczny; nie stanowi podstawy do twierdzenia o nowości.
 
 ## 3. Bibliografia startowa — potwierdzone odnośniki
 

@@ -10,7 +10,7 @@ source_documents:
     version: "1.0 / 2026-12-05"
   - path: NICEIL_DATA_CATALOG.md
     role: source_catalog
-    version: "1.0 / 2026-12-05"
+    version: "1.1 / 2026-12-05"
   - path: NICEIL_BASELINE.md
     role: E00_baseline_specification_and_recorded_output
   - path: NICEIL_LEGACY_NUCLIDES.md
@@ -41,28 +41,80 @@ pilot_study:
     projections_3d.svg: 9ceb0c9073c4ebe29ccfcf4d02bc0b98afeb0b5bb4c8aa09d160a5e737a3f9f2
 data_imports:
   AME:
-    status: not_imported
+    status: imported_parsed_internal_integrity_checked
     primary_current_edition: AME2026
     historical_edition: AME2020
     source_id: D01
     official_landing_page: https://www.anl.gov/phy/atomic-mass-data-resources
-    current_table_url: https://www.anl.gov/sites/www/files/2026-11/mass.mas26.txt
+    current_table_url: https://amdc.impcas.ac.cn/masstables/Ame2026/mass.mas26
     historical_table_url: https://amdc.impcas.ac.cn/masstables/Ame2020/mass_1.mas20
     publisher_page_accessed_utc: 2026-12-05
-    runtime_download: blocked_dns
+    raw_bytes: 453558
+    raw_sha256: 31b5d160f0680dc1df4eafa36f01bfcb7777d5144a7e37321244b42c330b2f39
+    normalized_records: 3723
+    normalized_sha256: 1071b7a4eebf07f82e5f260fbd1e4f7bce7df4756c27770d70af184d16ac6acf
+    parser: AME-whitespace-tail-v2
+    runtime_download: complete_from_official_AMDC_mirror
+    independent_validation: selected_publisher_samples_pass_full_file_review_open
+    publisher_sample_audit: research/audits/AME_NUBASE_publisher_sample_check_2026-12-05.md
+    historical_AME2020: fetched_raw_not_parsed_or_scored
+    historical_NUBASE2020: not_fetched
   NUBASE:
-    status: not_imported
+    status: imported_parsed_internal_integrity_checked
     primary_current_edition: NUBASE2026
     historical_edition: NUBASE2020
     source_id: D01
     official_landing_page: https://www.anl.gov/phy/atomic-mass-data-resources
-    current_table_url: https://www.anl.gov/sites/www/files/2026-11/nubase.mas26.txt
-    runtime_download: blocked_dns
+    current_table_url: https://amdc.impcas.ac.cn/masstables/Ame2026/nubase.mas26
+    raw_bytes: 802683
+    raw_sha256: 799a9f44904ddb83ef0e44e4313d1058f514195707aca616ed7e6789f683bd9f
+    normalized_records: 6151
+    normalized_sha256: 5ed6d91b6078dd3178e70bb24c06da5e11d8876641433e8374c7f7829eef4b1c
+    parser: NUBASE-fixed-columns-v2
+    runtime_download: complete_from_official_AMDC_mirror
+    independent_validation: selected_publisher_samples_pass_full_file_review_open
+    publisher_sample_audit: research/audits/AME_NUBASE_publisher_sample_check_2026-12-05.md
+  AME_covariance:
+    status: imported_parsed_internal_and_selected_paper_excerpt_checked
+    source_url: https://amdc.impcas.ac.cn/masstables/Ame2026/covariance.zip
+    raw_bytes: 9840759
+    raw_sha256: be0368c4bcd813916e2c1bb586feb9e285507dabe169a55203d252ea2f723f04
+    normalized_records: 1112286
+    normalized_sha256: 77fda8ba8c247a0736f0a21a4e441b890d2bab34f14b3267cb2aebad64ab1cc6
+    parser: AME-covariance-sparse-sqlite-v1
+    covariance_unit: (10^-9 u)^2
+    independent_validation: open
+literature_screen:
+  status: targeted_screen_complete_not_systematic
+  report: research/literature/R16_R01_R02_2026-12-05.md
+  search_date_utc: 2026-12-05
+  exact_queries_recorded: 15
+  novelty_claim: none
+symmetry_preregistration:
+  status: frozen_keys_only_no_physical_endpoint_or_score
+  protocol: research/preregistrations/R01_R02_symmetry_v1.0.1.md
+  protocol_sha256: b12f547c307ecad7ec93fc3e6f487ebf14fd0897419e93a39ae10c8666ebff25
+  base_frozen_protocol: research/preregistrations/R01_R02_symmetry_v1.md
+  base_frozen_protocol_sha256: bd61eae7408e74c2ffa10afd909d605105c5bbaea79546eca9835de62fd61d6d
+  frozen_manifest: external/reference_data/splits/r01r02_v1/frozen_manifest.json
+  frozen_manifest_sha256: b1e2c82b45aaf3b0271dd0682e274176709d621d6537dc069ecd59abcd1a837e
+  eligible_test_mirror_pairs: 6
+  independent_test_A_blocks: 2
+  analysis_gate: "No physical mirror score: model lineages are not yet imported and the key set is too sparse for a meaningful block-bootstrap claim."
+latest_iteration:
+  id: I002
+  report: research/iterations/I002.md
+  date_utc: 2026-12-05
+  status: TESTED
+  implementation_progress_pct: 15
+  independent_validation_progress_pct: 10
 environment_observed:
   python: "3.13.5"
   numpy: "2.2.4"
   e00_execution: "2026-12-05; Python/NumPy; float arithmetic"
 limitations:
   - "No raw source HTML or executable NCE-SIM code is present in the workspace inventory."
-  - "Literature links in the catalog are a seed list, not a systematic review."
-  - "2026 official editions are listed by Argonne, but raw files and checksums are not yet archived locally."
+  - "R16 is a targeted R01/R02 screen, not a systematic or exhaustive review."
+  - "The source pages did not identify an explicit license for the electronic AME/NUBASE files; local snapshots are not redistributed."
+  - "Five seeded random and two boundary rows per AME/NUBASE table were checked against direct Argonne files; no independent full-file auditor has reviewed every row or parser rule."
+  - "Only 6 strict mirror pairs remain in the final test split, across 2 A-blocks; no physical mirror score is computed."
