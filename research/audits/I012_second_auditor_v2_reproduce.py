@@ -17,6 +17,17 @@ def token_status(value):
     if re.fullmatch(r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)", value): return "numeric"
     return "invalid"
 
+def normalized_mass_status(row):
+    if row.get("mass_excess_source_status") is not None:
+        return row["mass_excess_source_status"]
+    value = row.get("mass_excess_keV")
+    if isinstance(value, dict) and "status" in value:
+        return value["status"]
+    return row.get("mass_excess_source_status")
+
+def expected_normalized_status(raw_status):
+    return {"numeric": "unmarked_evaluated", "estimated": "estimated_marker", "blank": "missing", "not_calculable": "not_calculable", "invalid": "invalid"}[raw_status]
+
 def ame_records(path):
     rows = []
     for line_no, line in enumerate(path.read_text().splitlines(), 1):
@@ -55,13 +66,23 @@ def main():
         if edition == "AME2026":
             out["sources"][edition]["A_equals_Z_plus_N"] = sum(r[3] == r[2][0] + r[2][1] for r in rows)
         norm = [json.loads(line) for line in normalized.read_text().splitlines() if line.strip()]
+        assert len(norm) == len(rows), (edition, "normalized row count", len(norm), len(rows))
         by_line = {r[0]: r for r in rows}
+        assert len(by_line) == len(rows), (edition, "duplicate source lines")
+        assert {x["source_line"] for x in norm} == set(by_line), (edition, "source-line coverage")
         out["sources"][edition]["normalized_rows"] = len(norm)
         if edition == "AME2026":
             out["sources"][edition]["identity_matches"] = sum((by_line[x["source_line"]][2][0], by_line[x["source_line"]][2][1], by_line[x["source_line"]][3]) == (x["Z"], x["N"], x["A"]) for x in norm)
         else:
-            out["sources"][edition]["identity_matches"] = sum((by_line[x["source_line"]][2][1], by_line[x["source_line"]][2][0]) == (x["Z"], x["A"]) for x in norm)
+            out["sources"][edition]["identity_matches"] = sum(by_line[x["source_line"]][2] == (x["A"], x["Z"], x["state_code"], x["state_symbol"]) for x in norm)
         out["sources"][edition]["raw_line_matches"] = sum(by_line[x["source_line"]][1] == x["raw_line"] for x in norm)
+        status_pairs = []
+        for x in norm:
+            raw_status = token_status(by_line[x["source_line"]][4 if edition == "AME2026" else 3])
+            normalized_status = normalized_mass_status(x)
+            assert normalized_status == expected_normalized_status(raw_status), (edition, x["source_line"], raw_status, normalized_status)
+            status_pairs.append((raw_status, normalized_status))
+        out["sources"][edition]["mass_status_pairs"] = {f"{a}->{b}": status_pairs.count((a, b)) for a, b in sorted(set(status_pairs))}
         out["sources"][edition]["normalized_sha256"] = sha256(normalized)
     for rel in ("splits/r01r02_v1/frozen_manifest.json", "splits/r01r02_v1/nuclide_assignments.jsonl", "splits/r01r02_v1/mirror_pair_candidates.jsonl"):
         out["frozen_hashes"][rel] = sha256(base / rel)

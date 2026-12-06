@@ -27,7 +27,7 @@ NUBASE header declares these fields and units: A; Z plus state code; A-element/s
 
 ## Independent procedure and actual commands
 
-A reproducible Python 3.13 standard-library script is committed alongside this report as `research/audits/I012_second_auditor_v2_reproduce.py`, SHA-256 `3fa0832b67f9ba0fedaa9516bada3fcbc8419a8f4220f07961337a462e0c3dee`. It imports no NICEIL modules. It identifies AME records from the declared integer identity fields, slices the NUBASE fixed-column identity, separately classifies raw mass tokens, checks duplicates and source lines, and compares normalized identities and raw lines. The exact command is:
+A reproducible Python 3.13 standard-library script is committed alongside this report as `research/audits/I012_second_auditor_v2_reproduce.py`, SHA-256 `ecbadf6722df6d453b34ae7c4b03b01f5f5ce65d53ed3f6d79a39751517602ca`. It imports no NICEIL modules. It identifies AME records from the declared integer identity fields, slices the NUBASE fixed-column identity, separately classifies raw mass tokens, checks duplicates and source lines, asserts complete normalized source-line coverage, and compares normalized identities, raw lines, and mass-status mappings. The exact command is:
 
 Commands executed:
 
@@ -39,7 +39,7 @@ sha256sum external/reference_data/normalized/ame2026.jsonl external/reference_da
 sha256sum external/reference_data/splits/r01r02_v1/frozen_manifest.json external/reference_data/splits/r01r02_v1/nuclide_assignments.jsonl external/reference_data/splits/r01r02_v1/mirror_pair_candidates.jsonl
 ```
 
-The accepted parser identifies records from the declared integer fields `N−Z,N,Z,A` at character positions 2–19, without a minimum total line length, then verifies `A=Z+N` and exact raw-line round-trip. This passed the full-file gates below. It independently checks source identity and mass-token status; it does not independently rederive every numeric conversion in the normalized JSONL or the scientific evaluation values.
+The accepted parser identifies records from the declared integer fields `N−Z,N,Z,A` at character positions 2–19, without a minimum total line length, then verifies `A=Z+N` and exact raw-line round-trip. It asserts exact normalized-row count and complete source-line coverage before indexing. It independently checks full source identity and the row-by-row mass-excess status mapping; it does not independently rederive every numeric conversion in the normalized JSONL or the scientific evaluation values.
 
 ## AME2026 independent full-file result
 
@@ -48,7 +48,7 @@ The accepted parser identifies records from the declared integer fields `N−Z,N
 - Z range 0–118; N range 0–177; A range 1–295.
 - All 3,723 normalized source-line references resolve to the exact raw record; all 3,723 `(N,Z,A)` identities match; all 3,723 raw lines match byte-for-byte.
 - Mass-excess raw status: 2,687 numeric and 1,036 `#` estimated. Normalized status pairs: 2,687 `unmarked_evaluated` and 1,036 `estimated_marker`, with no mismatch.
-- Other independently tokenized source windows were computed by the temporary script; they are not interpreted as direct-measurement labels.
+- The committed reproducer covers the mass-excess field and its normalized status mapping. It does not reproduce all I009 per-field aggregates (binding, beta, atomic mass, excitation, half-life, spin/parity, branching, and flag-column semantics); no claim of full per-field I009 replication is made.
 
 The preregistered AME random sample was source lines 738, 741, 879, 1247, 1463, 1618, 1810, 1919, 2564, 2653, 2669, and 3155, with keys `(Z,N)` respectively `(24,46)`, `(27,43)`, `(41,38)`, `(43,60)`, `(56,59)`, `(47,78)`, `(51,85)`, `(58,84)`, `(71,108)`, `(84,100)`, `(85,100)`, `(91,129)`. Every selected line matched the direct official download exactly. Boundary records line 37 `(0,1,1)` and line 3759 `(118,177,295)` also matched exactly.
 
