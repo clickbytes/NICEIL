@@ -295,7 +295,7 @@ def main() -> int:
     parser.add_argument("source_archive", help="path to source tarball or gzip-compressed TeX source (read only)")
     args = parser.parse_args()
     try:
-        lines = extract(get_tex_members(args.source_tarball))
+        lines = extract(get_tex_members(args.source_archive))
     except UnsafeSource as exc:
         print(f"FAIL CLOSED: {exc}", file=sys.stderr)
         return 2
