@@ -30,7 +30,7 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 I052 zaktualizowało syntezę I016: I014/I015 pozostają warunkowo zamknięte, H00 pozostaje domyślne, a Q-0001 należy do autora. I053–I054 wykonały audyt częściowo; aktualne warunki użycia i dokładne pola schematu nadal pozostają otwarte.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I081.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I082.md` i odpowiadające im prerejestracje.
 
 ## Pilot geometrii abstrakcyjnej
 
