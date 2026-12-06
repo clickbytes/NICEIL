@@ -39,6 +39,7 @@ ALLOWED_ENV = STRIP_ENV | OPAQUE_ENV | {
 }
 STRIP_COMMANDS = re.compile(r"\\(?:bibliography|addbibresource|bibliographystyle|usepackage|documentclass|includegraphics)\*?")
 SECTION = re.compile(r"\\(part|chapter|section|subsection|subsubsection|paragraph)\*?\s*(?:\[[^]]*\]\s*)?\{([^{}]*)\}")
+TARGET_SECTION = "Results for the total electron binding energies"
 DISPLAY_ENV = {"equation", "equation*", "eqnarray", "eqnarray*", "align", "align*", "gather", "gather*", "multline", "multline*"}
 DISPLAY_TOKEN = re.compile(r"\\\[|\\\]|\\begin\{([^}]+)\}|\\end\{([^}]+)\}")
 MATH_MATCH = re.compile(
@@ -64,7 +65,7 @@ POINTWISE = re.compile(
     r"\d+(?:\.\d+)?\s*(?:eV|keV|Hartree|Ha)\b)", re.IGNORECASE
 )
 AGGREGATE_CUES = re.compile(
-    r"\b(?:percent|percentage|%|mean|average|rms|rmse|mae|"
+    r"\b(?:percent|percentage|%|accuracy|accurate|mean|average|rms|rmse|mae|"
     r"range|between|from\s+Z|Z\s*=\s*\d+\s*(?:to|[-–])|"
     r"reference\s+(?:data|values|calculations|calculation)|"
     r"compared\s+with|compared\s+to|benchmark)\b",
@@ -86,6 +87,8 @@ MACRO_DEFINITION = re.compile(
     r"\\(?:newcommand|renewcommand|providecommand|DeclareMathOperator)\s*\*?\s*\{\\([A-Za-z]+)\}|"
     r"\\(?:def|gdef|xdef)\s*\\([A-Za-z]+)"
 )
+INLINE_MATH = re.compile(r"\$([^$]+)\$|\\\((.*?)\\\)")
+ATOMIC_CUE = re.compile(r"\b(?:atom|atomic|element|ion|isotope|nuclide|for\s+[A-Z][a-z]?)\b", re.IGNORECASE)
 
 
 class UnsafeSource(Exception):
@@ -204,6 +207,29 @@ def display_blocks(tex: str, filename: str) -> list[str]:
     return blocks
 
 
+def redact_inline_math(sentence: str) -> str:
+    """Retain only explicitly aggregated numeric math under preregistered cues."""
+    matches = list(INLINE_MATH.finditer(sentence))
+    if not matches:
+        return sentence
+    context = INLINE_MATH.sub(" ", sentence)
+    for match in matches:
+        expression = match.group(1) if match.group(1) is not None else match.group(2)
+        numbers = re.findall(r"\d+(?:\.\d+)?", expression)
+        has_z = bool(re.search(r"\\?Z\b", expression, re.IGNORECASE))
+        has_bounds = bool(re.search(r"(?:<=|>=|<|>|\\leq?|\\geq?|=|[-–])", expression))
+        range_context = bool(RANGE_FACT.search(context) or re.search(r"\baccuracy|accurate\b", context, re.I))
+        keep_range = has_z and len(numbers) >= 2 and has_bounds and range_context
+        aggregate_context = bool(FIT_FACT.search(context) and re.search(r"\b(?:error|deviation|accuracy|accurate|rms|rmse|mae|mean|average)\b", context, re.I))
+        keep_aggregate = (
+            aggregate_context and not re.search(r"\bZ\b", context)
+            and not ATOMIC_CUE.search(context) and bool(numbers)
+        )
+        if not (keep_range or keep_aggregate):
+            sentence = sentence.replace(match.group(0), " ", 1)
+    return sentence
+
+
 def get_tex_members(path: str) -> list[tuple[str, str]]:
     try:
         with open(path, "rb") as source_file:
@@ -255,30 +281,47 @@ def extract(members: list[tuple[str, str]]) -> list[str]:
         tex = remove_environments(tex, filename)
         tex = strip_safe_commands(tex)
 
-        for match in SECTION.finditer(tex):
+        sections = list(SECTION.finditer(tex))
+        for index, match in enumerate(sections):
             heading = clean_heading(match.group(2))
-            if heading:
-                outputs.append(f"[section] {heading}")
-
-        for body in display_blocks(tex, filename):
-            if MATH_MATCH.search(body):
-                commands = set(MATH_COMMAND_TOKEN.findall(body))
-                unresolved = sorted(commands & defined_macros)
-                if unresolved:
-                    raise UnsafeSource(f"selected display uses defined macro(s) ({filename}): {', '.join(unresolved)}")
-                unknown = sorted(commands - MATH_COMMANDS)
-                if unknown:
-                    raise UnsafeSource(f"unknown command(s) in selected display math ({filename}): {', '.join(unknown)}")
-                outputs.append("[display-math]\n\\[\n" + body.strip() + "\n\\]")
+            if heading != TARGET_SECTION:
+                continue
+            level = {"part": 0, "chapter": 1, "section": 2, "subsection": 3, "subsubsection": 4, "paragraph": 5}[match.group(1)]
+            end = len(tex)
+            for later in sections[index + 1:]:
+                later_level = {"part": 0, "chapter": 1, "section": 2, "subsection": 3, "subsubsection": 4, "paragraph": 5}[later.group(1)]
+                if later_level <= level:
+                    end = later.start()
+                    break
+            region = tex[match.start():end]
+            outputs.append(f"[section] {TARGET_SECTION}")
+            for body in display_blocks(region, filename):
+                if MATH_MATCH.search(body):
+                    commands = set(MATH_COMMAND_TOKEN.findall(body))
+                    unresolved = sorted(commands & defined_macros)
+                    if unresolved:
+                        raise UnsafeSource(f"selected display uses defined macro(s) ({filename}): {', '.join(unresolved)}")
+                    unknown = sorted(commands - MATH_COMMANDS)
+                    if unknown:
+                        raise UnsafeSource(f"unknown command(s) in selected display math ({filename}): {', '.join(unknown)}")
+                    outputs.append("[display-math]\n\\[\n" + body.strip() + "\n\\]")
 
         # Conservative prose scan: sentences containing explicit aggregate
         # language only. Strip math and commands first; reject any pointwise cue.
         prose = re.sub(r"\\\[[\s\S]*?\\\]|\\begin\{[^}]+\}[\s\S]*?\\end\{[^}]+\}", " ", tex)
-        prose = re.sub(r"\$[^$]*\$|\\\([^)]*\\\)", " ", prose)
+        inline_values: dict[str, str] = {}
+        def protect_inline(match: re.Match[str]) -> str:
+            token = f"INLINEPLACEHOLDER{len(inline_values)}TOKEN"
+            inline_values[token] = match.group(0)
+            return token
+        prose = INLINE_MATH.sub(protect_inline, prose)
         prose = re.sub(r"(?m)^\s*\\[A-Za-z]+(?:\*?)(?:\[[^]]*\])?\s*", " ", prose)
         prose = re.sub(r"\\[A-Za-z]+\*?", " ", prose)
         prose = re.sub(r"[{}]", " ", prose)
         for sentence in re.split(r"(?<=[.!?])\s+", " ".join(prose.split())):
+            for token, value in inline_values.items():
+                sentence = sentence.replace(token, value)
+            sentence = redact_inline_math(sentence)
             allowed_fact = (
                 (FIT_FACT.search(sentence) and re.search(r"\b(?:error|deviation|accuracy|accurate|rms|rmse|mae|mean|average)\b", sentence, re.I))
                 or (RANGE_FACT.search(sentence) and re.search(r"\bZ\b", sentence))
@@ -286,7 +329,7 @@ def extract(members: list[tuple[str, str]]) -> list[str]:
             )
             if not allowed_fact or not AGGREGATE_CUES.search(sentence):
                 continue
-            if POINTWISE.search(sentence) or len(re.findall(r"\d+(?:\.\d+)?", sentence)) > 2 or len(sentence) > 500:
+            if POINTWISE.search(sentence) or ATOMIC_CUE.search(sentence) or len(re.findall(r"\d+(?:\.\d+)?", sentence)) > 2 or len(sentence) > 500:
                 continue
             # Keep only prose that explicitly names the measured aggregate or
             # the reference/range fact; do not emit generic discussion.
