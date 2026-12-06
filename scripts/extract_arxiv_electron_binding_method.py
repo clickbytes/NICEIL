@@ -76,7 +76,7 @@ MATH_COMMANDS = {
     "pm", "mp", "sum", "prod", "int", "log", "ln", "exp", "sin", "cos", "max", "min",
     "overline", "underline", "vec", "hat", "bar", "tilde", "approx", "sim", "propto",
     "le", "leq", "ge", "geq", "neq", "equiv", "to", "rightarrow", "infty", "partial",
-    "Delta", "delta", "alpha", "beta", "gamma", "lambda", "mu", "nu", "sigma", "pi",
+    "Delta", "delta", "alpha", "beta", "gamma", "epsilon", "psi", "lambda", "mu", "nu", "sigma", "pi", "rm",
     "mathrm", "text", "begin", "end", "label", "nonumber", "notag",
 }
 MATH_COMMAND_TOKEN = re.compile(r"\\([A-Za-z]+\*?)")
