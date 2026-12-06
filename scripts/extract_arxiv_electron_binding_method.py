@@ -2,9 +2,9 @@
 """Conservative, no-write extractor for preregistered I085 TeX source review.
 
 Reads a source tarball or a gzip-compressed single TeX source in memory and
-prints only section headings, selected display equations, and narrowly
-screened aggregate-method sentences. Any TeX
-construct that could hide included data or contaminate extraction is fatal.
+prints only the target section heading and matching display equations from
+that section. Any TeX construct that could hide included data or contaminate
+extraction is fatal.
 This is intentionally not a general TeX parser.
 """
 
@@ -50,26 +50,10 @@ MATH_MATCH = re.compile(
     re.IGNORECASE | re.DOTALL,
 )
 
-# Only candidate prose describing aggregate fit/error, an interval of Z, or
-# reference calculations. Sentence output is further rejected if it resembles
-# a row, per-element listing, or pointwise result.
-FIT_FACT = re.compile(
-    r"\b(?:fit|fitting|accuracy|accurate|error|errors|deviation|deviations|"
-    r"rms|rmse|mae|mean|average)\b", re.IGNORECASE
-)
-RANGE_FACT = re.compile(r"\b(?:valid|validity|range|ranging)\b", re.IGNORECASE)
-REFERENCE_FACT = re.compile(r"\b(?:reference\s+(?:data|values|calculations?|calculation)|benchmark(?:s)?)\b", re.IGNORECASE)
 POINTWISE = re.compile(
     r"\b(?:for\s+(?:the\s+)?(?:element|atom|ion|Z\s*=)|"
     r"Z\s*=\s*\d|\b[A-Z][a-z]?\s*:\s*[+-]?\d|"
     r"\d+(?:\.\d+)?\s*(?:eV|keV|Hartree|Ha)\b)", re.IGNORECASE
-)
-AGGREGATE_CUES = re.compile(
-    r"\b(?:percent|percentage|%|accuracy|accurate|mean|average|rms|rmse|mae|"
-    r"range|between|from\s+Z|Z\s*=\s*\d+\s*(?:to|[-–])|"
-    r"reference\s+(?:data|values|calculations|calculation)|"
-    r"compared\s+with|compared\s+to|benchmark)\b",
-    re.IGNORECASE,
 )
 MATH_COMMANDS = {
     "frac", "dfrac", "tfrac", "sqrt", "mathrm", "mathbf", "bm", "mathit", "mathsf", "operatorname", "langle", "rangle",
@@ -87,8 +71,6 @@ MACRO_DEFINITION = re.compile(
     r"\\(?:newcommand|renewcommand|providecommand|DeclareMathOperator)\s*\*?\s*\{\\([A-Za-z]+)\}|"
     r"\\(?:def|gdef|xdef)\s*\\([A-Za-z]+)"
 )
-INLINE_MATH = re.compile(r"\$([^$]+)\$|\\\((.*?)\\\)")
-ATOMIC_CUE = re.compile(r"\b(?:atom|atomic|element|ion|isotope|nuclide|for\s+[A-Z][a-z]?)\b", re.IGNORECASE)
 
 
 class UnsafeSource(Exception):
@@ -207,29 +189,6 @@ def display_blocks(tex: str, filename: str) -> list[str]:
     return blocks
 
 
-def redact_inline_math(sentence: str) -> str:
-    """Retain only explicitly aggregated numeric math under preregistered cues."""
-    matches = list(INLINE_MATH.finditer(sentence))
-    if not matches:
-        return sentence
-    context = INLINE_MATH.sub(" ", sentence)
-    for match in matches:
-        expression = match.group(1) if match.group(1) is not None else match.group(2)
-        numbers = re.findall(r"\d+(?:\.\d+)?", expression)
-        has_z = bool(re.search(r"\\?Z\b", expression, re.IGNORECASE))
-        has_bounds = bool(re.search(r"(?:<=|>=|<|>|\\leq?|\\geq?|=|[-–])", expression))
-        range_context = bool(RANGE_FACT.search(context) or re.search(r"\baccuracy|accurate\b", context, re.I))
-        keep_range = has_z and len(numbers) >= 2 and has_bounds and range_context
-        aggregate_context = bool(FIT_FACT.search(context) and re.search(r"\b(?:error|deviation|accuracy|accurate|rms|rmse|mae|mean|average)\b", context, re.I))
-        keep_aggregate = (
-            aggregate_context and not re.search(r"\bZ\b", context)
-            and not ATOMIC_CUE.search(context) and bool(numbers)
-        )
-        if not (keep_range or keep_aggregate):
-            sentence = sentence.replace(match.group(0), " ", 1)
-    return sentence
-
-
 def get_tex_members(path: str) -> list[tuple[str, str]]:
     try:
         with open(path, "rb") as source_file:
@@ -297,6 +256,8 @@ def extract(members: list[tuple[str, str]]) -> list[str]:
             outputs.append(f"[section] {TARGET_SECTION}")
             for body in display_blocks(region, filename):
                 if MATH_MATCH.search(body):
+                    if POINTWISE.search(body):
+                        raise UnsafeSource(f"pointwise result cue in selected display math ({filename})")
                     commands = set(MATH_COMMAND_TOKEN.findall(body))
                     unresolved = sorted(commands & defined_macros)
                     if unresolved:
@@ -306,34 +267,6 @@ def extract(members: list[tuple[str, str]]) -> list[str]:
                         raise UnsafeSource(f"unknown command(s) in selected display math ({filename}): {', '.join(unknown)}")
                     outputs.append("[display-math]\n\\[\n" + body.strip() + "\n\\]")
 
-        # Conservative prose scan: sentences containing explicit aggregate
-        # language only. Strip math and commands first; reject any pointwise cue.
-        prose = re.sub(r"\\\[[\s\S]*?\\\]|\\begin\{[^}]+\}[\s\S]*?\\end\{[^}]+\}", " ", tex)
-        inline_values: dict[str, str] = {}
-        def protect_inline(match: re.Match[str]) -> str:
-            token = f"INLINEPLACEHOLDER{len(inline_values)}TOKEN"
-            inline_values[token] = match.group(0)
-            return token
-        prose = INLINE_MATH.sub(protect_inline, prose)
-        prose = re.sub(r"(?m)^\s*\\[A-Za-z]+(?:\*?)(?:\[[^]]*\])?\s*", " ", prose)
-        prose = re.sub(r"\\[A-Za-z]+\*?", " ", prose)
-        prose = re.sub(r"[{}]", " ", prose)
-        for sentence in re.split(r"(?<=[.!?])\s+", " ".join(prose.split())):
-            for token, value in inline_values.items():
-                sentence = sentence.replace(token, value)
-            sentence = redact_inline_math(sentence)
-            allowed_fact = (
-                (FIT_FACT.search(sentence) and re.search(r"\b(?:error|deviation|accuracy|accurate|rms|rmse|mae|mean|average)\b", sentence, re.I))
-                or (RANGE_FACT.search(sentence) and re.search(r"\bZ\b", sentence))
-                or (REFERENCE_FACT.search(sentence) and re.search(r"\b(?:calculation|calculated|compared|used|against|data|values)\b", sentence, re.I))
-            )
-            if not allowed_fact or not AGGREGATE_CUES.search(sentence):
-                continue
-            if POINTWISE.search(sentence) or ATOMIC_CUE.search(sentence) or len(re.findall(r"\d+(?:\.\d+)?", sentence)) > 2 or len(sentence) > 500:
-                continue
-            # Keep only prose that explicitly names the measured aggregate or
-            # the reference/range fact; do not emit generic discussion.
-            outputs.append(f"[aggregate-method] {sentence}")
     return outputs
 
 
