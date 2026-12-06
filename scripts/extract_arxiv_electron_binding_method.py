@@ -32,6 +32,7 @@ ALLOWED_ENV = STRIP_ENV | OPAQUE_ENV | {
     "document", "equation", "equation*", "align", "align*", "gather", "gather*", "multline", "multline*",
     "eqnarray", "eqnarray*",
     "itemize", "enumerate", "description", "center", "flushleft", "flushright", "quote", "quotation",
+    "acknowledgments", "acknowledgements",
     "abstract", "minipage", "proof", "theorem", "lemma", "corollary", "definition", "remark", "cases",
     "split", "aligned", "alignedat", "gathered", "matrix", "pmatrix", "bmatrix", "vmatrix", "Vmatrix",
     "smallmatrix", "subequations", "tikzpicture",
