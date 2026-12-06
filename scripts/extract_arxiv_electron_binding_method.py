@@ -26,7 +26,7 @@ DATA_INPUT = re.compile(
     re.IGNORECASE,
 )
 ENV_TOKEN = re.compile(r"\\(begin|end)\s*\{\s*([A-Za-z*]+)\s*\}")
-STRIP_ENV = {"table", "table*", "tabular", "tabular*", "ruledtabular", "figure", "figure*", "array", "longtable", "sidewaystable", "deluxetable", "thebibliography"}
+STRIP_ENV = {"table", "table*", "tabular", "tabular*", "ruledtabular", "figure", "figure*", "array", "longtable", "longtable*", "sidewaystable", "deluxetable", "thebibliography"}
 OPAQUE_ENV = {"verbatim", "verbatim*", "Verbatim", "lstlisting", "minted", "comment"}
 ALLOWED_ENV = STRIP_ENV | OPAQUE_ENV | {
     "document", "equation", "equation*", "align", "align*", "gather", "gather*", "multline", "multline*",
