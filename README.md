@@ -11,6 +11,12 @@ The left panel shows the two-particle separation margin of the finite-range drop
 
 [Comparison and limitations](research/iterations/I005.md) · [Gaussian pilot projections](research/MD_PILOT_REPORT.md)
 
+## Matter evolution across seven domains
+
+[![Carbon decay over time with seven aligned domain panels](research/outputs/seven-domain-carbon-decay.png)](research/outputs/seven-domain-carbon-decay.png)
+
+The carbon-to-nitrogen example from NCE-SIM shows how the population shifts over time. The first three panels show the population shares by proton count, neutron count and nuclear identity. The remaining panels show the population curves and the status of the electronic, thermodynamic and external domains. See the [seven-domain specification](NICEIL_MASTER_RESEARCH.md#31-siedem-domen-oryginalnego-modelu) and [render source](scripts/render_7d_decay.py).
+
 ## What the project proposes
 
 The statement of the hypothesis is not written yet.
