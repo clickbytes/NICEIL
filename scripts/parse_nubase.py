@@ -36,7 +36,12 @@ def parse_line(line, line_number):
     }[mass_status]
     # Keep half-life as source text: stbl, inequalities, and unit-dependent values
     # are not safely reducible to a single float without a unit/limit schema.
-    r["estimated"] = any("#" in r[k] for k in ("mass_excess_keV","mass_excess_unc_keV","excitation_keV","excitation_unc_keV","half_life_raw"))
+    def raw_value(value):
+        return value.get("raw", "") if isinstance(value, dict) else value
+    r["estimated"] = any("#" in raw_value(r[k]) for k in (
+        "mass_excess_keV", "mass_excess_unc_keV", "excitation_keV",
+        "excitation_unc_keV", "half_life_raw",
+    ))
     return r
 
 def main():
@@ -60,5 +65,5 @@ def main():
     args.output.parent.mkdir(parents=True,exist_ok=True)
     with args.output.open("w") as f:
         for r in rows: f.write(json.dumps(r,ensure_ascii=False)+"\n")
-    print(json.dumps({"source":str(args.source),"source_sha256":digest,"parser_version":"NUBASE-fixed-columns-v2","records":len(rows),"rejected":rejects,"duplicates":duplicates,"Z_min":min((r['Z'] for r in rows),default=None),"Z_max":max((r['Z'] for r in rows),default=None)},indent=2))
+    print(json.dumps({"source":str(args.source),"source_sha256":digest,"parser_version":"NUBASE-fixed-columns-v3","records":len(rows),"rejected":rejects,"duplicates":duplicates,"Z_min":min((r['Z'] for r in rows),default=None),"Z_max":max((r['Z'] for r in rows),default=None)},indent=2))
 if __name__=="__main__": main()
