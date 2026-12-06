@@ -30,7 +30,7 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 I052 zaktualizowało syntezę I016: I014/I015 pozostają warunkowo zamknięte, H00 pozostaje domyślne, a Q-0001 należy do autora. I053–I054 wykonały audyt częściowo; aktualne warunki użycia i dokładne pola schematu nadal pozostają otwarte.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I091.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I092.md` i odpowiadające im prerejestracje.
 
 I084 trwale odtworzyło surowy import AME kowariancji do SQLite: 1,112,286 wierszy i canonical digest są zgodne przy przypiętych hashach. To potwierdza integralność importu; poprawność naukowa i propagacja niepewności pozostają otwarte. Szczegóły: `iterations/I084.md`.
 
@@ -47,6 +47,8 @@ I089 potwierdziło, że NIST ASD Help opisuje heurystykę niepewności pola Tota
 I090 zatrzymało próbę aktualizacji syntezy I016, ponieważ prerejestrowany rejestr wejściowy `research/questions.yaml` nie istnieje. Dostępne hashe wejść, w tym hash frozen manifestu I004, są zapisane w raporcie. I016, bramy i postęp pozostają bez zmian; I090 nie wyciąga wniosków naukowych. Szczegóły: `iterations/I090.md`.
 
 I091 sprostowało założenie o lokalizacji rejestru pytań: kanoniczne wpisy są w `questions/Q-NNNN.md`, a lista otwartych pytań w `OPEN_QUESTIONS.md`. Po prerejestracji i weryfikacji hashy zaktualizowano syntezę I016. Q-0001 pozostaje decyzją autora; I084 potwierdza integralność importu, nie poprawność naukową; R01 pozostaje zamknięte predykcyjnie, a R02 bez punktacji. Bramy i postęp 25%/25% bez zmian. Szczegóły: `iterations/I091.md`.
+
+I092 wykonało ograniczony przegląd czterech zapytań metadanych w poszukiwaniu sparowanej pracy M0/M1 dla R02. Nie znaleziono kandydata, którego dostępne metadane potwierdzałyby wymagane dopasowanie i pochodzenie. Jedną ekspozycję tabeli wykluczono; dodatkowe zapytanie bibliograficzne odnotowano jako odchylenie, a jego treści nie użyto do kwalifikacji. R02 pozostaje bez punktacji. Szczegóły: `iterations/I092.md`.
 
 ## Pilot geometrii abstrakcyjnej
 
