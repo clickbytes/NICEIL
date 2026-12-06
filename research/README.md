@@ -17,12 +17,13 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 2. **R02:** I037 wyprowadza, że dokładna symetria SEMF przy `λ=0` wynika z jego założeń, a składnik Coulomba łamie ją o `a_c(N−Z)(A−1)/A^(1/3)`. I040 opisuje lustrzane maski modeli, lecz ma tylko 574–719 lustrzanych, kompletnych punktów na 7 816 wspólnych; to za mało, by wnioskować o całym krajobrazie, a modele nie mają porównywalnych niepewności. I033/I041 nie zakwalifikowały pary M0/M1; I041 odnotowuje ekspozycję tabel przez przeglądarkę źródeł. Nie punktować.
 3. **R03:** I042 wykazało w ograniczonym przeglądzie, że łańcuch energia–pochodne–odpowiedź jest standardem EDF/TDDFT; nie określono odrębnej operacji MPF ani wyniku predykcyjnego. H04 pozostaje niepotwierdzona. Następny krok to wskazanie niezależnego obserwabla odpowiedzi, źródła danych, licencji i pochodzenia modeli, a potem prerejestracja porównania z EDF/QRPA/FAM. Bez solvera i punktacji do czasu zamknięcia tych bramek.
 4. **R04:** I043–I044 wskazują wersjonowaną ścieżkę metadanych NUBASE/ENSDF, ale nie rozstrzygają licencji elektronicznych danych, pól czasu alfa częściowego względem całkowitego, pochodzenia Q ani statusu pomiaru w rekordzie. Następny krok: przypiąć wersję schematu/API i ustalić warunki użycia przed ekstrakcją. H05 nieprzetestowana; nie punktowano. I044 odnotowuje wykluczoną ekspozycję tabeli przez renderer wyszukiwarki.
-5. **R05–R13 i R15:** zaplanowane wątki wymagają osobnych pytań, przeglądu źródeł i prerejestracji przed obliczeniami. Nie uruchamiać kosztownych solverów przed kryteriami i danymi.
-6. **R16:** dotychczasowe wyszukiwanie literatury jest ukierunkowane, nie systematyczne; nie zgłaszać nowości.
+5. **R05:** I046 oddziela moment jądrowy jako obserwablę stanu od odpowiedzi Zeemana, efektów silnego pola i magnetyzacji materii. Zmiany struktury jądrowej opisane w przeglądanych obliczeniach dotyczą skrajnego reżimu astrofizycznego; nie wykazano wpływu typowych pól na globalny obrys jąder. Następny krok wymaga jednego obserwabla i środowiska, niezależnych danych/niepewności oraz prerejestracji kontroli B=0/finite-B.
+6. **R06–R13 i R15:** zaplanowane wątki wymagają osobnych pytań, przeglądu źródeł i prerejestracji przed obliczeniami. Nie uruchamiać kosztownych solverów przed kryteriami i danymi.
+7. **R16:** dotychczasowe wyszukiwanie literatury jest ukierunkowane, nie systematyczne; nie zgłaszać nowości.
 
 **Następny krok:** dla R02 znaleźć opublikowane obliczenia sparowane z udokumentowanym pochodzeniem, ablacją Coulomba/CSB i porównywalnymi niepewnościami; dla R01 pozyskać publiczne listy samych identyfikatorów oraz reguły selekcji. Zachować status niezweryfikowany, dopóki nie będzie sprawdzalnej proweniencji. Kontakt z autorami wymaga odrębnej autoryzacji użytkownika.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I045.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I046.md` i odpowiadające im prerejestracje.
 
 ## Pilot geometrii abstrakcyjnej
 
