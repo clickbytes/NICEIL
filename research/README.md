@@ -13,7 +13,7 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 ## Aktywne priorytety
 
-1. **R01:** zdobyć autorytatywne listy dokładnych członków dopasowania i wykluczeń porównywalnych modeli oraz identity-only listy kohort DRHFB-64/GP-74. Dopiero po audycie członkostwa można ponownie rozważyć prerejestrację testu. I011–I035 nie otworzyły testu; I035 odnotowuje odchylenie po ekspozycji wyszukiwarki na zagregowane fragmenty abstraktów.
+1. **R01:** I045 niezależnie odtworzyło hashe i liczebności regułowych list kandydatów FRDM2012/AME2003 i HFB-24/AME2012 (2 149 i 2 353), ale nie potwierdziło faktycznych wejść autorów. I019 ma zero wspólnych pełnych stencili po embargu. Nadal potrzebne są autorytatywne listy członkostwa/wykluczeń oraz identity-only listy kohort DRHFB-64/GP-74. Test predykcyjny pozostaje zamknięty. I035 odnotowuje ekspozycję wyszukiwarki na agregaty.
 2. **R02:** I037 wyprowadza, że dokładna symetria SEMF przy `λ=0` wynika z jego założeń, a składnik Coulomba łamie ją o `a_c(N−Z)(A−1)/A^(1/3)`. I040 opisuje lustrzane maski modeli, lecz ma tylko 574–719 lustrzanych, kompletnych punktów na 7 816 wspólnych; to za mało, by wnioskować o całym krajobrazie, a modele nie mają porównywalnych niepewności. I033/I041 nie zakwalifikowały pary M0/M1; I041 odnotowuje ekspozycję tabel przez przeglądarkę źródeł. Nie punktować.
 3. **R03:** I042 wykazało w ograniczonym przeglądzie, że łańcuch energia–pochodne–odpowiedź jest standardem EDF/TDDFT; nie określono odrębnej operacji MPF ani wyniku predykcyjnego. H04 pozostaje niepotwierdzona. Następny krok to wskazanie niezależnego obserwabla odpowiedzi, źródła danych, licencji i pochodzenia modeli, a potem prerejestracja porównania z EDF/QRPA/FAM. Bez solvera i punktacji do czasu zamknięcia tych bramek.
 4. **R04:** I043–I044 wskazują wersjonowaną ścieżkę metadanych NUBASE/ENSDF, ale nie rozstrzygają licencji elektronicznych danych, pól czasu alfa częściowego względem całkowitego, pochodzenia Q ani statusu pomiaru w rekordzie. Następny krok: przypiąć wersję schematu/API i ustalić warunki użycia przed ekstrakcją. H05 nieprzetestowana; nie punktowano. I044 odnotowuje wykluczoną ekspozycję tabeli przez renderer wyszukiwarki.
@@ -22,7 +22,7 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 
 **Następny krok:** dla R02 znaleźć opublikowane obliczenia sparowane z udokumentowanym pochodzeniem, ablacją Coulomba/CSB i porównywalnymi niepewnościami; dla R01 pozyskać publiczne listy samych identyfikatorów oraz reguły selekcji. Zachować status niezweryfikowany, dopóki nie będzie sprawdzalnej proweniencji. Kontakt z autorami wymaga odrębnej autoryzacji użytkownika.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I044.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I045.md` i odpowiadające im prerejestracje.
 
 ## Pilot geometrii abstrakcyjnej
 
