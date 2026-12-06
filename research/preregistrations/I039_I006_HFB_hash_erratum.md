@@ -1,0 +1,3 @@
+# I039 preregistration — erratum for I006 HFB-24 source hash
+
+Frozen 2026-12-06 UTC before editing the source record. This is a metadata correction only. Compare the HFB-24 path/hash in the immutable I006 preregistration and its source-audit script with the hash-only preflight recorded in I038. If these agree, publish a dated erratum that identifies the erroneous I006 prose line and gives the corrected hash. Do not open or parse any source-table values, do not change source files, and do not modify any prior preregistration or calculation. If the records disagree, stop and retain the mismatch status.
