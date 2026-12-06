@@ -1,0 +1,5 @@
+# I028 preregistration — DRHFB Science Data Bank supplement inspection
+
+Frozen 2026-12-06 UTC before accessing the repository. Target: supporting dataset for Huang et al., DRHFB-PCF-PK1/GRU mass table, DOI `10.57760/sciencedb.014n7` as cited by the paper. Inspect only landing-page metadata, files, README/license, and data dictionaries needed to determine whether the publication's 64 post-fit nuclei have row-wise GRU/WS4/DRHFB predictions and whether the model fit identities and source terms are auditable.
+
+Record URLs, access date, repository version/DOI, file names/sizes/SHA-256, license/access terms, coverage descriptions and schema. Do not compare any data to NICEIL keys or AME/NUBASE, calculate coverage/support, inspect frozen split material, tune or score, or run a solver. Acceptance as a candidate requires explicit row-wise outputs for the 64 later-measured nuclei, their identities/provenance, exact model-fit membership derivable without guessing, prediction-before-measurement chronology, and reuse permission. If any is absent, mark candidate not eligible and keep the values unscored. Stop if the repository terms prohibit research inspection/download.
