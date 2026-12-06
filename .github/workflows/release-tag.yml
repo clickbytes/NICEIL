@@ -1,0 +1,48 @@
+name: Release tag
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate repository and run test suites
+        run: python3 build.py --test
+
+      - name: Decide whether this push releases a version
+        id: decision
+        shell: bash
+        run: |
+          decision="$(python3 tools/release.py --decide)"
+          printf 'value=%s\n' "$decision" >> "$GITHUB_OUTPUT"
+          printf 'release decision: %s\n' "$decision"
+
+      - name: Create the release tag
+        if: startsWith(steps.decision.outputs.value, 'release ')
+        env:
+          RELEASE_DECISION: ${{ steps.decision.outputs.value }}
+        shell: bash
+        run: |
+          tag="${RELEASE_DECISION#release }"
+          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            printf 'Unexpected release tag: %s\n' "$tag" >&2
+            exit 1
+          fi
+          git tag "$tag"
+          git push origin "refs/tags/$tag"
