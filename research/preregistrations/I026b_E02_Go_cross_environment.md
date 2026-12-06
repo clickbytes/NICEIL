@@ -1,0 +1,5 @@
+# I026b preregistration — Go cross-environment E02 replication
+
+Frozen 2026-12-06 UTC before Go execution. This extends I026 without changing its acceptance rule or opening a new evaluation. The independent reimplementation will be compiled/run with Go 1.24.4 linux/amd64, using only the standard library, separately parsing the pinned AME2026 JSONL, recomputing SHA-256 element assignment and all E02 aggregates. Compare exact cohort counts and split counts and all per-split SEMF/mean-baseline metrics to the frozen Python result, absolute tolerance `1e-8 MeV`. Pass requires all comparisons to agree. No primary source/output edits, tuning, or additional metrics.
+
+Frozen input SHA-256 `1071b7a4eebf07f82e5f260fbd1e4f7bce7df4756c27770d70af184d16ac6acf`; primary output SHA-256 `dc1fc4bedddf6ae66afaba17da75fa18fedcd28009e42e0f4fc0a5890b34868f`. The existing I026 Decimal implementation is a separate cross-check; this Go run supplies the second runtime/environment required by the P2 independent reproduction gate.
