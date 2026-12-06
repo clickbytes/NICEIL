@@ -14,13 +14,13 @@ Te bramy nie oznaczają niezależnej walidacji fizycznej predykcji. E02 ocenia s
 ## Aktywne priorytety
 
 1. **R01:** zdobyć autorytatywne listy dokładnych członków dopasowania i wykluczeń porównywalnych modeli oraz identity-only listy kohort DRHFB-64/GP-74. Dopiero po audycie członkostwa można ponownie rozważyć prerejestrację testu. I011–I035 nie otworzyły testu; I035 odnotowuje odchylenie po ekspozycji wyszukiwarki na zagregowane fragmenty abstraktów.
-2. **R02:** znaleźć porównywalną, opublikowaną parę M0/M1 z jawnym pochodzeniem i konwencją; I033 nie znalazł pary spełniającej zamrożone kryteria. Nie punktować.
+2. **R02:** I037 wyprowadza, że dokładna symetria SEMF przy `λ=0` wynika z jego założeń, a składnik Coulomba łamie ją o `a_c(N−Z)(A−1)/A^(1/3)`. To nie jest wynik fizyczny. Dalej prerejestrować opisowe maski lustrzane na porównywalnych modelach; I033 nie znalazł pary M0/M1 spełniającej zamrożone kryteria. Nie punktować.
 3. **R03–R13 i R15:** zaplanowane wątki wymagają osobnych pytań, przeglądu źródeł i prerejestracji przed obliczeniami. Nie uruchamiać kosztownych solverów przed kryteriami i danymi.
 4. **R16:** dotychczasowe wyszukiwanie literatury jest ukierunkowane, nie systematyczne; nie zgłaszać nowości.
 
 **Następny krok:** pozyskać w publicznym, identity-only źródle albo od autorów wymagane listy i reguły selekcji; zachować status niezweryfikowany, dopóki nie będzie sprawdzalnej proweniencji. Kontakt z autorami wymaga odrębnej autoryzacji użytkownika.
 
-Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I036.md` i odpowiadające im prerejestracje.
+Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`–`I037.md` i odpowiadające im prerejestracje.
 
 ## Pilot geometrii abstrakcyjnej
 
