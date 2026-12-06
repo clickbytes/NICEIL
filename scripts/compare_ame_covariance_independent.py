@@ -7,6 +7,7 @@ are ordered by source line and encode line, pair codes, exact float64 bits, and
 length-prefixed raw line bytes. Output contains aggregates and hashes only.
 """
 import hashlib
+import json
 import math
 import os
 import sqlite3
@@ -32,27 +33,19 @@ def hash_file(path):
 
 
 def read_raw_summary(stream):
-    summary = {}
-    for line in stream:
-        line = line.rstrip("\n")
-        if not line:
-            continue
-        key, sep, value = line.partition("=")
-        if not sep or key in summary:
-            raise ValueError("invalid or duplicate raw-audit aggregate")
-        summary[key] = value
+    summary = json.load(stream)
     required = {
         "archive_sha256", "expected_member", "unit", "member_crc32", "header_physical_lines",
         "parsed_rows", "unique_pairs", "duplicate_pair_rows", "diagonal_rows",
         "lower_triangle_rows", "upper_triangle_rows", "canonical_sha256",
     }
-    if summary.keys() != required:
+    if not isinstance(summary, dict) or summary.keys() != required:
         raise ValueError("raw-audit aggregate fields are missing or unexpected")
     if summary["archive_sha256"] != "be0368c4bcd813916e2c1bb586feb9e285507dabe169a55203d252ea2f723f04":
         raise ValueError("raw archive SHA-256 does not match preregistered pin")
     if summary["expected_member"] != "covariance.mas26" or summary["unit"] != EXPECTED_UNIT:
         raise ValueError("raw member or unit does not match preregistered specification")
-    if summary["header_physical_lines"] != "5":
+    if summary["header_physical_lines"] != 5:
         raise ValueError("raw header length does not match preregistered inspection")
     return summary
 
@@ -125,33 +118,36 @@ def main(argv):
 
         raw_digest = digest.hexdigest()
         sqlite_summary = {
-            "parsed_rows": str(rows),
-            "unique_pairs": str(unique),
-            "duplicate_pair_rows": str(duplicate_pair_rows),
-            "diagonal_rows": str(diagonal),
-            "lower_triangle_rows": str(lower),
-            "upper_triangle_rows": str(upper),
+            "parsed_rows": rows,
+            "unique_pairs": unique,
+            "duplicate_pair_rows": duplicate_pair_rows,
+            "diagonal_rows": diagonal,
+            "lower_triangle_rows": lower,
+            "upper_triangle_rows": upper,
             "canonical_sha256": raw_digest,
         }
         mismatches = [
             key for key, value in sqlite_summary.items()
             if raw_summary[key] != value
         ]
-        print(f"archive_sha256={raw_summary['archive_sha256']}")
-        print(f"sqlite_sha256={db_sha256}")
-        print(f"expected_member={raw_summary['expected_member']}")
-        print(f"unit={EXPECTED_UNIT}")
-        print(f"member_crc32={raw_summary['member_crc32']}")
-        print(f"rows={rows}")
-        print(f"unique_pairs={unique}")
-        print(f"duplicate_pair_rows={duplicate_pair_rows}")
-        print(f"duplicate_source_line_rows={duplicate_lines}")
-        print(f"diagonal_rows={diagonal}")
-        print(f"lower_triangle_rows={lower}")
-        print(f"upper_triangle_rows={upper}")
-        print(f"raw_canonical_sha256={raw_summary['canonical_sha256']}")
-        print(f"sqlite_canonical_sha256={raw_digest}")
-        print(f"comparison={'mismatch' if mismatches else 'match'}")
+        result = {
+            "archive_sha256": raw_summary["archive_sha256"],
+            "sqlite_sha256": db_sha256,
+            "expected_member": raw_summary["expected_member"],
+            "unit": EXPECTED_UNIT,
+            "member_crc32": raw_summary["member_crc32"],
+            "rows": rows,
+            "unique_pairs": unique,
+            "duplicate_pair_rows": duplicate_pair_rows,
+            "duplicate_source_line_rows": duplicate_lines,
+            "diagonal_rows": diagonal,
+            "lower_triangle_rows": lower,
+            "upper_triangle_rows": upper,
+            "raw_canonical_sha256": raw_summary["canonical_sha256"],
+            "sqlite_canonical_sha256": raw_digest,
+            "comparison": "mismatch" if mismatches else "match",
+        }
+        print(json.dumps(result, sort_keys=True))
         if mismatches:
             raise SystemExit("raw and SQLite aggregate mismatch: " + ", ".join(mismatches))
         if duplicate_pair_rows or duplicate_lines:

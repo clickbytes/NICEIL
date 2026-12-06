@@ -10,6 +10,7 @@ import (
 	"crypto/sha256"
 	"encoding/binary"
 	"encoding/hex"
+	"encoding/json"
 	"errors"
 	"fmt"
 	"hash"
@@ -178,11 +179,29 @@ func main() {
 		fail(errors.New("no covariance rows parsed"))
 	}
 	// Canonical order is physical source-line order, already preserved above.
-	fmt.Printf("archive_sha256=%s\n", archiveSHA256)
-	fmt.Printf("expected_member=%s\nunit=%s\nmember_crc32=%08x\n", expectedMember, expectedUnit, member.CRC32)
-	fmt.Printf("header_physical_lines=%d\nparsed_rows=%d\nunique_pairs=%d\nduplicate_pair_rows=%d\n", len(header), parsed, len(pairs), duplicatePairs)
-	fmt.Printf("diagonal_rows=%d\nlower_triangle_rows=%d\nupper_triangle_rows=%d\n", diagonal, lower, upper)
-	fmt.Printf("canonical_sha256=%s\n", hex.EncodeToString(canonical.Sum(nil)))
+	summary := struct {
+		ArchiveSHA256  string `json:"archive_sha256"`
+		ExpectedMember string `json:"expected_member"`
+		Unit           string `json:"unit"`
+		MemberCRC32    string `json:"member_crc32"`
+		HeaderLines    int    `json:"header_physical_lines"`
+		ParsedRows     int64  `json:"parsed_rows"`
+		UniquePairs    int    `json:"unique_pairs"`
+		DuplicatePairs int64  `json:"duplicate_pair_rows"`
+		DiagonalRows   int64  `json:"diagonal_rows"`
+		LowerRows      int64  `json:"lower_triangle_rows"`
+		UpperRows      int64  `json:"upper_triangle_rows"`
+		CanonicalSHA   string `json:"canonical_sha256"`
+	}{
+		ArchiveSHA256: archiveSHA256, ExpectedMember: expectedMember, Unit: expectedUnit,
+		MemberCRC32: fmt.Sprintf("%08x", member.CRC32), HeaderLines: len(header),
+		ParsedRows: parsed, UniquePairs: len(pairs), DuplicatePairs: duplicatePairs,
+		DiagonalRows: diagonal, LowerRows: lower, UpperRows: upper,
+		CanonicalSHA: hex.EncodeToString(canonical.Sum(nil)),
+	}
+	if err := json.NewEncoder(os.Stdout).Encode(summary); err != nil {
+		fail(fmt.Errorf("write aggregate JSON: %w", err))
+	}
 	if duplicatePairs > 0 {
 		fail(fmt.Errorf("duplicate pair rows found: %d", duplicatePairs))
 	}
