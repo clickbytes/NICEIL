@@ -71,7 +71,7 @@ AGGREGATE_CUES = re.compile(
     re.IGNORECASE,
 )
 MATH_COMMANDS = {
-    "frac", "dfrac", "tfrac", "sqrt", "mathrm", "mathbf", "mathit", "mathsf", "operatorname",
+    "frac", "dfrac", "tfrac", "sqrt", "mathrm", "mathbf", "bm", "mathit", "mathsf", "operatorname",
     "text", "left", "right", "big", "Big", "bigl", "bigr", "Bigl", "Bigr", "cdot", "times",
     "pm", "mp", "sum", "prod", "int", "log", "ln", "exp", "sin", "cos", "max", "min",
     "overline", "underline", "vec", "hat", "bar", "tilde", "approx", "sim", "propto",
