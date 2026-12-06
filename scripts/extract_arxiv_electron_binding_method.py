@@ -30,6 +30,7 @@ STRIP_ENV = {"table", "table*", "tabular", "tabular*", "figure", "figure*", "arr
 OPAQUE_ENV = {"verbatim", "verbatim*", "Verbatim", "lstlisting", "minted", "comment"}
 ALLOWED_ENV = STRIP_ENV | OPAQUE_ENV | {
     "document", "equation", "equation*", "align", "align*", "gather", "gather*", "multline", "multline*",
+    "eqnarray", "eqnarray*",
     "itemize", "enumerate", "description", "center", "flushleft", "flushright", "quote", "quotation",
     "abstract", "minipage", "proof", "theorem", "lemma", "corollary", "definition", "remark", "cases",
     "split", "aligned", "alignedat", "gathered", "matrix", "pmatrix", "bmatrix", "vmatrix", "Vmatrix",
@@ -37,7 +38,7 @@ ALLOWED_ENV = STRIP_ENV | OPAQUE_ENV | {
 }
 STRIP_COMMANDS = re.compile(r"\\(?:bibliography|addbibresource|bibliographystyle|usepackage|documentclass|includegraphics)\*?")
 SECTION = re.compile(r"\\(part|chapter|section|subsection|subsubsection|paragraph)\*?\s*(?:\[[^]]*\]\s*)?\{([^{}]*)\}")
-DISPLAY_ENV = {"equation", "equation*", "align", "align*", "gather", "gather*", "multline", "multline*"}
+DISPLAY_ENV = {"equation", "equation*", "eqnarray", "eqnarray*", "align", "align*", "gather", "gather*", "multline", "multline*"}
 DISPLAY_TOKEN = re.compile(r"\\\[|\\\]|\\begin\{([^}]+)\}|\\end\{([^}]+)\}")
 MATH_MATCH = re.compile(
     r"total.{0,50}(?:electron|electronic).{0,50}(?:binding|energy)|"
