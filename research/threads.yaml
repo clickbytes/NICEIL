@@ -13,6 +13,6 @@ threads:
   - {id: R11, priority: P3, status: planned}
   - {id: R12, priority: P3, status: planned}
   - {id: R13, priority: P2/P3, status: planned}
-  - {id: R14, priority: P0, status: active, next: "I012 independent import review is complete within source identity, status metadata, and direct AMDC comparison scope; I023 fixed the detected NUBASE estimated-flag defect. Broader P0 protocol/source-chain validation and full numeric-conversion review remain open; preserve source terms and hashes"}
+  - {id: R14, priority: P0, status: active, next: "I012 and I024 pass the weighted P0 independent source/protocol gate within their documented scopes; I023 fixed the NUBASE estimated-flag defect. Full numeric-conversion/scientific-value review remains out of scope; preserve source terms and hashes"}
   - {id: R15, priority: P2, status: planned}
   - {id: R16, priority: P0/continuous, status: targeted_screen_complete, next: "I006 extended the targeted FRDM/HFB source screen, still not systematic. Extend citation and primary-data coverage before any novelty statement."}
