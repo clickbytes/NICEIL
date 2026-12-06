@@ -1,0 +1,49 @@
+{
+  "Be_H_eV": 13.598434,
+  "by_Z_band_eV": {
+    "1-20": {
+      "count": 2150,
+      "max": 1479420.3401063422,
+      "min": 47.64189187139506
+    },
+    "101-118": {
+      "count": 153,
+      "max": 507696.903462644,
+      "min": 25661.62117899167
+    },
+    "21-40": {
+      "count": 1750,
+      "max": 1458813.9097348817,
+      "min": 2446.4237833438015
+    },
+    "41-60": {
+      "count": 1350,
+      "max": 1376026.7360929095,
+      "min": 6200.831999736692
+    },
+    "61-80": {
+      "count": 950,
+      "max": 1207753.8736664671,
+      "min": 11068.57804543279
+    },
+    "81-100": {
+      "count": 550,
+      "max": 929523.7046888367,
+      "min": 17345.20971411343
+    }
+  },
+  "correction": "delta_e= -Be(Z)+Be(N)+(Z-N)Be(H)",
+  "delta_max_eV": 1479420.3401063422,
+  "delta_min_eV": 47.64189187139506,
+  "domain": "all integer mirror coordinates 1<=Z<N<=118; not an eligible-pair sample",
+  "formula": "Be(Z)=14.4381 Z^2.39 + 1.55468e-6 Z^5.35 eV",
+  "input_data_read": false,
+  "max_absolute_delta_eV": {
+    "N": 118,
+    "Z": 1,
+    "delta": 1479420.3401063422
+  },
+  "pair_count": 6903,
+  "pairwise_conservative_scale_eV": 300,
+  "provenance_note_sha256": "143b3d6ddac807140e5a66298d2bd6752dac11002ec3f67513cc9c02dce6389a"
+}
