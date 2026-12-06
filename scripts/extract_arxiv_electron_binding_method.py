@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Conservative, no-write extractor for preregistered I085 TeX source review.
 
-Reads a source tarball in memory and prints only section headings, selected
-display equations, and narrowly screened aggregate-method sentences. Any TeX
+Reads a source tarball or a gzip-compressed single TeX source in memory and
+prints only section headings, selected display equations, and narrowly
+screened aggregate-method sentences. Any TeX
 construct that could hide included data or contaminate extraction is fatal.
 This is intentionally not a general TeX parser.
 """
@@ -10,9 +11,11 @@ This is intentionally not a general TeX parser.
 from __future__ import annotations
 
 import argparse
+import io
 import re
 import sys
 import tarfile
+import zlib
 from pathlib import PurePosixPath
 
 
@@ -199,7 +202,20 @@ def display_blocks(tex: str, filename: str) -> list[str]:
 
 def get_tex_members(path: str) -> list[tuple[str, str]]:
     try:
-        with tarfile.open(path, mode="r:*") as archive:
+        with open(path, "rb") as source_file:
+            payload = source_file.read()
+        if payload.startswith(b"\x1f\x8b"):
+            inflater = zlib.decompressobj(wbits=16 + zlib.MAX_WBITS)
+            decoded = inflater.decompress(payload) + inflater.flush()
+            if not inflater.eof or inflater.unused_data or inflater.unconsumed_tail:
+                raise UnsafeSource("gzip input is truncated or contains trailing/concatenated data")
+            raw_tex = decoded.decode("utf-8", errors="strict")
+            marker = re.compile(r"(?:\s|%[^\n]*(?:\n|$))*\\(?:documentclass\b|begin\s*\{document\})")
+            if not marker.match(raw_tex):
+                raise UnsafeSource("gzip payload is not a single TeX document source")
+            return [("<gzip-source.tex>", raw_tex)]
+
+        with tarfile.open(fileobj=io.BytesIO(payload), mode="r:*") as archive:
             found = []
             for member in archive.getmembers():
                 if member.isdir():
@@ -219,7 +235,7 @@ def get_tex_members(path: str) -> list[tuple[str, str]]:
             if len(found) != 1:
                 raise UnsafeSource("multiple .tex members are ambiguous")
             return found
-    except (tarfile.TarError, UnicodeError, OSError) as exc:
+    except (tarfile.TarError, UnicodeError, OSError, zlib.error, EOFError) as exc:
         raise UnsafeSource(f"cannot safely read archive: {exc}") from exc
 
 
@@ -276,7 +292,7 @@ def extract(members: list[tuple[str, str]]) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("source_tarball", help="path to source tarball (read only; archive is not extracted)")
+    parser.add_argument("source_archive", help="path to source tarball or gzip-compressed TeX source (read only)")
     args = parser.parse_args()
     try:
         lines = extract(get_tex_members(args.source_tarball))
