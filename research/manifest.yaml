@@ -108,7 +108,7 @@ latest_iteration:
   report: research/iterations/I077.md
   date_utc: 2026-12-06
   formal_framework_iteration: iterations/I-0003.md
-  status: I077_BOUNDED_METADATA_SCREEN_NO_FIT_IDENTITY_MANIFEST_FOUND; ULB_POINTWISE_TABLE_RENDERED_AND_EXCLUDED; R01_PREDICTION_TEST_CLOSED
+  status: I077_BOUNDED_METADATA_SCREEN_NO_FIT_IDENTITY_MANIFEST_FOUND; ULB_RAW_TABLE_ROUTE_SCOPE_DEVIATION; ULB_POINTWISE_TABLE_EXCLUDED; R01_PREDICTION_TEST_CLOSED
   implementation_progress_pct: 25
   independent_validation_progress_pct: 25
 environment_observed:
