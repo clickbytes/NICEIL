@@ -64,3 +64,24 @@ experiments:
     corrected_run_status: complete
     invalid_initial_run: research/outputs/md_geometry_stability_invalid_run_001/run_manifest.json
     physical_inference: none
+  - id: E08
+    title: "I006 FRDM2012/HFB-24 common-domain disagreement atlas and R01 v2 lineage coverage audit"
+    status: completed_descriptive_scope_only
+    iteration: I006
+    formal_framework_iteration: I-0003
+    preregistration: research/preregistrations/I006_model_disagreement_v1.md
+    preregistration_commit: 4e1fbc7
+    commands:
+      - "python3 -B scripts/i006_disagreement_atlas.py"
+      - "python3 -B scripts/audit_r01_v2_coverage.py"
+      - "python3 -m unittest tests.test_i006_atlas -v"
+    outputs:
+      local_pointwise: research/outputs/i006/pointwise_atlas.csv
+      aggregate_report: research/audits/I006_summary_2026-12-06.json
+      coverage_report: research/audits/I006_R01_v2_coverage_2026-12-06.json
+      report: research/iterations/I006.md
+    inputs:
+      FRDM2012_sha256: 35e8582edb40e04af16e31c5f71bb7167b0f74ed45fb8d041ec0faf81d0fc8e9
+      HFB24_sha256: 23ced4dcf37a9ba7a06130dce16f9148a17e4591118857c6779e3ff06a76f63e
+    result: "7,816 common points; I005 aggregate counts and hashes reproduced; R01 v2 independent prediction gate not met; no R02 score"
+    physical_inference: none

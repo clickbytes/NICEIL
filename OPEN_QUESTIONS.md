@@ -31,3 +31,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 ## Settled
 
 - [Q-0002](questions/Q-0002.md) · Example: does the estimator reproduce its saved table from the seed? · answered by C-0001, I-0001
+- [Q-0006](questions/Q-0006.md) · Can the existing global tables support an independent R01 v2 prediction test? · closed by I-0003

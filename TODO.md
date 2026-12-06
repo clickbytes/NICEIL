@@ -12,6 +12,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work the project can do unaided
 
 - [T-0002](tasks/T-0002.md) · Complete literature screening and freeze the function comparison catalog before any fitting · needs data · raised in 0.1.0
+- [T-0006](tasks/T-0006.md) · Obtain a mass-model table with disclosed training membership and out-of-sample predictions for post-fit masses · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 

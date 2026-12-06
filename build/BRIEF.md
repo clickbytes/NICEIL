@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 3: 1 assumed, 2 computed |
-| Questions | 4 open or proposed, of 5 |
+| Questions | 4 open or proposed, of 6 |
 | Decisions | 2 in force, 0 superseded |
-| Iterations | 2: 2 closed |
-| Sources | 3: 2 extract, 1 not read |
-| Open tasks | 3, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
+| Iterations | 3: 3 closed |
+| Sources | 6: 2 fulltext, 3 extract, 1 not read |
+| Open tasks | 4, of which 2 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 3 neutral |
 
 ## What has been overturned
 
@@ -46,6 +46,7 @@ None.
 
 ## Latest released changes
 
-**0.1.0 (2026-12-03)**
+**0.3.0 (2026-12-06)**
 
-- [neutral] The project adopts permanent research records, a validator and generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] I006 adds a preregistered FRDM2012/HFB-24 descriptive atlas, audits R01 v2 lineage and coverage without scoring the frozen holdout, records an R02 sign-convention amendment proposal, and keeps H00/Q-0001 unchanged.
+- [neutral] Rename the project to NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape (D-0002).

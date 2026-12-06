@@ -25,17 +25,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-03.
+**Version 0.3.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0002](iterations/I-0002.md) Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?
-  - Question: [Q-0004](questions/Q-0004.md) Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?
-  - Decision: Close E07 as completed within its preregistered synthetic scope.
+- Last closed iteration: [I-0003](iterations/I-0003.md) Can FRDM2012 and HFB-24 support an independent R01 v2 prediction test?
+  - Question: [Q-0006](questions/Q-0006.md) Can the existing global tables support an independent R01 v2 prediction test?
+  - Decision: Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership.
   - Direction of its changes: neutral
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.3`
+  - To be worked on the branch `version/0.4`
 
 ## What has been overturned
 
@@ -55,13 +55,14 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0003 Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections?<br>Q-0004 Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?<br>T-0002 Complete literature screening and freeze the function comparison catalog before any fitting |
+| data (the project can do these unaided) | Q-0003 Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections?<br>Q-0004 Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?<br>T-0002 Complete literature screening and freeze the function comparison catalog before any fitting<br>T-0006 Obtain a mass-model table with disclosed training membership and out-of-sample predictions for post-fit masses |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>Q-0005 Is there a justified symmetry-unconstrained generator that can test construction versus emergence?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0005 Choose whether to define a symmetry-unconstrained generator for the abstract pilot |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0006 Can the existing global tables support an independent R01 v2 prediction test? | Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership. | no | neutral | [v0.3.0](https://github.com/OWNER/REPO/tree/v0.3.0) | [notes](https://github.com/OWNER/REPO/releases/tag/v0.3.0) |
 | 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Example: does the estimator reproduce its saved table from the seed? | C-0001 is recorded as `computed` and Q-0002 as `answered`. | no | neutral | [v0.1.0](https://github.com/OWNER/REPO/tree/v0.1.0) | [notes](https://github.com/OWNER/REPO/releases/tag/v0.1.0) |
 
 ## What to read

@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.3.0 (2026-12-06)
+
+- [neutral] I006 adds a preregistered FRDM2012/HFB-24 descriptive atlas, audits R01 v2 lineage and coverage without scoring the frozen holdout, records an R02 sign-convention amendment proposal, and keeps H00/Q-0001 unchanged.
+
 - [neutral] Rename the project to NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape (D-0002).
 
 ## 0.1.0 (2026-12-03)

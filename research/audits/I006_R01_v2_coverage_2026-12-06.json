@@ -1,0 +1,89 @@
+{
+  "ame2026": {
+    "eligible_unmarked_rows": 2687,
+    "input_sha256": "1071b7a4eebf07f82e5f260fbd1e4f7bce7df4756c27770d70af184d16ac6acf"
+  },
+  "ame2026_historical_overlap": {
+    "FRDM2012_proxy_AME2003": 2215,
+    "HFB24_proxy_AME2012": 2422,
+    "ame2026_rows_absent_from_both_historical_sets": 255
+  },
+  "candidate_observables": {
+    "FRDM2012_S1n": {
+      "complete_model_stencils": 2585,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 324,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 100,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    },
+    "FRDM2012_S1p": {
+      "complete_model_stencils": 2579,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 336,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 128,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    },
+    "FRDM2012_S2n": {
+      "complete_model_stencils": 2578,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 296,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 66,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    },
+    "FRDM2012_S2p": {
+      "complete_model_stencils": 2565,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 294,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 116,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    },
+    "HFB-24_S1n": {
+      "complete_model_stencils": 2585,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 158,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 27,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    },
+    "HFB-24_S1p": {
+      "complete_model_stencils": 2579,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 164,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 48,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    },
+    "HFB-24_S2n": {
+      "complete_model_stencils": 2578,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 136,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 13,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    },
+    "HFB-24_S2p": {
+      "complete_model_stencils": 2565,
+      "complete_stencils_with_both_keys_absent_from_historical_evaluation": 136,
+      "complete_stencils_with_stencil_and_adjacent_nuclides_absent_from_historical_evaluation": 45,
+      "evaluated_parents_in_model_table": 2592,
+      "note": "historical absence is not proof of no indirect fit use; exact training list unavailable"
+    }
+  },
+  "historical_evaluations": {
+    "AME2003": {
+      "sha256": "33405560376f2adfb190beec44213523ec79149804df94e436d608019a4c70d1",
+      "unmarked_keys": 2228
+    },
+    "AME2012": {
+      "sha256": "81e887c71c2c54c76caea36fd861b195a7f3eeb77d04b520e05fa97e0eedd7f3",
+      "unmarked_keys": 2438
+    }
+  },
+  "model_domain": {
+    "FRDM2012": 9318,
+    "HFB-24": 8392
+  },
+  "scope": "coverage/provenance only; no frozen holdout keys or outcomes read",
+  "training_lineage": {
+    "FRDM2012": "source paper reports adjustment to 2,149 AME2003 masses; exact published row list not recovered, so AME2003 overlap is a conservative proxy, not a complete fit-membership record",
+    "HFB-24": "BRUSLIB/source reports fit to 2,353 AME2012 masses with Z,N>=8; exact published row list not recovered, so AME2012 overlap is a conservative proxy, not a complete fit-membership record"
+  },
+  "v2B_geometry_candidate_centers": 2551
+}

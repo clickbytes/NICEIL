@@ -4,9 +4,10 @@ Stan prac w `research/` jest audytowalnym rejestrem wykonanych iteracji. Dokumen
 
 ## Aktywne priorytety
 
-1. P0: pochodzenie i integralność wejść (R14), przegląd literatury (R16), odtworzenie E00.
+1. P0: pochodzenie i integralność wejść (R14), niezależny pełny przegląd AME/NUBASE i dalszy przegląd literatury (R16).
 2. P1: oficjalne, wersjonowane dane AME/NUBASE, a następnie benchmark modelu zerowego.
-3. R01/R02: obrysy i symetria dopiero po określeniu danych oraz kryteriów; nie wnioskujemy z samej demonstracji SEMF.
+3. R01: po I006 znaleźć model z audytowalną listą treningową i późniejszymi predykcjami; nie punktować v1 ani obecnych tabel na holdoucie.
+4. R02: przygotować jawny amendment ze znakiem i poprawką mas atomowych/electron binding przed jakimkolwiek scoringiem; v1 pozostaje zamrożony.
 
 Szczegóły: `manifest.yaml`, `hypotheses.yaml`, `threads.yaml`, `experiments.yaml`, `iterations/I001.md`.
 # Current abstract-geometry pilot

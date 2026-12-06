@@ -1,7 +1,7 @@
 schema: "R01-R16 as defined in NICEIL_MASTER_RESEARCH.md"
 threads:
-  - {id: R01, priority: P0, status: active, next: "Prior art confirms drip-line boundaries and quantified model uncertainty. R01 protocol and A-block keys are frozen; obtain two comparable global mass-model tables with checked lineage, then decide whether the available common domain supports scoring"}
-  - {id: R02, priority: P0, status: active, next: "Coulomb and CSB/CIB mirror effects are established. Frozen keys contain only 6 eligible test pairs across 2 A-blocks after strict state matching and embargo; do not score this snapshot. Review model tables and seek a predeclared, scientifically justified wider state-coverage protocol before any amended test"}
+  - {id: R01, priority: P0, status: active, next: "I006 found that FRDM2012/HFB-24 support descriptive comparison but lack auditable exact fit-member lists and comparable uncertainty. Find a published model release with explicit training membership and post-fit predictions; preregister a v2 endpoint before any scoring. Keep frozen v1 untouched"}
+  - {id: R02, priority: P0, status: active, next: "I006 derived the atomic-mass relation ΔB = -2 Tz(ME_H-ME_n)-ΔME for the frozen Z<N ordering; b from mass excess is therefore not simply -ΔB. Prepare a dated protocol amendment with this mapping and an electron-binding convention before any scoring; keep frozen v1 untouched"}
   - {id: R03, priority: P1, status: planned}
   - {id: R04, priority: P1, status: planned}
   - {id: R05, priority: P1, status: planned}
@@ -13,6 +13,6 @@ threads:
   - {id: R11, priority: P3, status: planned}
   - {id: R12, priority: P3, status: planned}
   - {id: R13, priority: P2/P3, status: planned}
-  - {id: R14, priority: P0, status: active}
+  - {id: R14, priority: P0, status: active, next: "I006 provenance and no-redistribution policy recorded. Preserve source hashes; obtain independent full-file review of AME/NUBASE parsing and confirm access terms before further data use"}
   - {id: R15, priority: P2, status: planned}
-  - {id: R16, priority: P0/continuous, status: targeted_screen_complete, next: "Targeted R01/R02 screen documented; not systematic. Extend source and citation coverage before any novelty statement."}
+  - {id: R16, priority: P0/continuous, status: targeted_screen_complete, next: "I006 extended the targeted FRDM/HFB source screen, still not systematic. Extend citation and primary-data coverage before any novelty statement."}

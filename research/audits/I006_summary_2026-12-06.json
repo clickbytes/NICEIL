@@ -1,0 +1,2213 @@
+{
+  "complete_common_two_particle_stencil": 7156,
+  "cross_tabs": {
+    "FRDM2012_beta2": {
+      "[-0.2,0)": {
+        "joint_disagreement": 9,
+        "n": 1193
+      },
+      "[-0.4,-0.2)": {
+        "joint_disagreement": 12,
+        "n": 317
+      },
+      "[-1,-0.4)": {
+        "joint_disagreement": 4,
+        "n": 12
+      },
+      "[0,0.2)": {
+        "joint_disagreement": 81,
+        "n": 2918
+      },
+      "[0.2,0.4)": {
+        "joint_disagreement": 39,
+        "n": 3259
+      },
+      "[0.4,1]": {
+        "joint_disagreement": 4,
+        "n": 117
+      }
+    },
+    "FRDM2012_beta4": {
+      "[-0.2,0)": {
+        "joint_disagreement": 38,
+        "n": 3354
+      },
+      "[0,0.2)": {
+        "joint_disagreement": 111,
+        "n": 4461
+      },
+      "[0.2,0.4)": {
+        "joint_disagreement": 0,
+        "n": 1
+      }
+    },
+    "FRDM2012_table_edge_distance": {
+      "0": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 30
+      },
+      "1": {
+        "complete": 1,
+        "disagreement": 1,
+        "domain": 33
+      },
+      "10": {
+        "complete": 40,
+        "disagreement": 1,
+        "domain": 54
+      },
+      "11": {
+        "complete": 48,
+        "disagreement": 3,
+        "domain": 54
+      },
+      "12": {
+        "complete": 49,
+        "disagreement": 1,
+        "domain": 54
+      },
+      "13": {
+        "complete": 49,
+        "disagreement": 0,
+        "domain": 62
+      },
+      "14": {
+        "complete": 49,
+        "disagreement": 1,
+        "domain": 63
+      },
+      "15": {
+        "complete": 57,
+        "disagreement": 3,
+        "domain": 63
+      },
+      "16": {
+        "complete": 58,
+        "disagreement": 4,
+        "domain": 64
+      },
+      "17": {
+        "complete": 58,
+        "disagreement": 2,
+        "domain": 64
+      },
+      "18": {
+        "complete": 59,
+        "disagreement": 4,
+        "domain": 65
+      },
+      "19": {
+        "complete": 59,
+        "disagreement": 4,
+        "domain": 65
+      },
+      "2": {
+        "complete": 26,
+        "disagreement": 0,
+        "domain": 36
+      },
+      "20": {
+        "complete": 59,
+        "disagreement": 0,
+        "domain": 68
+      },
+      "21": {
+        "complete": 60,
+        "disagreement": 0,
+        "domain": 73
+      },
+      "22": {
+        "complete": 63,
+        "disagreement": 2,
+        "domain": 73
+      },
+      "23": {
+        "complete": 68,
+        "disagreement": 1,
+        "domain": 74
+      },
+      "24": {
+        "complete": 68,
+        "disagreement": 1,
+        "domain": 74
+      },
+      "25": {
+        "complete": 69,
+        "disagreement": 0,
+        "domain": 82
+      },
+      "26": {
+        "complete": 131,
+        "disagreement": 1,
+        "domain": 144
+      },
+      "27": {
+        "complete": 139,
+        "disagreement": 4,
+        "domain": 146
+      },
+      "28": {
+        "complete": 137,
+        "disagreement": 5,
+        "domain": 145
+      },
+      "29": {
+        "complete": 138,
+        "disagreement": 4,
+        "domain": 147
+      },
+      "3": {
+        "complete": 30,
+        "disagreement": 2,
+        "domain": 39
+      },
+      "30": {
+        "complete": 137,
+        "disagreement": 4,
+        "domain": 147
+      },
+      "31": {
+        "complete": 139,
+        "disagreement": 6,
+        "domain": 146
+      },
+      "32": {
+        "complete": 139,
+        "disagreement": 8,
+        "domain": 146
+      },
+      "33": {
+        "complete": 137,
+        "disagreement": 5,
+        "domain": 145
+      },
+      "34": {
+        "complete": 138,
+        "disagreement": 1,
+        "domain": 152
+      },
+      "35": {
+        "complete": 138,
+        "disagreement": 0,
+        "domain": 153
+      },
+      "36": {
+        "complete": 144,
+        "disagreement": 2,
+        "domain": 154
+      },
+      "37": {
+        "complete": 145,
+        "disagreement": 4,
+        "domain": 153
+      },
+      "38": {
+        "complete": 147,
+        "disagreement": 4,
+        "domain": 154
+      },
+      "39": {
+        "complete": 147,
+        "disagreement": 1,
+        "domain": 155
+      },
+      "4": {
+        "complete": 33,
+        "disagreement": 3,
+        "domain": 40
+      },
+      "40": {
+        "complete": 148,
+        "disagreement": 2,
+        "domain": 161
+      },
+      "41": {
+        "complete": 149,
+        "disagreement": 1,
+        "domain": 162
+      },
+      "42": {
+        "complete": 155,
+        "disagreement": 1,
+        "domain": 164
+      },
+      "43": {
+        "complete": 156,
+        "disagreement": 1,
+        "domain": 165
+      },
+      "44": {
+        "complete": 157,
+        "disagreement": 5,
+        "domain": 166
+      },
+      "45": {
+        "complete": 158,
+        "disagreement": 1,
+        "domain": 168
+      },
+      "46": {
+        "complete": 158,
+        "disagreement": 4,
+        "domain": 168
+      },
+      "47": {
+        "complete": 159,
+        "disagreement": 2,
+        "domain": 169
+      },
+      "48": {
+        "complete": 161,
+        "disagreement": 2,
+        "domain": 172
+      },
+      "49": {
+        "complete": 162,
+        "disagreement": 4,
+        "domain": 173
+      },
+      "5": {
+        "complete": 36,
+        "disagreement": 5,
+        "domain": 42
+      },
+      "50": {
+        "complete": 165,
+        "disagreement": 5,
+        "domain": 174
+      },
+      "51": {
+        "complete": 165,
+        "disagreement": 4,
+        "domain": 173
+      },
+      "52": {
+        "complete": 166,
+        "disagreement": 9,
+        "domain": 173
+      },
+      "53": {
+        "complete": 166,
+        "disagreement": 2,
+        "domain": 173
+      },
+      "54": {
+        "complete": 166,
+        "disagreement": 1,
+        "domain": 174
+      },
+      "55": {
+        "complete": 165,
+        "disagreement": 3,
+        "domain": 179
+      },
+      "56": {
+        "complete": 164,
+        "disagreement": 1,
+        "domain": 180
+      },
+      "57": {
+        "complete": 172,
+        "disagreement": 0,
+        "domain": 183
+      },
+      "58": {
+        "complete": 171,
+        "disagreement": 2,
+        "domain": 182
+      },
+      "59": {
+        "complete": 172,
+        "disagreement": 1,
+        "domain": 183
+      },
+      "6": {
+        "complete": 37,
+        "disagreement": 2,
+        "domain": 43
+      },
+      "60": {
+        "complete": 173,
+        "disagreement": 1,
+        "domain": 184
+      },
+      "61": {
+        "complete": 172,
+        "disagreement": 2,
+        "domain": 185
+      },
+      "62": {
+        "complete": 172,
+        "disagreement": 0,
+        "domain": 186
+      },
+      "63": {
+        "complete": 169,
+        "disagreement": 1,
+        "domain": 182
+      },
+      "64": {
+        "complete": 85,
+        "disagreement": 2,
+        "domain": 91
+      },
+      "7": {
+        "complete": 39,
+        "disagreement": 2,
+        "domain": 45
+      },
+      "8": {
+        "complete": 39,
+        "disagreement": 1,
+        "domain": 45
+      },
+      "9": {
+        "complete": 40,
+        "disagreement": 0,
+        "domain": 54
+      }
+    },
+    "FRDM_S1n_margin_keV": {
+      "<-5000": {
+        "n": 3,
+        "sign_disagreement": 2
+      },
+      ">=10000": {
+        "n": 1080,
+        "sign_disagreement": 0
+      },
+      "[-1000,-500)": {
+        "n": 159,
+        "sign_disagreement": 57
+      },
+      "[-2000,-1000)": {
+        "n": 128,
+        "sign_disagreement": 7
+      },
+      "[-500,0)": {
+        "n": 249,
+        "sign_disagreement": 149
+      },
+      "[-5000,-2000)": {
+        "n": 46,
+        "sign_disagreement": 4
+      },
+      "[0,500)": {
+        "n": 339,
+        "sign_disagreement": 65
+      },
+      "[1000,2000)": {
+        "n": 880,
+        "sign_disagreement": 3
+      },
+      "[2000,5000)": {
+        "n": 2172,
+        "sign_disagreement": 0
+      },
+      "[500,1000)": {
+        "n": 412,
+        "sign_disagreement": 19
+      },
+      "[5000,10000]": {
+        "n": 2255,
+        "sign_disagreement": 0
+      }
+    },
+    "FRDM_S1p_margin_keV": {
+      "<-5000": {
+        "n": 18,
+        "sign_disagreement": 0
+      },
+      ">=10000": {
+        "n": 4067,
+        "sign_disagreement": 0
+      },
+      "[-1000,-500)": {
+        "n": 105,
+        "sign_disagreement": 8
+      },
+      "[-2000,-1000)": {
+        "n": 169,
+        "sign_disagreement": 4
+      },
+      "[-500,0)": {
+        "n": 131,
+        "sign_disagreement": 34
+      },
+      "[-5000,-2000)": {
+        "n": 143,
+        "sign_disagreement": 5
+      },
+      "[0,500)": {
+        "n": 151,
+        "sign_disagreement": 42
+      },
+      "[1000,2000)": {
+        "n": 288,
+        "sign_disagreement": 4
+      },
+      "[2000,5000)": {
+        "n": 854,
+        "sign_disagreement": 0
+      },
+      "[500,1000)": {
+        "n": 141,
+        "sign_disagreement": 4
+      },
+      "[5000,10000]": {
+        "n": 1614,
+        "sign_disagreement": 0
+      }
+    },
+    "FRDM_S2_margin_keV": {
+      "<-2000": {
+        "joint_disagreement": 4,
+        "n": 132
+      },
+      ">=20000": {
+        "joint_disagreement": 0,
+        "n": 12
+      },
+      "[-2000,0)": {
+        "joint_disagreement": 108,
+        "n": 430
+      },
+      "[0,500)": {
+        "joint_disagreement": 22,
+        "n": 218
+      },
+      "[1000,2000)": {
+        "joint_disagreement": 4,
+        "n": 563
+      },
+      "[10000,20000]": {
+        "joint_disagreement": 0,
+        "n": 1544
+      },
+      "[2000,5000)": {
+        "joint_disagreement": 1,
+        "n": 1753
+      },
+      "[500,1000)": {
+        "joint_disagreement": 10,
+        "n": 252
+      },
+      "[5000,10000)": {
+        "joint_disagreement": 0,
+        "n": 2432
+      }
+    },
+    "FRDM_S2n_margin_keV": {
+      "<-5000": {
+        "n": 3,
+        "sign_disagreement": 1
+      },
+      ">=10000": {
+        "n": 3284,
+        "sign_disagreement": 0
+      },
+      "[-1000,-500)": {
+        "n": 93,
+        "sign_disagreement": 37
+      },
+      "[-2000,-1000)": {
+        "n": 97,
+        "sign_disagreement": 24
+      },
+      "[-500,0)": {
+        "n": 165,
+        "sign_disagreement": 112
+      },
+      "[-5000,-2000)": {
+        "n": 84,
+        "sign_disagreement": 7
+      },
+      "[0,500)": {
+        "n": 187,
+        "sign_disagreement": 15
+      },
+      "[1000,2000)": {
+        "n": 435,
+        "sign_disagreement": 2
+      },
+      "[2000,5000)": {
+        "n": 1335,
+        "sign_disagreement": 2
+      },
+      "[500,1000)": {
+        "n": 203,
+        "sign_disagreement": 10
+      },
+      "[5000,10000]": {
+        "n": 1738,
+        "sign_disagreement": 0
+      }
+    },
+    "FRDM_S2p_margin_keV": {
+      "<-5000": {
+        "n": 61,
+        "sign_disagreement": 0
+      },
+      ">=10000": {
+        "n": 5615,
+        "sign_disagreement": 0
+      },
+      "[-1000,-500)": {
+        "n": 67,
+        "sign_disagreement": 6
+      },
+      "[-2000,-1000)": {
+        "n": 138,
+        "sign_disagreement": 2
+      },
+      "[-500,0)": {
+        "n": 73,
+        "sign_disagreement": 18
+      },
+      "[-5000,-2000)": {
+        "n": 151,
+        "sign_disagreement": 0
+      },
+      "[0,500)": {
+        "n": 80,
+        "sign_disagreement": 15
+      },
+      "[1000,2000)": {
+        "n": 142,
+        "sign_disagreement": 4
+      },
+      "[2000,5000)": {
+        "n": 426,
+        "sign_disagreement": 0
+      },
+      "[500,1000)": {
+        "n": 66,
+        "sign_disagreement": 6
+      },
+      "[5000,10000]": {
+        "n": 705,
+        "sign_disagreement": 0
+      }
+    },
+    "HFB-24_table_edge_distance": {
+      "0": {
+        "complete": 82,
+        "disagreement": 1,
+        "domain": 112
+      },
+      "1": {
+        "complete": 85,
+        "disagreement": 0,
+        "domain": 117
+      },
+      "10": {
+        "complete": 129,
+        "disagreement": 1,
+        "domain": 147
+      },
+      "11": {
+        "complete": 135,
+        "disagreement": 5,
+        "domain": 146
+      },
+      "12": {
+        "complete": 135,
+        "disagreement": 1,
+        "domain": 145
+      },
+      "13": {
+        "complete": 135,
+        "disagreement": 0,
+        "domain": 152
+      },
+      "14": {
+        "complete": 134,
+        "disagreement": 1,
+        "domain": 152
+      },
+      "15": {
+        "complete": 141,
+        "disagreement": 3,
+        "domain": 152
+      },
+      "16": {
+        "complete": 141,
+        "disagreement": 4,
+        "domain": 152
+      },
+      "17": {
+        "complete": 141,
+        "disagreement": 2,
+        "domain": 151
+      },
+      "18": {
+        "complete": 141,
+        "disagreement": 5,
+        "domain": 151
+      },
+      "19": {
+        "complete": 133,
+        "disagreement": 4,
+        "domain": 151
+      },
+      "2": {
+        "complete": 112,
+        "disagreement": 2,
+        "domain": 122
+      },
+      "20": {
+        "complete": 133,
+        "disagreement": 2,
+        "domain": 153
+      },
+      "21": {
+        "complete": 134,
+        "disagreement": 1,
+        "domain": 149
+      },
+      "22": {
+        "complete": 138,
+        "disagreement": 3,
+        "domain": 150
+      },
+      "23": {
+        "complete": 143,
+        "disagreement": 7,
+        "domain": 151
+      },
+      "24": {
+        "complete": 144,
+        "disagreement": 4,
+        "domain": 152
+      },
+      "25": {
+        "complete": 144,
+        "disagreement": 3,
+        "domain": 159
+      },
+      "26": {
+        "complete": 144,
+        "disagreement": 3,
+        "domain": 158
+      },
+      "27": {
+        "complete": 150,
+        "disagreement": 7,
+        "domain": 160
+      },
+      "28": {
+        "complete": 148,
+        "disagreement": 3,
+        "domain": 159
+      },
+      "29": {
+        "complete": 148,
+        "disagreement": 5,
+        "domain": 159
+      },
+      "3": {
+        "complete": 117,
+        "disagreement": 3,
+        "domain": 126
+      },
+      "30": {
+        "complete": 147,
+        "disagreement": 4,
+        "domain": 159
+      },
+      "31": {
+        "complete": 148,
+        "disagreement": 5,
+        "domain": 158
+      },
+      "32": {
+        "complete": 147,
+        "disagreement": 8,
+        "domain": 157
+      },
+      "33": {
+        "complete": 146,
+        "disagreement": 6,
+        "domain": 156
+      },
+      "34": {
+        "complete": 146,
+        "disagreement": 1,
+        "domain": 162
+      },
+      "35": {
+        "complete": 145,
+        "disagreement": 2,
+        "domain": 163
+      },
+      "36": {
+        "complete": 150,
+        "disagreement": 2,
+        "domain": 163
+      },
+      "37": {
+        "complete": 150,
+        "disagreement": 4,
+        "domain": 160
+      },
+      "38": {
+        "complete": 150,
+        "disagreement": 6,
+        "domain": 159
+      },
+      "39": {
+        "complete": 147,
+        "disagreement": 1,
+        "domain": 158
+      },
+      "4": {
+        "complete": 122,
+        "disagreement": 3,
+        "domain": 129
+      },
+      "40": {
+        "complete": 149,
+        "disagreement": 1,
+        "domain": 165
+      },
+      "41": {
+        "complete": 148,
+        "disagreement": 0,
+        "domain": 163
+      },
+      "42": {
+        "complete": 153,
+        "disagreement": 1,
+        "domain": 164
+      },
+      "43": {
+        "complete": 152,
+        "disagreement": 0,
+        "domain": 163
+      },
+      "44": {
+        "complete": 152,
+        "disagreement": 3,
+        "domain": 164
+      },
+      "45": {
+        "complete": 152,
+        "disagreement": 1,
+        "domain": 165
+      },
+      "46": {
+        "complete": 146,
+        "disagreement": 2,
+        "domain": 164
+      },
+      "47": {
+        "complete": 148,
+        "disagreement": 1,
+        "domain": 165
+      },
+      "48": {
+        "complete": 149,
+        "disagreement": 1,
+        "domain": 160
+      },
+      "49": {
+        "complete": 151,
+        "disagreement": 1,
+        "domain": 162
+      },
+      "5": {
+        "complete": 126,
+        "disagreement": 6,
+        "domain": 132
+      },
+      "50": {
+        "complete": 153,
+        "disagreement": 10,
+        "domain": 161
+      },
+      "51": {
+        "complete": 77,
+        "disagreement": 3,
+        "domain": 79
+      },
+      "6": {
+        "complete": 129,
+        "disagreement": 4,
+        "domain": 135
+      },
+      "7": {
+        "complete": 128,
+        "disagreement": 2,
+        "domain": 137
+      },
+      "8": {
+        "complete": 129,
+        "disagreement": 1,
+        "domain": 140
+      },
+      "9": {
+        "complete": 129,
+        "disagreement": 0,
+        "domain": 147
+      }
+    },
+    "HFB24_Edef": {
+      "[0,1)": {
+        "joint_disagreement": 46,
+        "n": 1014
+      },
+      "[1,5)": {
+        "joint_disagreement": 73,
+        "n": 3423
+      },
+      "[5,20]": {
+        "joint_disagreement": 30,
+        "n": 3379
+      }
+    },
+    "HFB24_S1n_margin_keV": {
+      ">=10000": {
+        "n": 1108,
+        "sign_disagreement": 0
+      },
+      "[-1000,-500)": {
+        "n": 139,
+        "sign_disagreement": 9
+      },
+      "[-2000,-1000)": {
+        "n": 76,
+        "sign_disagreement": 7
+      },
+      "[-500,0)": {
+        "n": 203,
+        "sign_disagreement": 70
+      },
+      "[-5000,-2000)": {
+        "n": 34,
+        "sign_disagreement": 1
+      },
+      "[0,500)": {
+        "n": 357,
+        "sign_disagreement": 148
+      },
+      "[1000,2000)": {
+        "n": 857,
+        "sign_disagreement": 12
+      },
+      "[2000,5000)": {
+        "n": 2259,
+        "sign_disagreement": 3
+      },
+      "[500,1000)": {
+        "n": 428,
+        "sign_disagreement": 54
+      },
+      "[5000,10000]": {
+        "n": 2317,
+        "sign_disagreement": 2
+      }
+    },
+    "HFB24_S1p_margin_keV": {
+      "<-5000": {
+        "n": 23,
+        "sign_disagreement": 0
+      },
+      ">=10000": {
+        "n": 3999,
+        "sign_disagreement": 1
+      },
+      "[-1000,-500)": {
+        "n": 106,
+        "sign_disagreement": 7
+      },
+      "[-2000,-1000)": {
+        "n": 158,
+        "sign_disagreement": 1
+      },
+      "[-500,0)": {
+        "n": 139,
+        "sign_disagreement": 42
+      },
+      "[-5000,-2000)": {
+        "n": 139,
+        "sign_disagreement": 0
+      },
+      "[0,500)": {
+        "n": 144,
+        "sign_disagreement": 39
+      },
+      "[1000,2000)": {
+        "n": 280,
+        "sign_disagreement": 4
+      },
+      "[2000,5000)": {
+        "n": 879,
+        "sign_disagreement": 3
+      },
+      "[500,1000)": {
+        "n": 134,
+        "sign_disagreement": 2
+      },
+      "[5000,10000]": {
+        "n": 1674,
+        "sign_disagreement": 2
+      }
+    },
+    "HFB24_S2_margin_keV": {
+      "<-2000": {
+        "joint_disagreement": 1,
+        "n": 162
+      },
+      ">=20000": {
+        "joint_disagreement": 0,
+        "n": 11
+      },
+      "[-2000,0)": {
+        "joint_disagreement": 36,
+        "n": 384
+      },
+      "[0,500)": {
+        "joint_disagreement": 63,
+        "n": 196
+      },
+      "[1000,2000)": {
+        "joint_disagreement": 10,
+        "n": 564
+      },
+      "[10000,20000]": {
+        "joint_disagreement": 3,
+        "n": 1547
+      },
+      "[2000,5000)": {
+        "joint_disagreement": 1,
+        "n": 1782
+      },
+      "[500,1000)": {
+        "joint_disagreement": 34,
+        "n": 239
+      },
+      "[5000,10000)": {
+        "joint_disagreement": 1,
+        "n": 2541
+      }
+    },
+    "HFB24_S2n_margin_keV": {
+      ">=10000": {
+        "n": 3413,
+        "sign_disagreement": 3
+      },
+      "[-1000,-500)": {
+        "n": 107,
+        "sign_disagreement": 9
+      },
+      "[-2000,-1000)": {
+        "n": 58,
+        "sign_disagreement": 3
+      },
+      "[-500,0)": {
+        "n": 111,
+        "sign_disagreement": 15
+      },
+      "[-5000,-2000)": {
+        "n": 12,
+        "sign_disagreement": 2
+      },
+      "[0,500)": {
+        "n": 177,
+        "sign_disagreement": 102
+      },
+      "[1000,2000)": {
+        "n": 467,
+        "sign_disagreement": 23
+      },
+      "[2000,5000)": {
+        "n": 1348,
+        "sign_disagreement": 1
+      },
+      "[500,1000)": {
+        "n": 199,
+        "sign_disagreement": 51
+      },
+      "[5000,10000]": {
+        "n": 1835,
+        "sign_disagreement": 1
+      }
+    },
+    "HFB24_S2p_margin_keV": {
+      "<-5000": {
+        "n": 53,
+        "sign_disagreement": 0
+      },
+      ">=10000": {
+        "n": 5584,
+        "sign_disagreement": 0
+      },
+      "[-1000,-500)": {
+        "n": 72,
+        "sign_disagreement": 4
+      },
+      "[-2000,-1000)": {
+        "n": 132,
+        "sign_disagreement": 7
+      },
+      "[-500,0)": {
+        "n": 65,
+        "sign_disagreement": 14
+      },
+      "[-5000,-2000)": {
+        "n": 167,
+        "sign_disagreement": 0
+      },
+      "[0,500)": {
+        "n": 67,
+        "sign_disagreement": 21
+      },
+      "[1000,2000)": {
+        "n": 140,
+        "sign_disagreement": 1
+      },
+      "[2000,5000)": {
+        "n": 439,
+        "sign_disagreement": 0
+      },
+      "[500,1000)": {
+        "n": 78,
+        "sign_disagreement": 4
+      },
+      "[5000,10000]": {
+        "n": 712,
+        "sign_disagreement": 0
+      }
+    },
+    "HFB24_beta2": {
+      "[-0.2,0)": {
+        "joint_disagreement": 35,
+        "n": 1384
+      },
+      "[-0.4,-0.2)": {
+        "joint_disagreement": 10,
+        "n": 436
+      },
+      "[0,0.2)": {
+        "joint_disagreement": 66,
+        "n": 2228
+      },
+      "[0.2,0.4)": {
+        "joint_disagreement": 34,
+        "n": 3690
+      },
+      "[0.4,1]": {
+        "joint_disagreement": 4,
+        "n": 78
+      }
+    },
+    "HFB24_beta4": {
+      "[-0.2,0)": {
+        "joint_disagreement": 7,
+        "n": 1250
+      },
+      "[0,0.2)": {
+        "joint_disagreement": 142,
+        "n": 6554
+      },
+      "[0.2,0.4)": {
+        "joint_disagreement": 0,
+        "n": 12
+      }
+    },
+    "asymmetry_bin": {
+      "[-0.1,0.0)": {
+        "complete": 181,
+        "disagreement": 11,
+        "domain": 229
+      },
+      "[-0.2,-0.1)": {
+        "complete": 62,
+        "disagreement": 8,
+        "domain": 91
+      },
+      "[-0.3,-0.2)": {
+        "complete": 9,
+        "disagreement": 0,
+        "domain": 32
+      },
+      "[-0.4,-0.3)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 7
+      },
+      "[-0.5,-0.4)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[-0.6,-0.5)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[-0.7,-0.6)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[-0.8,-0.7)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[-0.9,-0.8)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[-1.0,-0.9)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[0.0,0.1)": {
+        "complete": 656,
+        "disagreement": 19,
+        "domain": 721
+      },
+      "[0.1,0.2)": {
+        "complete": 1538,
+        "disagreement": 12,
+        "domain": 1578
+      },
+      "[0.2,0.3)": {
+        "complete": 2183,
+        "disagreement": 4,
+        "domain": 2189
+      },
+      "[0.3,0.4)": {
+        "complete": 2465,
+        "disagreement": 72,
+        "domain": 2710
+      },
+      "[0.4,0.5)": {
+        "complete": 62,
+        "disagreement": 23,
+        "domain": 249
+      },
+      "[0.5,0.6)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 10
+      },
+      "[0.6,0.7)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[0.7,0.8)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[0.8,0.9)": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      },
+      "[0.9,1.0]": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 0
+      }
+    },
+    "completeness_edge_manhattan_distance": {
+      "0": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 660
+      },
+      "1": {
+        "complete": 460,
+        "disagreement": 39,
+        "domain": 460
+      },
+      "10": {
+        "complete": 367,
+        "disagreement": 0,
+        "domain": 367
+      },
+      "11": {
+        "complete": 350,
+        "disagreement": 0,
+        "domain": 350
+      },
+      "12": {
+        "complete": 342,
+        "disagreement": 0,
+        "domain": 342
+      },
+      "13": {
+        "complete": 331,
+        "disagreement": 0,
+        "domain": 331
+      },
+      "14": {
+        "complete": 303,
+        "disagreement": 0,
+        "domain": 303
+      },
+      "15": {
+        "complete": 285,
+        "disagreement": 0,
+        "domain": 285
+      },
+      "16": {
+        "complete": 272,
+        "disagreement": 0,
+        "domain": 272
+      },
+      "17": {
+        "complete": 243,
+        "disagreement": 0,
+        "domain": 243
+      },
+      "18": {
+        "complete": 226,
+        "disagreement": 0,
+        "domain": 226
+      },
+      "19": {
+        "complete": 195,
+        "disagreement": 0,
+        "domain": 195
+      },
+      "2": {
+        "complete": 452,
+        "disagreement": 37,
+        "domain": 452
+      },
+      "20": {
+        "complete": 170,
+        "disagreement": 0,
+        "domain": 170
+      },
+      "21": {
+        "complete": 125,
+        "disagreement": 0,
+        "domain": 125
+      },
+      "22": {
+        "complete": 74,
+        "disagreement": 0,
+        "domain": 74
+      },
+      "23": {
+        "complete": 12,
+        "disagreement": 0,
+        "domain": 12
+      },
+      "3": {
+        "complete": 446,
+        "disagreement": 49,
+        "domain": 446
+      },
+      "4": {
+        "complete": 441,
+        "disagreement": 17,
+        "domain": 441
+      },
+      "5": {
+        "complete": 435,
+        "disagreement": 6,
+        "domain": 435
+      },
+      "6": {
+        "complete": 425,
+        "disagreement": 1,
+        "domain": 425
+      },
+      "7": {
+        "complete": 413,
+        "disagreement": 0,
+        "domain": 413
+      },
+      "8": {
+        "complete": 401,
+        "disagreement": 0,
+        "domain": 401
+      },
+      "9": {
+        "complete": 388,
+        "disagreement": 0,
+        "domain": 388
+      }
+    },
+    "joint_S2_direction": {
+      "FRDM_only_positive": {
+        "complete": 37,
+        "disagreement": 37,
+        "domain": 37
+      },
+      "HFB_only_positive": {
+        "complete": 112,
+        "disagreement": 112,
+        "domain": 112
+      },
+      "both_nonpositive": {
+        "complete": 343,
+        "disagreement": 0,
+        "domain": 343
+      },
+      "both_positive": {
+        "complete": 6664,
+        "disagreement": 0,
+        "domain": 6664
+      },
+      "unavailable": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 660
+      }
+    },
+    "magic_distance_N": {
+      "0": {
+        "complete": 160,
+        "disagreement": 2,
+        "domain": 186
+      },
+      "1": {
+        "complete": 320,
+        "disagreement": 3,
+        "domain": 364
+      },
+      "10": {
+        "complete": 258,
+        "disagreement": 6,
+        "domain": 280
+      },
+      "100": {
+        "complete": 11,
+        "disagreement": 0,
+        "domain": 13
+      },
+      "101": {
+        "complete": 11,
+        "disagreement": 0,
+        "domain": 13
+      },
+      "102": {
+        "complete": 10,
+        "disagreement": 0,
+        "domain": 12
+      },
+      "103": {
+        "complete": 10,
+        "disagreement": 0,
+        "domain": 12
+      },
+      "104": {
+        "complete": 8,
+        "disagreement": 0,
+        "domain": 10
+      },
+      "105": {
+        "complete": 7,
+        "disagreement": 0,
+        "domain": 9
+      },
+      "106": {
+        "complete": 5,
+        "disagreement": 0,
+        "domain": 7
+      },
+      "107": {
+        "complete": 4,
+        "disagreement": 0,
+        "domain": 6
+      },
+      "108": {
+        "complete": 2,
+        "disagreement": 0,
+        "domain": 4
+      },
+      "109": {
+        "complete": 1,
+        "disagreement": 1,
+        "domain": 3
+      },
+      "11": {
+        "complete": 229,
+        "disagreement": 2,
+        "domain": 248
+      },
+      "110": {
+        "complete": 0,
+        "disagreement": 0,
+        "domain": 2
+      },
+      "12": {
+        "complete": 199,
+        "disagreement": 3,
+        "domain": 216
+      },
+      "13": {
+        "complete": 198,
+        "disagreement": 2,
+        "domain": 213
+      },
+      "14": {
+        "complete": 195,
+        "disagreement": 4,
+        "domain": 210
+      },
+      "15": {
+        "complete": 194,
+        "disagreement": 4,
+        "domain": 210
+      },
+      "16": {
+        "complete": 159,
+        "disagreement": 1,
+        "domain": 171
+      },
+      "17": {
+        "complete": 125,
+        "disagreement": 0,
+        "domain": 135
+      },
+      "18": {
+        "complete": 127,
+        "disagreement": 2,
+        "domain": 137
+      },
+      "19": {
+        "complete": 128,
+        "disagreement": 2,
+        "domain": 137
+      },
+      "2": {
+        "complete": 326,
+        "disagreement": 15,
+        "domain": 365
+      },
+      "20": {
+        "complete": 131,
+        "disagreement": 3,
+        "domain": 140
+      },
+      "21": {
+        "complete": 129,
+        "disagreement": 2,
+        "domain": 138
+      },
+      "22": {
+        "complete": 89,
+        "disagreement": 2,
+        "domain": 94
+      },
+      "23": {
+        "complete": 45,
+        "disagreement": 0,
+        "domain": 47
+      },
+      "24": {
+        "complete": 45,
+        "disagreement": 0,
+        "domain": 47
+      },
+      "25": {
+        "complete": 44,
+        "disagreement": 0,
+        "domain": 46
+      },
+      "26": {
+        "complete": 44,
+        "disagreement": 1,
+        "domain": 46
+      },
+      "27": {
+        "complete": 44,
+        "disagreement": 0,
+        "domain": 46
+      },
+      "28": {
+        "complete": 43,
+        "disagreement": 0,
+        "domain": 45
+      },
+      "29": {
+        "complete": 43,
+        "disagreement": 1,
+        "domain": 45
+      },
+      "3": {
+        "complete": 326,
+        "disagreement": 16,
+        "domain": 367
+      },
+      "30": {
+        "complete": 42,
+        "disagreement": 0,
+        "domain": 44
+      },
+      "31": {
+        "complete": 42,
+        "disagreement": 0,
+        "domain": 44
+      },
+      "32": {
+        "complete": 41,
+        "disagreement": 0,
+        "domain": 43
+      },
+      "33": {
+        "complete": 41,
+        "disagreement": 0,
+        "domain": 43
+      },
+      "34": {
+        "complete": 40,
+        "disagreement": 0,
+        "domain": 42
+      },
+      "35": {
+        "complete": 40,
+        "disagreement": 0,
+        "domain": 42
+      },
+      "36": {
+        "complete": 39,
+        "disagreement": 0,
+        "domain": 41
+      },
+      "37": {
+        "complete": 39,
+        "disagreement": 0,
+        "domain": 41
+      },
+      "38": {
+        "complete": 39,
+        "disagreement": 1,
+        "domain": 41
+      },
+      "39": {
+        "complete": 38,
+        "disagreement": 0,
+        "domain": 40
+      },
+      "4": {
+        "complete": 305,
+        "disagreement": 15,
+        "domain": 342
+      },
+      "40": {
+        "complete": 38,
+        "disagreement": 1,
+        "domain": 40
+      },
+      "41": {
+        "complete": 37,
+        "disagreement": 0,
+        "domain": 39
+      },
+      "42": {
+        "complete": 37,
+        "disagreement": 0,
+        "domain": 39
+      },
+      "43": {
+        "complete": 36,
+        "disagreement": 0,
+        "domain": 38
+      },
+      "44": {
+        "complete": 36,
+        "disagreement": 1,
+        "domain": 38
+      },
+      "45": {
+        "complete": 35,
+        "disagreement": 0,
+        "domain": 37
+      },
+      "46": {
+        "complete": 35,
+        "disagreement": 0,
+        "domain": 37
+      },
+      "47": {
+        "complete": 35,
+        "disagreement": 0,
+        "domain": 37
+      },
+      "48": {
+        "complete": 34,
+        "disagreement": 0,
+        "domain": 36
+      },
+      "49": {
+        "complete": 34,
+        "disagreement": 0,
+        "domain": 36
+      },
+      "5": {
+        "complete": 284,
+        "disagreement": 12,
+        "domain": 315
+      },
+      "50": {
+        "complete": 33,
+        "disagreement": 0,
+        "domain": 35
+      },
+      "51": {
+        "complete": 33,
+        "disagreement": 0,
+        "domain": 35
+      },
+      "52": {
+        "complete": 32,
+        "disagreement": 0,
+        "domain": 34
+      },
+      "53": {
+        "complete": 32,
+        "disagreement": 0,
+        "domain": 34
+      },
+      "54": {
+        "complete": 31,
+        "disagreement": 0,
+        "domain": 33
+      },
+      "55": {
+        "complete": 31,
+        "disagreement": 0,
+        "domain": 33
+      },
+      "56": {
+        "complete": 31,
+        "disagreement": 0,
+        "domain": 33
+      },
+      "57": {
+        "complete": 30,
+        "disagreement": 0,
+        "domain": 32
+      },
+      "58": {
+        "complete": 30,
+        "disagreement": 0,
+        "domain": 32
+      },
+      "59": {
+        "complete": 29,
+        "disagreement": 0,
+        "domain": 31
+      },
+      "6": {
+        "complete": 272,
+        "disagreement": 9,
+        "domain": 298
+      },
+      "60": {
+        "complete": 29,
+        "disagreement": 2,
+        "domain": 31
+      },
+      "61": {
+        "complete": 28,
+        "disagreement": 3,
+        "domain": 30
+      },
+      "62": {
+        "complete": 28,
+        "disagreement": 1,
+        "domain": 30
+      },
+      "63": {
+        "complete": 27,
+        "disagreement": 3,
+        "domain": 29
+      },
+      "64": {
+        "complete": 27,
+        "disagreement": 2,
+        "domain": 29
+      },
+      "65": {
+        "complete": 27,
+        "disagreement": 0,
+        "domain": 29
+      },
+      "66": {
+        "complete": 26,
+        "disagreement": 2,
+        "domain": 28
+      },
+      "67": {
+        "complete": 26,
+        "disagreement": 1,
+        "domain": 28
+      },
+      "68": {
+        "complete": 25,
+        "disagreement": 1,
+        "domain": 27
+      },
+      "69": {
+        "complete": 24,
+        "disagreement": 1,
+        "domain": 26
+      },
+      "7": {
+        "complete": 260,
+        "disagreement": 7,
+        "domain": 282
+      },
+      "70": {
+        "complete": 23,
+        "disagreement": 0,
+        "domain": 25
+      },
+      "71": {
+        "complete": 22,
+        "disagreement": 0,
+        "domain": 24
+      },
+      "72": {
+        "complete": 21,
+        "disagreement": 0,
+        "domain": 23
+      },
+      "73": {
+        "complete": 20,
+        "disagreement": 0,
+        "domain": 22
+      },
+      "74": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "75": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "76": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "77": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "78": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "79": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "8": {
+        "complete": 258,
+        "disagreement": 5,
+        "domain": 283
+      },
+      "80": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "81": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "82": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "83": {
+        "complete": 19,
+        "disagreement": 0,
+        "domain": 21
+      },
+      "84": {
+        "complete": 18,
+        "disagreement": 0,
+        "domain": 20
+      },
+      "85": {
+        "complete": 18,
+        "disagreement": 0,
+        "domain": 20
+      },
+      "86": {
+        "complete": 17,
+        "disagreement": 0,
+        "domain": 19
+      },
+      "87": {
+        "complete": 17,
+        "disagreement": 0,
+        "domain": 19
+      },
+      "88": {
+        "complete": 16,
+        "disagreement": 0,
+        "domain": 18
+      },
+      "89": {
+        "complete": 16,
+        "disagreement": 0,
+        "domain": 18
+      },
+      "9": {
+        "complete": 258,
+        "disagreement": 8,
+        "domain": 283
+      },
+      "90": {
+        "complete": 15,
+        "disagreement": 0,
+        "domain": 17
+      },
+      "91": {
+        "complete": 15,
+        "disagreement": 0,
+        "domain": 17
+      },
+      "92": {
+        "complete": 15,
+        "disagreement": 0,
+        "domain": 17
+      },
+      "93": {
+        "complete": 14,
+        "disagreement": 0,
+        "domain": 16
+      },
+      "94": {
+        "complete": 14,
+        "disagreement": 0,
+        "domain": 16
+      },
+      "95": {
+        "complete": 13,
+        "disagreement": 0,
+        "domain": 15
+      },
+      "96": {
+        "complete": 13,
+        "disagreement": 1,
+        "domain": 15
+      },
+      "97": {
+        "complete": 12,
+        "disagreement": 0,
+        "domain": 14
+      },
+      "98": {
+        "complete": 12,
+        "disagreement": 1,
+        "domain": 14
+      },
+      "99": {
+        "complete": 11,
+        "disagreement": 0,
+        "domain": 13
+      }
+    },
+    "magic_distance_Z": {
+      "0": {
+        "complete": 243,
+        "disagreement": 3,
+        "domain": 287
+      },
+      "1": {
+        "complete": 480,
+        "disagreement": 14,
+        "domain": 563
+      },
+      "10": {
+        "complete": 375,
+        "disagreement": 20,
+        "domain": 401
+      },
+      "11": {
+        "complete": 316,
+        "disagreement": 6,
+        "domain": 337
+      },
+      "12": {
+        "complete": 258,
+        "disagreement": 1,
+        "domain": 276
+      },
+      "13": {
+        "complete": 257,
+        "disagreement": 1,
+        "domain": 281
+      },
+      "14": {
+        "complete": 257,
+        "disagreement": 3,
+        "domain": 281
+      },
+      "15": {
+        "complete": 263,
+        "disagreement": 0,
+        "domain": 282
+      },
+      "16": {
+        "complete": 262,
+        "disagreement": 3,
+        "domain": 278
+      },
+      "17": {
+        "complete": 183,
+        "disagreement": 2,
+        "domain": 192
+      },
+      "18": {
+        "complete": 188,
+        "disagreement": 2,
+        "domain": 196
+      },
+      "19": {
+        "complete": 191,
+        "disagreement": 1,
+        "domain": 199
+      },
+      "2": {
+        "complete": 495,
+        "disagreement": 12,
+        "domain": 566
+      },
+      "20": {
+        "complete": 194,
+        "disagreement": 0,
+        "domain": 203
+      },
+      "21": {
+        "complete": 196,
+        "disagreement": 1,
+        "domain": 203
+      },
+      "22": {
+        "complete": 100,
+        "disagreement": 2,
+        "domain": 102
+      },
+      "3": {
+        "complete": 510,
+        "disagreement": 14,
+        "domain": 562
+      },
+      "4": {
+        "complete": 468,
+        "disagreement": 16,
+        "domain": 505
+      },
+      "5": {
+        "complete": 420,
+        "disagreement": 15,
+        "domain": 460
+      },
+      "6": {
+        "complete": 394,
+        "disagreement": 4,
+        "domain": 431
+      },
+      "7": {
+        "complete": 369,
+        "disagreement": 9,
+        "domain": 402
+      },
+      "8": {
+        "complete": 368,
+        "disagreement": 8,
+        "domain": 407
+      },
+      "9": {
+        "complete": 369,
+        "disagreement": 12,
+        "domain": 402
+      }
+    },
+    "parity": {
+      "even-even": {
+        "complete": 1808,
+        "disagreement": 39,
+        "domain": 1974
+      },
+      "even-odd": {
+        "complete": 1794,
+        "disagreement": 35,
+        "domain": 1959
+      },
+      "odd-even": {
+        "complete": 1771,
+        "disagreement": 42,
+        "domain": 1936
+      },
+      "odd-odd": {
+        "complete": 1783,
+        "disagreement": 33,
+        "domain": 1947
+      }
+    }
+  },
+  "domain_points": 7816,
+  "field_semantics": {
+    "Coulomb": "no comparable Coulomb descriptor in either source table",
+    "FRDM_e_shell": "source shell-plus-pairing correction, MeV",
+    "HFB_Edef": "HFB deformation energy, MeV; not equivalent to FRDM e_shell"
+  },
+  "input_sha256": {
+    "frdm2012.json": "35e8582edb40e04af16e31c5f71bb7167b0f74ed45fb8d041ec0faf81d0fc8e9",
+    "hfb24-dat": "23ced4dcf37a9ba7a06130dce16f9148a17e4591118857c6779e3ff06a76f63e"
+  },
+  "joint_single_particle_mask": {
+    "complete_common_control_points": 7485,
+    "disagreement": 342
+  },
+  "joint_two_particle_mask": {
+    "complete_common_control_points": 7156,
+    "directions": {
+      "FRDM_only_positive": 37,
+      "HFB_only_positive": 112,
+      "both_nonpositive": 343,
+      "both_positive": 6664
+    },
+    "disagreement": 149
+  },
+  "near_magic_N184": {
+    "184": {
+      "complete": 30,
+      "disagree": 0,
+      "domain": 32,
+      "interpretation": "predicted possibility only; not an established closure"
+    }
+  },
+  "separation_disagreement": {
+    "S1n": {
+      "complete_common_control_points": 7712,
+      "directions": {
+        "FRDM_only_positive": 87,
+        "HFB_only_positive": 219,
+        "both_nonpositive": 365,
+        "both_positive": 7041
+      },
+      "disagreeing_signs": 306,
+      "fraction": 0.03967842323651452
+    },
+    "S1p": {
+      "complete_common_control_points": 7587,
+      "directions": {
+        "FRDM_only_positive": 50,
+        "HFB_only_positive": 51,
+        "both_nonpositive": 515,
+        "both_positive": 6971
+      },
+      "disagreeing_signs": 101,
+      "fraction": 0.013312244628970607
+    },
+    "S2n": {
+      "complete_common_control_points": 7608,
+      "directions": {
+        "FRDM_only_positive": 29,
+        "HFB_only_positive": 181,
+        "both_nonpositive": 259,
+        "both_positive": 7139
+      },
+      "disagreeing_signs": 210,
+      "fraction": 0.027602523659305992
+    },
+    "S2p": {
+      "complete_common_control_points": 7358,
+      "directions": {
+        "FRDM_only_positive": 25,
+        "HFB_only_positive": 26,
+        "both_nonpositive": 464,
+        "both_positive": 6843
+      },
+      "disagreeing_signs": 51,
+      "fraction": 0.006931231312856755
+    }
+  },
+  "threshold_sensitivity": {
+    "1000": {
+      "S1n": {
+        "at_least_one_model_near_zero": 1379,
+        "complete_both": 7712,
+        "fraction": 0.17881224066390042
+      },
+      "S1p": {
+        "at_least_one_model_near_zero": 622,
+        "complete_both": 7587,
+        "fraction": 0.08198233821009622
+      },
+      "S2n": {
+        "at_least_one_model_near_zero": 811,
+        "complete_both": 7608,
+        "fraction": 0.10659831756046267
+      },
+      "S2p": {
+        "at_least_one_model_near_zero": 344,
+        "complete_both": 7358,
+        "fraction": 0.04675183473770046
+      }
+    },
+    "2000": {
+      "S1n": {
+        "at_least_one_model_near_zero": 2331,
+        "complete_both": 7712,
+        "fraction": 0.30225622406639
+      },
+      "S1p": {
+        "at_least_one_model_near_zero": 1055,
+        "complete_both": 7587,
+        "fraction": 0.13905364439172269
+      },
+      "S2n": {
+        "at_least_one_model_near_zero": 1300,
+        "complete_both": 7608,
+        "fraction": 0.17087276550998948
+      },
+      "S2p": {
+        "at_least_one_model_near_zero": 612,
+        "complete_both": 7358,
+        "fraction": 0.08317477575428106
+      }
+    },
+    "500": {
+      "S1n": {
+        "at_least_one_model_near_zero": 824,
+        "complete_both": 7712,
+        "fraction": 0.10684647302904564
+      },
+      "S1p": {
+        "at_least_one_model_near_zero": 368,
+        "complete_both": 7587,
+        "fraction": 0.048504020034269145
+      },
+      "S2n": {
+        "at_least_one_model_near_zero": 484,
+        "complete_both": 7608,
+        "fraction": 0.06361724500525763
+      },
+      "S2p": {
+        "at_least_one_model_near_zero": 194,
+        "complete_both": 7358,
+        "fraction": 0.02636586028812177
+      }
+    }
+  }
+}

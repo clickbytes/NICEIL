@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0006 Can the existing global tables support an independent R01 v2 prediction test? | Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership. | no | neutral | [v0.3.0](https://github.com/OWNER/REPO/tree/v0.3.0) | [notes](https://github.com/OWNER/REPO/releases/tag/v0.3.0) |
 | 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Example: does the estimator reproduce its saved table from the seed? | C-0001 is recorded as `computed` and Q-0002 as `answered`. | no | neutral | [v0.1.0](https://github.com/OWNER/REPO/tree/v0.1.0) | [notes](https://github.com/OWNER/REPO/releases/tag/v0.1.0) |
 
-In progress: version 0.2.0, on the branch `version/0.2`; not released.
+No version is in progress.

@@ -22,7 +22,7 @@ repository:
   git_metadata_present: true
   git_commands_work: true
   note: "Git metadata was recreated from the current workspace snapshot because no previous .git directory or history was available; reconstructed base commit workspace-snapshot is not verified as the original 0.1.0 release"
-  current_branch: "version/0.2"
+  current_branch: "version/0.3"
   recovered_base_commit: "not independently verifiable"
 pilot_study:
   name: "Abstract Gaussian M_d symmetry and projection pilot"
@@ -102,10 +102,11 @@ symmetry_preregistration:
   independent_test_A_blocks: 2
   analysis_gate: "No physical mirror score: model lineages are not yet imported and the key set is too sparse for a meaningful block-bootstrap claim."
 latest_iteration:
-  id: I002
-  report: research/iterations/I002.md
-  date_utc: 2026-12-05
-  status: TESTED
+  id: I006
+  report: research/iterations/I006.md
+  date_utc: 2026-12-06
+  formal_framework_iteration: iterations/I-0003.md
+  status: TESTED_descriptive_only
   implementation_progress_pct: 15
   independent_validation_progress_pct: 10
 environment_observed:
@@ -118,3 +119,5 @@ limitations:
   - "The source pages did not identify an explicit license for the electronic AME/NUBASE files; local snapshots are not redistributed."
   - "Five seeded random and two boundary rows per AME/NUBASE table were checked against direct Argonne files; no independent full-file auditor has reviewed every row or parser rule."
   - "Only 6 strict mirror pairs remain in the final test split, across 2 A-blocks; no physical mirror score is computed."
+  - "FRDM2012 and HFB-24 exact complete fit-membership lists were not recovered; I006 R01 v2 coverage counts are descriptive feasibility counts, not independent prediction eligibility."
+  - "No comparable FRDM/HFB uncertainty distributions were available; I006 reports model disagreement without calibrated significance."

@@ -1,0 +1,34 @@
+{
+  "date_utc": "2026-12-06",
+  "files_sha256": {
+    "AME2026_normalized": "1071b7a4eebf07f82e5f260fbd1e4f7bce7df4756c27770d70af184d16ac6acf",
+    "FRDM2012_source": "35e8582edb40e04af16e31c5f71bb7167b0f74ed45fb8d041ec0faf81d0fc8e9",
+    "HFB24_source": "23ced4dcf37a9ba7a06130dce16f9148a17e4591118857c6779e3ff06a76f63e",
+    "I001_I006_crosswalk": "6a189ea81a0750619c8c0e3609d9fa2cbce1c658f718703434bd5bc38fcae6d0",
+    "I004_assignments": "a20d4c2da89cc1ac0e77e72b2469c11fc59a421f439cefa3bc31cf69a4278b2f",
+    "I004_baseline_coverage": "6d55a47be0f5137dc4cfc752ee35c040a74af38fb1ffb954675043e00c5bd5c4",
+    "I004_frozen_manifest": "b1e2c82b45aaf3b0271dd0682e274176709d621d6537dc069ecd59abcd1a837e",
+    "I004_pair_candidates": "aa4d077a5ec33131feae765216b35e38f5806c5dec9462793be73566637cd793",
+    "I005_baseline_summary": "9014e895c8077af12dc916899d1fd62a55c2fd4a5c1ec2c245b574eced09d747",
+    "I006_literature_check": "309f8c8caf5cbe05839c44d757b78852d87220a13458eb5c5ca5bc10481158b7",
+    "I006_preregistration": "82cfdd0dff1528ac47f6043ee5cce1c20e87bfc629c4dea41841df2bb109ba79",
+    "I006_report": "a05e51e6b9cd459c9f3e1f2e876d7444ddbc5655385e24adcd0acdd69e87034f",
+    "R01_R02_prereg_v1_0_1": "b12f547c307ecad7ec93fc3e6f487ebf14fd0897419e93a39ae10c8666ebff25",
+    "aggregate_output_git": "1135e310f231e9b604ea78451e08b33a4c6325e271a42b97a323decd8a4173d6",
+    "atlas_code": "027d3ad17ce21bcff43d4e32deaa23e4551cb686d0cefbeb027ead5bbd4451dc",
+    "author_review_proposal": "f468182bbdad53c1ccef9e812c5773831694416a9a73a67dadcd3c8c17cc6ef2",
+    "coverage_code": "0ceb20cd7165093311d097b8d92cf185edc790f2bc4a42ae72111aac039aa3e5",
+    "coverage_output_git": "a4ad12ff2812f21e777c8478e39052b30a63f22edfcd46972c0b1d852f51f05d",
+    "pointwise_output_local": "1c04c5bf68faaa51d25a164a362e786cbcd931da35964f66d78cdb51847ec344",
+    "synthetic_tests": "89dff82ed587fa1cf1d0c42f3b9bf6996e03d820d24599af93deef1825319aaf"
+  },
+  "iteration": "I006",
+  "preregistered_commit": "4e1fbc7",
+  "redist_policy": "FRDM2012/HFB-24 source tables and pointwise atlas are local-only; explicit data redistribution permission was not located",
+  "reproduction_commands": [
+    "python3 -B scripts/i006_disagreement_atlas.py",
+    "python3 -B scripts/audit_r01_v2_coverage.py",
+    "python3 -m unittest tests.test_i006_atlas -v"
+  ],
+  "scope": "descriptive model disagreement and non-scoring coverage/provenance audit"
+}
