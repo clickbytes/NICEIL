@@ -8,7 +8,7 @@ abstract: >-
   reformulated it, and the code for every number the manuscript states.
 authors:
   - name: "AUTHOR NAME"
-repository-code: "https://github.com/OWNER/REPO"
-license: CC-BY-4.0
+repository-code: "https://github.com/clickbytes/NICEIL"
+license: CC0-1.0
 version: "0.3.0"
 date-released: "2026-12-06"

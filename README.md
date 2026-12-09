@@ -62,8 +62,8 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0006 Can the existing global tables support an independent R01 v2 prediction test? | Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership. | no | neutral | [v0.3.0](https://github.com/OWNER/REPO/tree/v0.3.0) | [notes](https://github.com/OWNER/REPO/releases/tag/v0.3.0) |
-| 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Example: does the estimator reproduce its saved table from the seed? | C-0001 is recorded as `computed` and Q-0002 as `answered`. | no | neutral | [v0.1.0](https://github.com/OWNER/REPO/tree/v0.1.0) | [notes](https://github.com/OWNER/REPO/releases/tag/v0.1.0) |
+| 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0006 Can the existing global tables support an independent R01 v2 prediction test? | Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership. | no | neutral | [v0.3.0](https://github.com/clickbytes/NICEIL/tree/v0.3.0) | [notes](https://github.com/clickbytes/NICEIL/releases/tag/v0.3.0) |
+| 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Example: does the estimator reproduce its saved table from the seed? | C-0001 is recorded as `computed` and Q-0002 as `answered`. | no | neutral | [v0.1.0](https://github.com/clickbytes/NICEIL/tree/v0.1.0) | [notes](https://github.com/clickbytes/NICEIL/releases/tag/v0.1.0) |
 
 ## What to read
 
@@ -90,6 +90,12 @@ python build.py --test      # before a version
 
 Nothing needs installing: the framework runs on the Python standard library. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
-## Citing and licence
+## Citing
 
-[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch. Text and code are under open licences; both texts are in [`LICENSES/`](LICENSES/).
+[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
